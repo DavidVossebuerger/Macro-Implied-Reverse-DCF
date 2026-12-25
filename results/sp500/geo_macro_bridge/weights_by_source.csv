@@ -1,0 +1,4 @@
+﻿geo_source,n,weight_pct,weight_share_pct,w_USA_weighted,w_USA_min,w_USA_median,w_USA_max
+msci_tradingview_geo,435,98.652,98.652,0.5776,0.0001,0.7121,1.0
+us_home_country_fallback,40,0.807,0.807,1.0,1.0,1.0,1.0
+sp500_workbook_geography,28,0.541,0.541,0.5728,0.1533,0.5265,1.0

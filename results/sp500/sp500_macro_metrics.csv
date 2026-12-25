@@ -1,0 +1,19 @@
+﻿metric,value,unit,source,note
+us_pce_nominal_5y,0.07958259897641407,%,BEA NIPA 2.5.5A,Annualisierte nominale PCE-Veränderung 2020–2025
+us_pce_ex_foreign_travel_5y,0.07766891843296841,%,BEA NIPA 2.5.5A,Nominale PCE ohne 'Foreign travel by U.S. residents' (Linie 129)
+foreign_consumption_usd_5y,0.04088765127579164,%,World Bank API,Haushaltskonsum Welt ex USA in laufenden USD; enthält FX-Effekte
+world_gfcf_usd_5y,0.057923266918598726,%,World Bank API,Bruttoanlageinvestitionen Welt in laufenden USD
+us_nonresidential_investment_5y,0.08727298485749246,%,BEA NIPA 1.1.5A,Nominale private nonresidential fixed investment USA
+us_imports_5y,0.08904310300739748,%,BEA NIPA 1.1.5A,Nominale Importe Güter und Dienstleistungen USA
+dxy_change_5y,0.019614970599899584,%,Yahoo Finance DX-Y.NYB,Annualisierte USD-Index-Veränderung (positiv = starker Dollar)
+world_gdp_usd_5y,0.06529481912583956,%,World Bank API,Welt-BIP in laufenden USD
+us_pce_nominal_10y,0.05431671757790313,%,BEA NIPA 2.5.5A,Annualisierte nominale PCE-Veränderung 2015–2025
+us_pce_ex_foreign_travel_10y,0.05419379475569186,%,BEA NIPA 2.5.5A,Nominale PCE ohne 'Foreign travel by U.S. residents' (Linie 129)
+foreign_consumption_usd_10y,0.026774356000866195,%,World Bank API,Haushaltskonsum Welt ex USA in laufenden USD; enthält FX-Effekte
+world_gfcf_usd_10y,0.04575329068433831,%,World Bank API,Bruttoanlageinvestitionen Welt in laufenden USD
+us_nonresidential_investment_10y,0.0570205091280771,%,BEA NIPA 1.1.5A,Nominale private nonresidential fixed investment USA
+us_imports_10y,0.0431027022128283,%,BEA NIPA 1.1.5A,Nominale Importe Güter und Dienstleistungen USA
+dxy_change_10y,0.0029897541347279066,%,Yahoo Finance DX-Y.NYB,Annualisierte USD-Index-Veränderung (positiv = starker Dollar)
+world_gdp_usd_10y,0.045727653144000735,%,World Bank API,Welt-BIP in laufenden USD
+us_foreign_travel_share_pce_latest,0.012299336612338676,%,BEA NIPA 2.5.5A,Foreign travel by U.S. residents 2025 / PCE
+us_imports_share_pce_latest,0.20422924607633391,%,BEA NIPA 1.1.5A/2.5.5A,"Importe Güter und Dienstleistungen / PCE; nur Diagnose, kein direkter Abzug wegen fehlender Consumer-Split"

@@ -1,0 +1,67 @@
+{
+  "as_of": "2026-12-20",
+  "inputs": {
+    "company_csv": "results/sp500/sp500_hybrid_index_company.csv",
+    "sbc_sensitivity_csv": "results/sp500/gap_checks/sp500_sbc_sensitivity.csv"
+  },
+  "validation": {
+    "max_abs_baseline_pv_diff": 2.7867965400218964e-05,
+    "max_abs_t21_fcff_resolve_diff": 4.985995296358237e-07,
+    "n_tm_where_t21_static_differs_by_design": 32,
+    "n_adjusted": 342,
+    "adjusted_weight_pct": 72.66151,
+    "sector_median_sbc_pct_rev": {
+      "Communication Services": 0.012106,
+      "Consumer Discretionary": 0.007867,
+      "Consumer Staples": 0.004521,
+      "Energy": 0.007374,
+      "Health Care": 0.012567,
+      "Industrials": 0.006541,
+      "Information Technology": 0.039281,
+      "Materials": 0.004152,
+      "Real Estate": 0.013388,
+      "Utilities": 0.004666
+    },
+    "overall_median_sbc_pct_rev": 0.008987,
+    "status_counts_adjusted": {
+      "constant_intensity": {
+        "5y": {
+          "OK": 326,
+          "OK_ERWEITERT": 14,
+          "NOT_SOLVABLE_NEG_TERMINAL": 2
+        },
+        "10y": {
+          "OK": 339,
+          "NOT_SOLVABLE_NEG_TERMINAL": 2,
+          "OK_ERWEITERT": 1
+        }
+      },
+      "fade_to_median": {
+        "5y": {
+          "OK": 335,
+          "OK_ERWEITERT": 7
+        },
+        "10y": {
+          "OK": 342
+        }
+      },
+      "constant_dollar": {
+        "5y": {
+          "OK": 340,
+          "OK_ERWEITERT": 2
+        },
+        "10y": {
+          "OK": 342
+        }
+      }
+    }
+  },
+  "definitions": {
+    "constant_intensity": "SBC_t = SBC0/Rev0 * Rev_t in allen expliziten Jahren und im Terminal Value. Für FCFF/EV identisch zu T21.",
+    "fade_to_median": "SBC/Rev fadet linear von SBC0/Rev0 auf min(SBC0/Rev0, Sektor-Median) über H Jahre; Terminal = Zielintensität.",
+    "constant_dollar": "SBC_t = TTM-SBC (USD) in den expliziten Jahren; nach H wächst SBC mit TG.",
+    "sector_median": "Median SBC/Umsatz der SBC-abgedeckten FCFF-/Target-Margin-Titel je GICS-Sektor.",
+    "terminal_growth": 0.025,
+    "unchanged": "Nicht abgedeckte Titel, 13 FCFF-Titel mit FCF<=0 nach SBC und Finanzwerte bleiben wie in T21 unverändert; Sleeve renormalisiert."
+  }
+}

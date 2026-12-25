@@ -1,0 +1,21 @@
+symbol,exchange,ticker,name,price,currency,country,market_cap_basic,sector,type,tradingview_url
+NYSE:UNP,NYSE,UNP,Union Pacific Corporation,288.01,USD,United States,169230635946,Transportation,stock,https://www.tradingview.com/symbols/NYSE-UNP/
+NYSE:UBER,NYSE,UBER,"Uber Technologies, Inc.",61.005,USD,United States,124392426764,Transportation,stock,https://www.tradingview.com/symbols/NYSE-UBER/
+NYSE:UPS,NYSE,UPS,"United Parcel Service, Inc.",113.36,USD,United States,96377814930,Transportation,stock,https://www.tradingview.com/symbols/NYSE-UPS/
+NASDAQ:CSX,NASDAQ,CSX,CSX Corporation,48.77,USD,United States,89331074763,Transportation,stock,https://www.tradingview.com/symbols/NASDAQ-CSX/
+NYSE:NSC,NYSE,NSC,Norfolk Southern Corporation,327.93,USD,United States,72829711414,Transportation,stock,https://www.tradingview.com/symbols/NYSE-NSC/
+NYSE:FDX,NYSE,FDX,FedEx Corporation,307.03,USD,United States,71571324647,Transportation,stock,https://www.tradingview.com/symbols/NYSE-FDX/
+NYSE:DAL,NYSE,DAL,"Delta Air Lines, Inc.",83.07,USD,United States,54139608173,Transportation,stock,https://www.tradingview.com/symbols/NYSE-DAL/
+NASDAQ:ODFL,NASDAQ,ODFL,"Old Dominion Freight Line, Inc.",170.09,USD,United States,34952606216,Transportation,stock,https://www.tradingview.com/symbols/NASDAQ-ODFL/
+NASDAQ:UAL,NASDAQ,UAL,"United Airlines Holdings, Inc.",105.74,USD,United States,34117159397.000004,Transportation,stock,https://www.tradingview.com/symbols/NASDAQ-UAL/
+NYSE:EXPD,NYSE,EXPD,"Expeditors International of Washington, Inc.",200.53,USD,United States,25900891988,Transportation,stock,https://www.tradingview.com/symbols/NYSE-EXPD/
+NASDAQ:JBHT,NASDAQ,JBHT,"J.B. Hunt Transport Services, Inc.",222.575,USD,United States,20699216946,Transportation,stock,https://www.tradingview.com/symbols/NASDAQ-JBHT/
+NYSE:LUV,NYSE,LUV,Southwest Airlines Company,42.21,USD,United States,20294019293,Transportation,stock,https://www.tradingview.com/symbols/NYSE-LUV/
+NYSE:FDXF,NYSE,FDXF,"FedEx Freight Holding Company, Inc.",120.78,USD,United States,18005351150,Transportation,stock,https://www.tradingview.com/symbols/NYSE-FDXF/
+NASDAQ:CHRW,NASDAQ,CHRW,"C.H. Robinson Worldwide, Inc.",145.63,USD,United States,16855595482,Transportation,stock,https://www.tradingview.com/symbols/NASDAQ-CHRW/
+NYSE:R,NYSE,R,"Ryder System, Inc.",271.52,USD,United States,10357271946,Transportation,stock,https://www.tradingview.com/symbols/NYSE-R/
+NYSE:KEX,NYSE,KEX,Kirby Corporation,125.9,USD,United States,6557720032,Transportation,stock,https://www.tradingview.com/symbols/NYSE-KEX/
+NYSE:MATX,NYSE,MATX,"Matson, Inc.",197.09,USD,United States,5827676968,Transportation,stock,https://www.tradingview.com/symbols/NYSE-MATX/
+NASDAQ:LSTR,NASDAQ,LSTR,"Landstar System, Inc.",148.565,USD,United States,4957574408,Transportation,stock,https://www.tradingview.com/symbols/NASDAQ-LSTR/
+NASDAQ:CAR,NASDAQ,CAR,"Avis Budget Group, Inc.",140.33,USD,United States,4933867062,Finance,stock,https://www.tradingview.com/symbols/NASDAQ-CAR/
+NYSE:ALK,NYSE,ALK,"Alaska Air Group, Inc.",36.38,USD,United States,4028373336,Transportation,stock,https://www.tradingview.com/symbols/NYSE-ALK/

@@ -1,0 +1,94 @@
+{
+  "as_of": "2026-12-20",
+  "variant": "TV-expanded segment weights (T41 baseline preserved)",
+  "betas": {
+    "CONSUMER_PCE": 0.9494466023660497,
+    "B2B_TECH_IP": 1.507239735546447,
+    "INDUSTRIALS_GFCF": 1.060576880105177
+  },
+  "coverage": {
+    "baseline_segment_weight_pct": 42.99000000000001,
+    "expanded_segment_weight_pct": 95.15,
+    "tradingview_companies": 1391,
+    "tradingview_weight_pct": 52.16,
+    "gics_fallback_companies": 129,
+    "gics_fallback_weight_pct": 4.1
+  },
+  "headline": {
+    "baseline": {
+      "group": "Russell 2000 (T41 baseline)",
+      "n_companies": 1838,
+      "weight_pct": 94.74000000000001,
+      "weighted_implied_5y": 0.2877908675467414,
+      "weighted_g_forecast": 0.06485185313270352,
+      "weighted_delta_5y": 0.22293901441403782,
+      "weighted_implied_10y": 0.14483927354490622,
+      "weighted_delta_10y": 0.07998742041220269,
+      "median_delta_5y": 0.022565670529527848,
+      "median_delta_10y": 0.014485182182279345,
+      "share_delta_positive_5y": 0.5337323177366703,
+      "weighted_share_delta_positive_5y": 0.5930968967701077
+    },
+    "expanded": {
+      "group": "Russell 2000 (TV-expanded)",
+      "n_companies": 1838,
+      "weight_pct": 94.74000000000001,
+      "weighted_implied_5y": 0.2877908675467414,
+      "weighted_g_forecast": 0.06487320370650712,
+      "weighted_delta_5y": 0.2229176638402343,
+      "weighted_implied_10y": 0.14483927354490622,
+      "weighted_delta_10y": 0.07996606983839911,
+      "median_delta_5y": 0.02288750674063086,
+      "median_delta_10y": 0.013997251704675223,
+      "share_delta_positive_5y": 0.5342763873775843,
+      "weighted_share_delta_positive_5y": 0.593519104918725
+    },
+    "weighted_delta_5y_change_pp": -0.0021350573803535777,
+    "weighted_delta_10y_change_pp": -0.002135057380357741,
+    "changed_weight_pct": 50.83
+  },
+  "by_source": [
+    {
+      "group": "source: gics_fallback",
+      "n_companies": 26,
+      "weight_pct": 0.93,
+      "weighted_implied_5y": 0.4161799856686644,
+      "weighted_g_forecast": 0.05500285678929167,
+      "weighted_delta_5y": 0.3611771288793728,
+      "weighted_implied_10y": 0.18279198482086145,
+      "weighted_delta_10y": 0.12778912803156975,
+      "median_delta_5y": 0.08432176583020214,
+      "median_delta_10y": 0.07506058233331332,
+      "share_delta_positive_5y": 0.5384615384615384,
+      "weighted_share_delta_positive_5y": 0.5053763440860216
+    },
+    {
+      "group": "source: tradingview_business",
+      "n_companies": 1356,
+      "weight_pct": 50.83,
+      "weighted_implied_5y": 0.3412937517221694,
+      "weighted_g_forecast": 0.0628245472397555,
+      "weighted_delta_5y": 0.2784692044824139,
+      "weighted_implied_10y": 0.16014750685817877,
+      "weighted_delta_10y": 0.09732295961842323,
+      "median_delta_5y": 0.017017462521449513,
+      "median_delta_10y": 0.013832179592467485,
+      "share_delta_positive_5y": 0.5250737463126843,
+      "weighted_share_delta_positive_5y": 0.5579382254574071
+    },
+    {
+      "group": "source: workbook_segments_api",
+      "n_companies": 456,
+      "weight_pct": 42.980000000000004,
+      "weighted_implied_5y": 0.2217379712579932,
+      "weighted_g_forecast": 0.06750960740213288,
+      "weighted_delta_5y": 0.15422836385586033,
+      "weighted_implied_10y": 0.12591387752814778,
+      "weighted_delta_10y": 0.05840427012601487,
+      "median_delta_5y": 0.03426045032405488,
+      "median_delta_10y": 0.013571008937107578,
+      "share_delta_positive_5y": 0.5614035087719298,
+      "weighted_share_delta_positive_5y": 0.6375058166589112
+    }
+  ]
+}

@@ -1,0 +1,3118 @@
+{
+ "elapsed_seconds": 23.862053155899048,
+ "n_symbols": 776,
+ "n_files": 1552,
+ "workers": 24,
+ "counts": {
+  "OK": 1552,
+  "SKIP": 0,
+  "FAIL": 0
+ },
+ "failures": [],
+ "per_symbol": {
+  "0001.HK": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "0002.HK": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "0003.HK": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "0006.HK": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "0012.HK": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "0016.HK": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "0019.HK": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "0027.HK": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "0066.HK": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "0083.HK": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "0288.HK": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "0388.HK": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "0669.HK": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "0823.HK": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "1038.HK": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "1113.HK": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "1299.HK": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "1308.HK": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "1605.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "1801.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "1802.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "1803.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "1812.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "1925.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "1928.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "1997.HK": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "2388.HK": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "2502.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "2503.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "2587.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "2801.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "2802.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "285A.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "2914.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "3003.T": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "3382.T": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "3402.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "3407.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "3659.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "4004.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "4062.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "4063.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "4091.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "4151.T": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "4188.T": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "4307.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "4452.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "4502.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "4503.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "4507.T": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "4519.T": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "4523.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "4543.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "4568.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "4578.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "4612.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "4661.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "4684.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "4689.T": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "4755.T": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "4768.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "4901.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "4911.T": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "5016.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "5019.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "5020.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "5108.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "5201.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "5401.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "5706.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "5713.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "5801.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "5802.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "5803.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "6098.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "6146.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "6178.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "6273.T": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "6301.T": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "6326.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "6361.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "6367.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "6383.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "6479.T": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "6501.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "6503.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "6504.T": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "6525.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "6586.T": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "6594.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "6701.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "6702.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "6723.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "6752.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "6758.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "6762.T": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "6823.HK": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "6841.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "6857.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "6861.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "6902.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "6920.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "6954.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "6971.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "6981.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "6988.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "7011.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "7012.T": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "7013.T": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "7181.T": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "7182.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "7186.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "7202.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "7203.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "7259.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "7267.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "7269.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "7270.T": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "7272.T": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "7309.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "7453.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "7532.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "7550.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "7733.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "7735.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "7741.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "7751.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "7832.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "7911.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "7912.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "7936.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "7974.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "8001.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "8002.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "8015.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "8031.T": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "8035.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "8053.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "8058.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "8113.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "8136.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "8267.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "8306.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "8308.T": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "8309.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "8316.T": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "8331.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "8411.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "8473.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "8591.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "8593.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "8601.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "8604.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "8630.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "8697.T": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "8725.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "8750.T": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "8766.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "8795.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "8801.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "8802.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "8830.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "9020.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "9021.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "9022.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "9101.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "9104.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "9107.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "9432.T": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "9433.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "9434.T": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "9435.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "9502.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "9503.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "9531.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "9532.T": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "9602.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "9697.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "9735.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "9766.T": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "9843.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "9983.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "9984.T": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "9CI.SI": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "A5G.IR": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "AAL.L": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "ABBN.SW": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "ABF.L": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "ABI.BR": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "ABN.AS": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "ABVX.PA": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "ABX.TO": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "AC.PA": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "ACA.PA": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "ACS.MC": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "AD.AS": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "ADDT-B.ST": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "ADM.L": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "ADP.PA": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "ADS.DE": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "ADYEN.AS": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "AEM.TO": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "AENA.MC": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "AER": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "AFRM": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "AGI.TO": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "AGN.AS": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "AGS.BR": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "AI.PA": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "AIA.NZ": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "AIR.DE": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "AKRBP.OL": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "AKZA.AS": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "ALA.TO": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "ALAB": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "ALC.SW": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "ALFA.ST": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "ALL.AX": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "ALNY": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "ALO.PA": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "ALV.DE": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "AM.PA": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "AMRZ": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "AMS.MC": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "AMUN.PA": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "ANA.MC": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "ANT": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "ANTO.L": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "ANZ.AX": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "APA.AX": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "ARGX.BR": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "ASM.AS": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "ASML.AS": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "ASRNL.AS": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "ASSA-B.ST": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "ASX.AX": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "ATCO-A.ST": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "ATCO-B.ST": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "ATD.TO": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "ATI": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "ATRL.TO": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "ATZ.TO": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "AV.L": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "AVOL.SW": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "AYV.PA": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "AZN.L": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "AZRG.TA": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "BA.L": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "BAER.SW": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "BAM.TO": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "BAMI.MI": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "BARC.L": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "BARN.SW": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "BAS.DE": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "BATS.L": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "BAYN.DE": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "BBD-B.TO": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "BBVA.DE": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "BCE.TO": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "BCP.LS": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "BCVN.SW": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "BEAN.SW": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "BEI.DE": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "BEIJ-B.ST": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "BEPC.TO": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "BESI.AS": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "BG.VI": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "BHP.AX": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "BIM.PA": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "BIP.TO": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "BIRG.DE": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "BKT.MC": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "BMED.MI": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "BMO.TO": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "BMPS.MI": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "BMW.DE": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "BN.PA": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "BN.TO": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "BN4.SI": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "BNP.DE": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "BNR.DE": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "BNS.TO": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "BNZL.L": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "BOL.ST": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "BP.L": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "BPE.MI": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "BS6.SI": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "BT-A.L": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "BURL": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "BVI.PA": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "BXB.AX": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "BZU.MI": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "C38U.SI": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "C6L.SI": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "CA.PA": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "CABK.MC": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "CAE.TO": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "CAP.PA": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "CARL-B.CO": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "CBA.AX": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "CBK.DE": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "CCEP": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "CCH.L": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "CCL-B.TO": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "CCO.TO": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "CDE": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "CEN.NZ": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "CFR.SW": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "CHKP": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "CLNX.MC": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "CLS.TO": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "CM.TO": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "CNA.L": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "CNQ.TO": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "CNR.TO": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "COL.AX": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "COLO-B.CO": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "CON.DE": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "CP.TO": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "CPG.L": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "CPR.MI": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "CPU.AX": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "CRBG": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "CRCL": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "CRDO": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "CRS": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "CRWV": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "CS.PA": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "CSL.AX": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "CSU.TO": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "CTC-A.TO": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "CU.TO": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "CVC.AS": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "CVE.TO": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "CW": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "D05.SI": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "DANSKE.CO": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "DB1.DE": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "DBK.DE": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "DEMANT.CO": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "DG.PA": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "DGE.L": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "DHER.DE": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "DHL.DE": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "DIE.BR": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "DIM.PA": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "DNB.OL": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "DOL.TO": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "DPLM.L": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "DSCT.TA": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "DSFIR.AS": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "DSV.CO": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "DSY.PA": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "DTE.DE": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "DTG.DE": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "EBS.VI": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "EDP.LS": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "EDPR.LS": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "EDV.L": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "EL.PA": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "ELE.MC": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "ELI.BR": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "EMA.TO": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "EMP-A.TO": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "EMSN.SW": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "EN.PA": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "ENB.TO": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "ENEL.MI": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "ENGI.PA": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "ENI.DE": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "ENLT.TA": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "ENR.DE": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "ENTG": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "ENX.PA": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "EOAN.DE": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "EPI-A.ST": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "EPI-B.ST": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "EQNR.OL": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "EQT.ST": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "EQX.TO": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "ERF.PA": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "ERIC-B.ST": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "ESLT.TA": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "ESSITY-B.ST": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "EVK.DE": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "EVN.AX": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "EVO.ST": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "EXO.AS": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "EXPN.L": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "F34.SI": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "FBK.MI": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "FCNCA": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "FER.MC": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "FFH.TO": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "FGR.PA": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "FM.TO": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "FME.DE": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "FMG.AX": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "FNV.TO": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "FORTUM.HE": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "FPH.NZ": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "FRE.DE": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "FRES.L": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "FTAI": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "FTI": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "FTS.TO": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "FUTU": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "FWONK": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "G.MI": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "G1A.DE": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "GALD.SW": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "GALP.LS": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "GBLB.BR": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "GEBN.SW": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "GET.PA": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "GFL.TO": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "GIB-A.TO": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "GIL.TO": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "GIVN.SW": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "GJF.OL": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "GLE.PA": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "GLEN.L": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "GMAB.CO": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "GMD.AX": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "GMG.AX": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "GRAB": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "GSK.L": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "GWO.TO": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "H": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "H.TO": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "H78.SI": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "HAG.DE": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "HARL.TA": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "HBAN.SW": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "HEI": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "HEI-A": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "HEI.DE": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "HEIA.AS": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "HEIO.AS": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "HEN.DE": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "HEN3.DE": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "HEXA-B.ST": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "HLMA.L": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "HLN.L": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "HM-B.ST": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "HNR1.DE": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "HO.PA": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "HOLN.SW": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "HOLX": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "HOT.DE": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "HSBA.L": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "IAG.AX": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "IAG.MC": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "IAG.TO": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "IBE.MC": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "ICL.TA": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "IDR.MC": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "IFC.TO": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "IFT.NZ": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "IFX.DE": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "IG.MI": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "IGM.TO": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "IHG": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "III.L": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "IMB.L": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "IMO.TO": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "INDT.ST": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "INDU-A.ST": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "INDU-C.ST": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "INF.L": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "INGA.AS": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "INSM": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "INVE-B.ST": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "IOT": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "IPN.PA": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "ISP.MI": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "ITRK.L": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "ITX.MC": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "IVN.TO": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "J36.SI": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "JMT.LS": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "K.TO": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "KBC.BR": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "KBX.DE": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "KER.PA": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "KESKOB.HE": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "KEY.TO": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "KGF.L": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "KNEBV.HE": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "KNIN.SW": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "KOG.OL": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "KPN.AS": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "KRX.IR": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "KRZ.IR": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "L.TO": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "LAND.L": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "LDO.MI": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "LGEN.L": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "LHA.DE": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "LI.PA": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "LIFCO-B.ST": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "LISN.SW": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "LISP.SW": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "LLOY.L": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "LNG": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "LOGN.SW": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "LONN.SW": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "LOTB.BR": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "LPLA": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "LR.PA": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "LSEG.L": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "LUG.TO": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "LUMI.TA": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "LUN.TO": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "LUND-B.ST": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "LYC.AX": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "MAERSK-A.CO": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "MAERSK-B.CO": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "MAP.MC": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "MBG.DE": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "MC.PA": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "MDB": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "MDLN": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "MEL.NZ": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "MELI": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "METSO.HE": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "MFC.TO": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "MG.TO": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "MICC.AS": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "MKL": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "MKS.L": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "ML.PA": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "MNG.L": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "MONC.MI": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "MOWI.OL": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "MPL.AX": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "MQG.AX": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "MRK.PA": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "MRO.L": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "MRU.TO": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "MT.AS": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "MTX.DE": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "MTZ": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "MUV2.DE": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "MZTF.TA": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "NA.TO": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "NAB.AX": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "NBIS": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "NDA-FI.HE": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "NEM.DE": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "NESN.SW": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "NESTE.HE": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "NET": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "NG.L": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "NHY.OL": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "NIBE-B.ST": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "NN.AS": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "NOKIA.PA": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "NOVN.SW": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "NOVO-B.CO": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "NSIS-B.CO": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "NST.AX": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "NTGY.MC": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "NTR.TO": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "NTRA": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "NVMI.TA": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "NVT": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "NWG.L": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "NXT.L": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "O39.SI": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "OMV.DE": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "OPCE.TA": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "OR.PA": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "ORA.PA": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "ORG.AX": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "ORK.OL": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "ORNBV.HE": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "ORSTED.CO": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "P911.DE": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "PAAS.TO": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "PAH3.DE": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "PGHN.SW": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "PHIA.DE": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "PHOE.TA": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "PME.AX": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "PNDORA.CO": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "POLI.TA": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "POW.TO": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "PPL.TO": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "PRU.L": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "PRX.AS": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "PRY.MI": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "PSON.L": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "PST.MI": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "PUB.PA": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "QAN.AX": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "QBE.AX": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "QIA.DE": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "QSR.TO": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "RAA.DE": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "RACE.MI": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "RBA.TO": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "RBI.VI": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "RBLX": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "RCI-B.TO": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "REA.AX": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "RED.MC": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "REL.L": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "REP.DE": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "RHM.DE": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "RI.PA": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "RIO.AX": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "RIO.L": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "RIVN": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "RKLB": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "RKT.L": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "RMS.PA": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "RNO.PA": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "RO.SW": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "ROIV": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "ROP.SW": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "RPRX": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "RR.L": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "RS": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "RTO.L": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "RVMD": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "RWE.DE": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "RXL.PA": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "RY.TO": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "RYA.IR": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "S32.AX": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "S63.SI": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "S68.SI": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "SAAB-B.ST": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "SAB.MC": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "SAF.PA": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "SALM.OL": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "SAMPO.HE": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "SAN.MC": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "SAN.PA": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "SAND.ST": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "SAP.DE": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "SAP.TO": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "SBRY.L": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "SCA-B.ST": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "SCG.AX": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "SCHN.SW": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "SCHP.SW": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "SCMN.SW": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "SDLF.L": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "SDZ.SW": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "SE": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "SEB-A.ST": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "SECU-B.ST": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "SGE.L": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "SGH.AX": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "SGO.PA": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "SGRO.L": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "SGSN.SW": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "SHB-A.ST": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "SHEL.L": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "SHL.DE": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "SHOP.TO": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "SIE.DE": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "SIG.AX": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "SIKA.SW": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "SKA-B.ST": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "SKF-B.ST": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "SLF.TO": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "SLHN.SW": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "SMDS": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "SMIN.L": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "SN.L": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "SNOW": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "SOBI.ST": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "SOF.BR": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "SOFI": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "SOL.AX": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "SOON.SW": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "SPCX": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "SPOT": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "SPSN.SW": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "SPX.L": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "SREN.SW": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "SRG.MI": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "SRT3.DE": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "SSE.L": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "SSNC": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "STAN.L": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "STERV.HE": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "STLAM.MI": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "STMN.SW": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "STMPA.PA": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "STN.TO": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "STO.AX": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "SU.PA": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "SU.TO": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "SUN.AX": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "SUNB": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "SVT.L": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "SW.PA": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "SWED-A.ST": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "SY1.DE": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "SYENS.BR": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "T.TO": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "TCL.AX": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "TD.TO": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "TEAM": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "TECK-B.TO": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "TEF.MC": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "TEL.OL": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "TEL2-B.ST": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "TELIA.ST": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "TEN.MI": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "TEVA": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "TFII.TO": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "TIH.TO": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "TLC.AX": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "TLS.AX": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "TLX.DE": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "TOST": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "TOU.TO": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "TREL-B.ST": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "TRI.TO": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "TRN.MI": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "TRP.TO": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "TRU": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "TRYG.CO": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "TSCO.L": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "TSEM.TA": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "TTE.PA": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "TUB.BR": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "TW": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "U11.SI": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "UBSG.SW": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "UCB.BR": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "UCG.MI": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "UHR.SW": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "ULVR.L": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "UMG.AS": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "UNI.MI": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "UPM.HE": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "URW.PA": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "UTHR": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "UU.L": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "VACN.SW": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "VAR.OL": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "VER.VI": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "VIE.PA": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "VNA.DE": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "VOD.L": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "VOLV-B.ST": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "VOW3.DE": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "VWS.CO": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "WBC.AX": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "WCN": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "WCP.TO": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "WDS.AX": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "WES.AX": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "WISE.L": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "WKL.AS": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "WN.TO": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "WOW.AX": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "WPC": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "WPM.TO": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "WRT1V.HE": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "WSP.TO": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "WTC.AX": {
+   "quarter": "OK",
+   "annual": "OK"
+  },
+  "X.TO": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "XPO": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "YAR.OL": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "Z74.SI": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "ZAL.DE": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "ZM": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "ZS": {
+   "annual": "OK",
+   "quarter": "OK"
+  },
+  "ZURN.SW": {
+   "annual": "OK",
+   "quarter": "OK"
+  }
+ }
+}

@@ -1,0 +1,219 @@
+{
+  "seed": 42,
+  "n_per_source": 25,
+  "method": "stratified sample per source, uniform over API segments with weight>=5% of company revenue; labels by assistant from segment name, GICS sector and company context",
+  "review": "single reviewer (assistant), no human second reviewer, no 10-K text verification",
+  "populations": {
+    "sp500_api_rows": 1454,
+    "russell2000_api_rows": 1291,
+    "msci_world_tv_api_rows": 3489
+  },
+  "api_geo_share_pct": {
+    "sp500": 9.46,
+    "russell2000": 13.89,
+    "msci_world_tv": 6.25
+  },
+  "api_mean_confidence": {
+    "sp500": 0.85,
+    "russell2000": 0.81,
+    "msci_world_tv": 0.874
+  },
+  "fallback_company_share_pct": {
+    "sp500": 10.34,
+    "russell2000": 76.85,
+    "sp500_weight_pct": 4.14,
+    "weight_note": "S&P: 52 Fallback-Titel, 4,14 % Indexgewicht (frueherer Lauf); Russell: Gewicht nicht in weights-CSV"
+  },
+  "error_rate_summary": [
+    {
+      "source": "sp500",
+      "metric": "clear_error",
+      "k": 1,
+      "n": 25,
+      "rate_pct": 4.0,
+      "ci95_low_pct": 0.7096233501987265,
+      "ci95_high_pct": 19.544063736193735
+    },
+    {
+      "source": "sp500",
+      "metric": "borderline",
+      "k": 2,
+      "n": 25,
+      "rate_pct": 8.0,
+      "ci95_low_pct": 2.2220401284847564,
+      "ci95_high_pct": 24.966108950395313
+    },
+    {
+      "source": "sp500",
+      "metric": "clear_plus_borderline",
+      "k": 3,
+      "n": 25,
+      "rate_pct": 12.0,
+      "ci95_low_pct": 4.166817150440358,
+      "ci95_high_pct": 29.95579392092732
+    },
+    {
+      "source": "russell2000",
+      "metric": "clear_error",
+      "k": 1,
+      "n": 25,
+      "rate_pct": 4.0,
+      "ci95_low_pct": 0.7096233501987265,
+      "ci95_high_pct": 19.544063736193735
+    },
+    {
+      "source": "russell2000",
+      "metric": "borderline",
+      "k": 5,
+      "n": 25,
+      "rate_pct": 20.0,
+      "ci95_low_pct": 8.860584686802571,
+      "ci95_high_pct": 39.13095036954033
+    },
+    {
+      "source": "russell2000",
+      "metric": "clear_plus_borderline",
+      "k": 6,
+      "n": 25,
+      "rate_pct": 24.0,
+      "ci95_low_pct": 11.496313693401444,
+      "ci95_high_pct": 43.42968335542908
+    },
+    {
+      "source": "msci_world_tv",
+      "metric": "clear_error",
+      "k": 3,
+      "n": 25,
+      "rate_pct": 12.0,
+      "ci95_low_pct": 4.166817150440358,
+      "ci95_high_pct": 29.95579392092732
+    },
+    {
+      "source": "msci_world_tv",
+      "metric": "borderline",
+      "k": 7,
+      "n": 25,
+      "rate_pct": 28.0,
+      "ci95_low_pct": 14.283853850956563,
+      "ci95_high_pct": 47.576605190361576
+    },
+    {
+      "source": "msci_world_tv",
+      "metric": "clear_plus_borderline",
+      "k": 10,
+      "n": 25,
+      "rate_pct": 40.0,
+      "ci95_low_pct": 23.403302377747973,
+      "ci95_high_pct": 59.26054264103301
+    },
+    {
+      "source": "all",
+      "metric": "clear_error",
+      "k": 5,
+      "n": 75,
+      "rate_pct": 6.666666666666667,
+      "ci95_low_pct": 2.881006289949372,
+      "ci95_high_pct": 14.675060058560469
+    },
+    {
+      "source": "all",
+      "metric": "borderline",
+      "k": 14,
+      "n": 75,
+      "rate_pct": 18.666666666666668,
+      "ci95_low_pct": 11.458109606529085,
+      "ci95_high_pct": 28.928584522393418
+    },
+    {
+      "source": "all",
+      "metric": "clear_plus_borderline",
+      "k": 19,
+      "n": 75,
+      "rate_pct": 25.333333333333332,
+      "ci95_low_pct": 16.860049363552168,
+      "ci95_high_pct": 36.210326865599605
+    }
+  ],
+  "geo_cases": [
+    {
+      "source": "sp500",
+      "n_geo_in_sample": 1,
+      "geo_correct": 0,
+      "geo_borderline": 0,
+      "geo_clear_error": 1
+    },
+    {
+      "source": "russell2000",
+      "n_geo_in_sample": 3,
+      "geo_correct": 1,
+      "geo_borderline": 1,
+      "geo_clear_error": 1
+    },
+    {
+      "source": "msci_world_tv",
+      "n_geo_in_sample": 2,
+      "geo_correct": 2,
+      "geo_borderline": 0,
+      "geo_clear_error": 0
+    },
+    {
+      "source": "all",
+      "n_geo_in_sample": 6,
+      "geo_correct": 3,
+      "geo_borderline": 1,
+      "geo_clear_error": 2
+    }
+  ],
+  "clear_errors": [
+    {
+      "source": "sp500",
+      "ticker": "P",
+      "segment_name": "Product Revenue",
+      "weight_pct": 59.477060162842236,
+      "ai_choice": "GEOGRAPHIC_OR_GENERIC",
+      "expected_choice": "B2B_TECH_IP",
+      "confidence": 0.6292871304398433,
+      "note": "Everpure/Hardware-Produkt, AI GEO statt B2B Tech"
+    },
+    {
+      "source": "russell2000",
+      "ticker": "QLYS",
+      "segment_name": "Direct Revenue",
+      "weight_pct": 46.98021476986566,
+      "ai_choice": "GEOGRAPHIC_OR_GENERIC",
+      "expected_choice": "B2B_TECH_IP",
+      "confidence": 0.4401305467848538,
+      "note": "Qualys Direct Revenue, AI GEO statt B2B Tech"
+    },
+    {
+      "source": "msci_world_tv",
+      "ticker": "EURONEXT:DSY",
+      "segment_name": "Services",
+      "weight_pct": 9.5369,
+      "ai_choice": "CONSUMER_PCE",
+      "expected_choice": "B2B_TECH_IP",
+      "confidence": 0.9494018851213032,
+      "note": "Dassault Systèmes Services, AI Consumer statt B2B Software"
+    },
+    {
+      "source": "msci_world_tv",
+      "ticker": "TSX:NTR",
+      "segment_name": "Retail",
+      "weight_pct": 65.4677,
+      "ai_choice": "CONSUMER_PCE",
+      "expected_choice": "INDUSTRIALS_GFCF",
+      "confidence": 0.6826280708417096,
+      "note": "Nutrien Retail = Agrar-Inputs an Landwirte, AI Consumer"
+    },
+    {
+      "source": "msci_world_tv",
+      "ticker": "NYSE:JBL",
+      "segment_name": "Connected Living and Digital Commerce",
+      "weight_pct": 14.9858,
+      "ai_choice": "CONSUMER_PCE",
+      "expected_choice": "B2B_TECH_IP",
+      "confidence": 0.8105201931951758,
+      "note": "Jabil Contract Manufacturing B2B, AI Consumer"
+    }
+  ]
+}

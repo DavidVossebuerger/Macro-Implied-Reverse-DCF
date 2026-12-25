@@ -1,0 +1,70 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Office / LaTeX temporary files
+~$*
+*.aux
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.bbl
+*.blg
+
+# Agent / OS
+.freebuff/
+.DS_Store
+Thumbs.db
+
+# Raw and large data (local only)
+data/raw/
+data/dow/
+data/dow_family/
+data/russell2000/
+data/sp500/
+data/pplx_financials/
+data/yfinance_ohlc/
+data/legacy_nasdaq100/
+data/cache/
+data/macro/*
+!data/macro/pce_quarterly.csv
+!data/macro/country_bucket_forward.csv
+!data/macro/country_proxy_map.csv
+!data/macro/te_country_series.csv
+data/msci_world/pplx_xlsx/
+data/msci_world/pplx_meta/
+data/msci_world/iShares-Core-MSCI-World-UCITS-ETF_fund.xls
+data/msci_world/profile_cache.json
+data/tradingview_segments/raw/
+data/tradingview_segments/tradingview_segments.csv
+data/tradingview_segments/symbol_search_cache.json
+data/tradingview_segments/scraper.log
+
+# Runtime caches (quotes, FX) and generated caches
+runtime/
+*.pkl
+reverse_dcf_models/
+sp500_reverse_dcf_models/
+archive/company_workbooks/
+
+# Local dashboard and deployment (kept out of the research repo)
+dashboard/
+.streamlit/
+deploy/
+.dockerignore
+scripts/build_live_refresh_inputs.py
+data/runtime/
+
+# Single final documentation: README.md only (generated module notes stay local)
+docs/
+results/**/*.md
+
+# Secrets
+.env
+.env.*

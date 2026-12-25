@@ -1,0 +1,24 @@
+﻿metric,value,unit,note
+ndx_constituents,101.0,Anzahl,"101 Aktien im QQQ-/Nasdaq-100-Holdings (ETFIQ/Invesco, 11.12.2026)"
+qqq_raw_equity_weight_pct,99.82000000000001,%,Rohgewicht der 101 Aktien in QQQ
+qqq_cash_other_pct,0.1799999999999926,%,"Cash/Kollateral/Contra-Future in QQQ, ausgeschlossen und auf 100% normiert"
+universe_constituents,101.0,Anzahl,Unser Modelluniversum = Nasdaq 100 (1:1 gematcht)
+paired_constituents,80.0,Anzahl,Implied 5J-CAGR und g_expected vorhanden
+paired_weight_pct,82.05770386696054,%,Summe NDX-Gewicht der paarweise verfügbaren Ticker
+weighted_implied_5y_cagr_pct,43.09868202558752,%,Gewichtet mit NDX-Gewichten
+weighted_g_expected_pct,14.518565457547329,%,Gewichtet mit NDX-Gewichten
+weighted_gap_pp,28.58011656804019,pp,Overpricing-Kennzahl: Implied minus g_expected
+weighted_median_gap_pp,22.79782799654808,pp,Gewichteter Median der Einzel-Gaps
+positive_gap_weight_share_pct,78.2322060798437,%,Anteil am paarweisen Gewicht mit Gap > 0
+negative_gap_weight_share_pct,21.767793920156272,%,Anteil am paarweisen Gewicht mit Gap < 0
+ex_extreme_implied_over_100pct_weighted_gap_pp,16.401093171031953,pp,ohne 5 Titel mit Implied > 100% (verbleibendes Gewicht 75.09%)
+full_ndx_min_contribution_pp,23.452187418234544,pp,Summe w_i*Gap_i/100 über paarweise Titel; nicht abgedeckte Titel = 0 Gap unterstellt
+uncovered_ndx_weight_pct,17.942296133039463,%,NDX-Gewicht ohne paarweisen Gap
+top10_weight_pct,44.80064115407734,%,Gewicht der Top-10-NDX-Titel
+scenario_constituents,85.0,Anzahl,Basissample + 5 Titel mit Last-TTM-Implied statt fehlender DCF-Basis
+scenario_weight_pct,87.6177118813865,%,Abgedecktes NDX-Gewicht im Szenario + Last-TTM
+scenario_weighted_implied_5y_cagr_pct,42.822384483712,%,Gewichtet mit NDX-Gewichten; Last-TTM-Implied für die 5 Zusatztitel
+scenario_weighted_g_expected_pct,18.1460929802891,%,Gewichtet mit NDX-Gewichten
+scenario_weighted_gap_pp,24.67629150342289,pp,Overpricing-Kennzahl im Szenario + Last-TTM
+scenario_full_ndx_min_contribution_pp,21.620801992480125,pp,Summe w_i*Gap_i/100 im Szenario; nicht abgedeckte Titel = 0 Gap unterstellt
+scenario_uncovered_ndx_weight_pct,12.382288118613502,%,NDX-Gewicht ohne Gap im Szenario + Last-TTM

@@ -1,0 +1,36 @@
+{
+  "as_of": "2026-12-20",
+  "universe_positions": 1978,
+  "constituent_weight_pct": 99.25,
+  "tv_region_symbols_used": 1855,
+  "workbook_geo_tickers_used": 0,
+  "by_method": [
+    {
+      "geo_method": "tradingview_region_rule_ai",
+      "n": 1855,
+      "weight_pct": 95.13,
+      "weight_share_pct": 95.8,
+      "rule_share_wavg": 0.915,
+      "ai_share_wavg": 0.085
+    },
+    {
+      "geo_method": "home_country_block_fallback",
+      "n": 123,
+      "weight_pct": 4.12,
+      "weight_share_pct": 4.2,
+      "rule_share_wavg": 0.0,
+      "ai_share_wavg": 0.0
+    }
+  ],
+  "weighted_block_pct": {
+    "USA": 80.06,
+    "EUROZONE": 2.2,
+    "JAPAN": 0.28,
+    "UK": 0.91,
+    "CANADA": 1.4,
+    "SWITZERLAND": 0.15,
+    "CHINA_APAC": 4.21,
+    "REST_WORLD": 10.79
+  },
+  "geo_label_ai_errors": 0
+}

@@ -1,0 +1,523 @@
+symbol,exchange,ticker,name,price,currency,country,market_cap_basic,sector,type,tradingview_url
+IDX:BBCA,IDX,BBCA,PT Bank Central Asia Tbk,5975,IDR,Indonesia,37278374175,Finance,stock,https://www.tradingview.com/symbols/IDX-BBCA/
+IDX:BBRI,IDX,BBRI,PT Bank Rakyat Indonesia (Persero) Tbk Class B,3040,IDR,Indonesia,23463118489.599358,Finance,stock,https://www.tradingview.com/symbols/IDX-BBRI/
+IDX:BMRI,IDX,BMRI,PT Bank Mandiri (Persero) Tbk,3890,IDR,Indonesia,19041755309.93232,Finance,stock,https://www.tradingview.com/symbols/IDX-BMRI/
+IDX:AMMN,IDX,AMMN,PT Amman Mineral Internasional Tbk,3750,IDR,Indonesia,14410820430,Non-Energy Minerals,stock,https://www.tradingview.com/symbols/IDX-AMMN/
+IDX:ASII,IDX,ASII,PT Astra International Tbk,5600,IDR,Indonesia,12187572962.695326,Producer Manufacturing,stock,https://www.tradingview.com/symbols/IDX-ASII/
+IDX:TLKM,IDX,TLKM,PT Telkom Indonesia (Persero) Tbk Class B,2200,IDR,Indonesia,11287149204.48894,Communications,stock,https://www.tradingview.com/symbols/IDX-TLKM/
+IDX:SMMA,IDX,SMMA,PT Sinar Mas Multiartha Tbk Class A,21125,IDR,Indonesia,7263913540.169322,Finance,stock,https://www.tradingview.com/symbols/IDX-SMMA/
+IDX:BBNI,IDX,BBNI,PT Bank Negara Indonesia (Persero) Tbk Class B,3320,IDR,Indonesia,6441591825.1728,Finance,stock,https://www.tradingview.com/symbols/IDX-BBNI/
+IDX:TPIA,IDX,TPIA,PT Chandra Asri Pacific Tbk,1255,IDR,Indonesia,5605948237.5,Process Industries,stock,https://www.tradingview.com/symbols/IDX-TPIA/
+IDX:CASA,IDX,CASA,PT Capital Financial Indonesia Tbk,1875,IDR,Indonesia,5515722290.039076,Finance,stock,https://www.tradingview.com/symbols/IDX-CASA/
+IDX:UNTR,IDX,UNTR,PT United Tractors Tbk,24275,IDR,Indonesia,4873524934.790034,Energy Minerals,stock,https://www.tradingview.com/symbols/IDX-UNTR/
+IDX:ICBP,IDX,ICBP,PT Indofood CBP Sukses Makmur Tbk,6750,IDR,Indonesia,4203534811.8163857,Consumer Non-Durables,stock,https://www.tradingview.com/symbols/IDX-ICBP/
+IDX:EMAS,IDX,EMAS,PT Merdeka Gold Resources Tbk,4800,IDR,Indonesia,3802460246.3671737,Non-Energy Minerals,stock,https://www.tradingview.com/symbols/IDX-EMAS/
+IDX:AADI,IDX,AADI,Pt Adaro Andalan Indonesia Tbk,9250,IDR,Indonesia,3794941859.9853597,Energy Minerals,stock,https://www.tradingview.com/symbols/IDX-AADI/
+IDX:ADRO,IDX,ADRO,PT Alamtri Resources Indonesia Tbk,2360,IDR,Indonesia,3484149206.484348,Energy Minerals,stock,https://www.tradingview.com/symbols/IDX-ADRO/
+IDX:INDF,IDX,INDF,PT Indofood Sukses Makmur Tbk,7400,IDR,Indonesia,3354561669.726576,Consumer Non-Durables,stock,https://www.tradingview.com/symbols/IDX-INDF/
+IDX:ANTM,IDX,ANTM,PT ANTAM (Persero) Tbk,2580,IDR,Indonesia,3283083199.82412,Non-Energy Minerals,stock,https://www.tradingview.com/symbols/IDX-ANTM/
+IDX:BRPT,IDX,BRPT,PT Barito Pacific Tbk,610,IDR,Indonesia,3044423884.21875,Non-Energy Minerals,stock,https://www.tradingview.com/symbols/IDX-BRPT/
+IDX:UNVR,IDX,UNVR,PT Unilever Indonesia Tbk,1415,IDR,Indonesia,3004695142.382826,Consumer Non-Durables,stock,https://www.tradingview.com/symbols/IDX-UNVR/
+IDX:BUMI,IDX,BUMI,PT Bumi Resources Tbk Class A,131,IDR,Indonesia,2546618216.0625,Energy Minerals,stock,https://www.tradingview.com/symbols/IDX-BUMI/
+IDX:MDKA,IDX,MDKA,PT Merdeka Copper Gold Tbk,1870,IDR,Indonesia,2464597559.53125,Non-Energy Minerals,stock,https://www.tradingview.com/symbols/IDX-MDKA/
+IDX:ISAT,IDX,ISAT,PT Indosat Tbk Class B,1340,IDR,Indonesia,2351084088.940074,Communications,stock,https://www.tradingview.com/symbols/IDX-ISAT/
+IDX:MBMA,IDX,MBMA,PT Merdeka Battery Materials Tbk,388,IDR,Indonesia,2321037439.03125,Non-Energy Minerals,stock,https://www.tradingview.com/symbols/IDX-MBMA/
+IDX:ADMR,IDX,ADMR,PT Alamtri Minerals Indonesia Tbk,1030,IDR,Indonesia,2273875307.5781517,Energy Minerals,stock,https://www.tradingview.com/symbols/IDX-ADMR/
+IDX:AMRT,IDX,AMRT,PT Sumber Alfaria Trijaya,1000,IDR,Indonesia,2253534826.992174,Retail Trade,stock,https://www.tradingview.com/symbols/IDX-AMRT/
+IDX:IMPC,IDX,IMPC,PT Impack Pratama Industri Tbk,735,IDR,Indonesia,2179258830,Producer Manufacturing,stock,https://www.tradingview.com/symbols/IDX-IMPC/
+IDX:PGAS,IDX,PGAS,PT Perusahaan Gas Negara (Persero) Tbk Class B,1555,IDR,Indonesia,2015923789.77066,Utilities,stock,https://www.tradingview.com/symbols/IDX-PGAS/
+IDX:INCO,IDX,INCO,PT Vale Indonesia Tbk,3570,IDR,Indonesia,1969253458.59375,Non-Energy Minerals,stock,https://www.tradingview.com/symbols/IDX-INCO/
+IDX:CPIN,IDX,CPIN,PT Charoen Pokphand Indonesia Tbk,2080,IDR,Indonesia,1868388120,Process Industries,stock,https://www.tradingview.com/symbols/IDX-CPIN/
+IDX:CUAN,IDX,CUAN,PT Petrindo Jaya Kreasi Tbk,316,IDR,Indonesia,1857609877.78125,Non-Energy Minerals,stock,https://www.tradingview.com/symbols/IDX-CUAN/
+IDX:KLBF,IDX,KLBF,PT Kalbe Farma Tbk,785,IDR,Indonesia,1845298089.140652,Health Technology,stock,https://www.tradingview.com/symbols/IDX-KLBF/
+IDX:CMRY,IDX,CMRY,PT Cisarua Mountain Dairy Tbk,4150,IDR,Indonesia,1833863959.3359237,Distribution Services,stock,https://www.tradingview.com/symbols/IDX-CMRY/
+IDX:EXCL,IDX,EXCL,PT XLSMART Telecom Sejahtera Tbk,1855,IDR,Indonesia,1812522967.382826,Communications,stock,https://www.tradingview.com/symbols/IDX-EXCL/
+IDX:PTBA,IDX,PTBA,PT Bukit Asam (Persero) Tbk,2940,IDR,Indonesia,1805100174.047412,Energy Minerals,stock,https://www.tradingview.com/symbols/IDX-PTBA/
+IDX:BRMS,IDX,BRMS,PT Bumi Resources Minerals Tbk Class A,232,IDR,Indonesia,1791583216.3125,Non-Energy Minerals,stock,https://www.tradingview.com/symbols/IDX-BRMS/
+IDX:TAPG,IDX,TAPG,PT Triputra Agro Persada Tbk,1680,IDR,Indonesia,1774221416.015652,Process Industries,stock,https://www.tradingview.com/symbols/IDX-TAPG/
+IDX:MYOR,IDX,MYOR,PT Mayora Indah Tbk,1495,IDR,Indonesia,1762759846.40625,Consumer Non-Durables,stock,https://www.tradingview.com/symbols/IDX-MYOR/
+IDX:GGRM,IDX,GGRM,PT Gudang Garam Tbk,16500,IDR,Indonesia,1672802224.365258,Consumer Non-Durables,stock,https://www.tradingview.com/symbols/IDX-GGRM/
+IDX:INKP,IDX,INKP,PT Indah Kiat Pulp & Paper Tbk,5675,IDR,Indonesia,1632267751.245102,Process Industries,stock,https://www.tradingview.com/symbols/IDX-INKP/
+IDX:ITMG,IDX,ITMG,PT Indo Tambangraya Megah Tbk,24875,IDR,Indonesia,1522348018.2861478,Energy Minerals,stock,https://www.tradingview.com/symbols/IDX-ITMG/
+IDX:MEDC,IDX,MEDC,PT Medco Energi Internasional Tbk,1125,IDR,Indonesia,1509219038.496114,Energy Minerals,stock,https://www.tradingview.com/symbols/IDX-MEDC/
+IDX:GOTO,IDX,GOTO,PT GoTo Gojek Tokopedia Tbk,24,IDR,Indonesia,1314550809,Technology Services,stock,https://www.tradingview.com/symbols/IDX-GOTO/
+IDX:AKRA,IDX,AKRA,PT AKR Corporindo Tbk,1195,IDR,Indonesia,1284501640.253886,Distribution Services,stock,https://www.tradingview.com/symbols/IDX-AKRA/
+IDX:ENRG,IDX,ENRG,PT Energi Mega Persada Tbk,585,IDR,Indonesia,1226485008.984348,Energy Minerals,stock,https://www.tradingview.com/symbols/IDX-ENRG/
+IDX:TINS,IDX,TINS,PT TIMAH (Persero) Tbk,2890,IDR,Indonesia,1158274535.78052,Non-Energy Minerals,stock,https://www.tradingview.com/symbols/IDX-TINS/
+IDX:PTRO,IDX,PTRO,PT Petrosea Tbk,2110,IDR,Indonesia,1136399684.0625,Industrial Services,stock,https://www.tradingview.com/symbols/IDX-PTRO/
+IDX:INTP,IDX,INTP,PT Indocement Tunggal Prakarsa Tbk,5975,IDR,Indonesia,1125563657.1899219,Non-Energy Minerals,stock,https://www.tradingview.com/symbols/IDX-INTP/
+IDX:ARCI,IDX,ARCI,PT Archi Indonesia Tbk,845,IDR,Indonesia,1124219250,Non-Energy Minerals,stock,https://www.tradingview.com/symbols/IDX-ARCI/
+IDX:ULTJ,IDX,ULTJ,PT Ultrajaya Milk Industry & Trading Co. Tbk,2000,IDR,Indonesia,1100542821.328152,Consumer Non-Durables,stock,https://www.tradingview.com/symbols/IDX-ULTJ/
+IDX:JSMR,IDX,JSMR,PT Jasa Marga (Persero) Tbk Class B,2830,IDR,Indonesia,1085632431.389838,Transportation,stock,https://www.tradingview.com/symbols/IDX-JSMR/
+IDX:AVIA,IDX,AVIA,PT Avia Avian Tbk,324,IDR,Indonesia,1070557425,Process Industries,stock,https://www.tradingview.com/symbols/IDX-AVIA/
+IDX:TOWR,IDX,TOWR,PT Sarana Menara Nusantara Tbk,348,IDR,Indonesia,1067087072.8125,Finance,stock,https://www.tradingview.com/symbols/IDX-TOWR/
+IDX:MIKA,IDX,MIKA,PT Mitra Keluarga Karyasehat Tbk,1350,IDR,Indonesia,1041637124.619144,Health Services,stock,https://www.tradingview.com/symbols/IDX-MIKA/
+IDX:MDIY,IDX,MDIY,PT Daya Intiguna Yasa Tbk,770,IDR,Indonesia,1020210899.414076,Retail Trade,stock,https://www.tradingview.com/symbols/IDX-MDIY/
+IDX:AALI,IDX,AALI,PT Astra Agro Lestari Tbk,9425,IDR,Indonesia,984766796.575902,Process Industries,stock,https://www.tradingview.com/symbols/IDX-AALI/
+IDX:PNBN,IDX,PNBN,PT Bank Pan Indonesia Tbk,700,IDR,Indonesia,942792560.15625,Finance,stock,https://www.tradingview.com/symbols/IDX-PNBN/
+IDX:MAPA,IDX,MAPA,PT MAP Aktif Adiperkasa Tbk,600,IDR,Indonesia,877353120,Retail Trade,stock,https://www.tradingview.com/symbols/IDX-MAPA/
+IDX:JPFA,IDX,JPFA,PT Japfa Comfeed Indonesia Tbk Class A,1275,IDR,Indonesia,806333213.320326,Process Industries,stock,https://www.tradingview.com/symbols/IDX-JPFA/
+IDX:PWON,IDX,PWON,PT Pakuwon Jati Tbk,320,IDR,Indonesia,806191730.15625,Finance,stock,https://www.tradingview.com/symbols/IDX-PWON/
+IDX:NSSS,IDX,NSSS,PT Nusantara Sawit Sejahtera Tbk,605,IDR,Indonesia,777597238.3007879,Process Industries,stock,https://www.tradingview.com/symbols/IDX-NSSS/
+IDX:EMTK,IDX,EMTK,PT Elang Mahkota Teknologi Tbk,252,IDR,Indonesia,771880483.6875,Consumer Services,stock,https://www.tradingview.com/symbols/IDX-EMTK/
+IDX:DEWA,IDX,DEWA,PT Darma Henwa Tbk,238,IDR,Indonesia,752109099.161472,Energy Minerals,stock,https://www.tradingview.com/symbols/IDX-DEWA/
+IDX:AUTO,IDX,AUTO,PT Astra Otoparts Tbk,2790,IDR,Indonesia,736551583.330068,Producer Manufacturing,stock,https://www.tradingview.com/symbols/IDX-AUTO/
+IDX:VKTR,IDX,VKTR,PT VKTR Teknologi Mobilitas Tbk,216,IDR,Indonesia,736020000,Consumer Durables,stock,https://www.tradingview.com/symbols/IDX-VKTR/
+IDX:DSNG,IDX,DSNG,PT Dharma Satya Nusantara Tbk,1300,IDR,Indonesia,731357236.8457199,Non-Energy Minerals,stock,https://www.tradingview.com/symbols/IDX-DSNG/
+IDX:POWR,IDX,POWR,PT Cikarang Listrindo Tbk,850,IDR,Indonesia,719047477.0019699,Utilities,stock,https://www.tradingview.com/symbols/IDX-POWR/
+IDX:BSIM,IDX,BSIM,PT Bank Sinarmas Tbk,680,IDR,Indonesia,713330745.117174,Finance,stock,https://www.tradingview.com/symbols/IDX-BSIM/
+IDX:CARE,IDX,CARE,PT Metro Healthcare Indonesia Tbk,392,IDR,Indonesia,696654000,Health Services,stock,https://www.tradingview.com/symbols/IDX-CARE/
+IDX:CBDK,IDX,CBDK,PT Bangun Kosambi Sukses Tbk,2230,IDR,Indonesia,694899196.699212,Finance,stock,https://www.tradingview.com/symbols/IDX-CBDK/
+IDX:BBTN,IDX,BBTN,PT Bank Tabungan Negara (Persero) Tbk,905,IDR,Indonesia,678284694.804186,Finance,stock,https://www.tradingview.com/symbols/IDX-BBTN/
+IDX:BFIN,IDX,BFIN,PT BFI Finance Indonesia Tbk,720,IDR,Indonesia,556281335.390652,Finance,stock,https://www.tradingview.com/symbols/IDX-BFIN/
+IDX:BUKA,IDX,BUKA,PT Bukalapak.com Tbk,98,IDR,Indonesia,540389196.140652,Retail Trade,stock,https://www.tradingview.com/symbols/IDX-BUKA/
+IDX:BNBR,IDX,BNBR,PT Bakrie & Brothers Tbk Class A,39,IDR,Indonesia,540366882.75,Industrial Services,stock,https://www.tradingview.com/symbols/IDX-BNBR/
+IDX:SIDO,IDX,SIDO,PT Industri Jamu dan Farmasi Sido Muncul Tbk,330,IDR,Indonesia,527259118.5,Health Technology,stock,https://www.tradingview.com/symbols/IDX-SIDO/
+IDX:LSIP,IDX,LSIP,PT Perusahaan Perkebunan London Sumatra Indonesia Tbk,1400,IDR,Indonesia,517210643.01267,Process Industries,stock,https://www.tradingview.com/symbols/IDX-LSIP/
+IDX:SMGR,IDX,SMGR,PT Semen Indonesia (Persero) Tbk,1430,IDR,Indonesia,516481509.803256,Non-Energy Minerals,stock,https://www.tradingview.com/symbols/IDX-SMGR/
+IDX:SMSM,IDX,SMSM,PT Selamat Sempurna Tbk,1675,IDR,Indonesia,514652810.932602,Producer Manufacturing,stock,https://www.tradingview.com/symbols/IDX-SMSM/
+IDX:SINI,IDX,SINI,PT Singaraja Putra Tbk,7600,IDR,Indonesia,499999500,Consumer Services,stock,https://www.tradingview.com/symbols/IDX-SINI/
+IDX:SGER,IDX,SGER,PT Sumber Global Energy Tbk,570,IDR,Indonesia,488181995.507826,Non-Energy Minerals,stock,https://www.tradingview.com/symbols/IDX-SGER/
+IDX:BHAT,IDX,BHAT,PT Bhakti Multi Artha Tbk,1770,IDR,Indonesia,477900000,Commercial Services,stock,https://www.tradingview.com/symbols/IDX-BHAT/
+IDX:GOOD,IDX,GOOD,PT Garudafood Putra Putri Jaya Tbk,240,IDR,Indonesia,473787984.375,Consumer Non-Durables,stock,https://www.tradingview.com/symbols/IDX-GOOD/
+IDX:BUVA,IDX,BUVA,PT Bukit Uluwatu Villa Tbk,300,IDR,Indonesia,468585635.976576,Consumer Services,stock,https://www.tradingview.com/symbols/IDX-BUVA/
+IDX:RAJA,IDX,RAJA,PT Rukun Raharja Tbk,458,IDR,Indonesia,451959652.546848,Utilities,stock,https://www.tradingview.com/symbols/IDX-RAJA/
+IDX:BTPS,IDX,BTPS,PT Bank BTPN Syariah Tbk,1085,IDR,Indonesia,442919190.102534,Finance,stock,https://www.tradingview.com/symbols/IDX-BTPS/
+IDX:HRUM,IDX,HRUM,PT Harum Energy Tbk,615,IDR,Indonesia,442112348.49611396,Energy Minerals,stock,https://www.tradingview.com/symbols/IDX-HRUM/
+IDX:CTRA,IDX,CTRA,PT Ciputra Development Tbk,438,IDR,Indonesia,435825053.296848,Finance,stock,https://www.tradingview.com/symbols/IDX-CTRA/
+IDX:ESSA,IDX,ESSA,PT ESSA Industries Indonesia Tbk,468,IDR,Indonesia,429778611.28125,Energy Minerals,stock,https://www.tradingview.com/symbols/IDX-ESSA/
+IDX:BSDE,IDX,BSDE,PT Bumi Serpong Damai Tbk,376,IDR,Indonesia,429142895.859348,Finance,stock,https://www.tradingview.com/symbols/IDX-BSDE/
+IDX:SIMP,IDX,SIMP,PT Salim Ivomas Pratama Tbk,520,IDR,Indonesia,426431572.734348,Consumer Non-Durables,stock,https://www.tradingview.com/symbols/IDX-SIMP/
+IDX:ABMM,IDX,ABMM,PT ABM Investama Tbk,2870,IDR,Indonesia,425198808.632826,Energy Minerals,stock,https://www.tradingview.com/symbols/IDX-ABMM/
+IDX:NATO,IDX,NATO,PT Olympus Strategic Indonesia Tbk,965,IDR,Indonesia,414777611.25,Consumer Services,stock,https://www.tradingview.com/symbols/IDX-NATO/
+IDX:RATU,IDX,RATU,PT Raharja Energi Cepu Tbk,3150,IDR,Indonesia,406410993.10546196,Miscellaneous,stock,https://www.tradingview.com/symbols/IDX-RATU/
+IDX:BJBR,IDX,BJBR,PT Bank Pembangunan Daerah Jawa Barat & Banten Tbk,715,IDR,Indonesia,403392175.83986396,Finance,stock,https://www.tradingview.com/symbols/IDX-BJBR/
+IDX:BJTM,IDX,BJTM,PT Bank Pembangunan Daerah Jawa Timur Tbk Class B,500,IDR,Indonesia,402175099.6875,Finance,stock,https://www.tradingview.com/symbols/IDX-BJTM/
+IDX:ERAA,IDX,ERAA,PT Erajaya Swasembada Tbk,466,IDR,Indonesia,401785880.132826,Distribution Services,stock,https://www.tradingview.com/symbols/IDX-ERAA/
+IDX:PKPK,IDX,PKPK,PT Paragon Karya Perkasa Tbk,6150,IDR,Indonesia,398520000,Industrial Services,stock,https://www.tradingview.com/symbols/IDX-PKPK/
+IDX:DMAS,IDX,DMAS,PT Puradelta Lestari Tbk,155,IDR,Indonesia,398212811.92967397,Finance,stock,https://www.tradingview.com/symbols/IDX-DMAS/
+IDX:INDY,IDX,INDY,PT Indika Energy Tbk,1400,IDR,Indonesia,393323507.226576,Energy Minerals,stock,https://www.tradingview.com/symbols/IDX-INDY/
+IDX:MIDI,IDX,MIDI,PT Midi Utama Indonesia Tbk,216,IDR,Indonesia,386378245.546848,Retail Trade,stock,https://www.tradingview.com/symbols/IDX-MIDI/
+IDX:BOGA,IDX,BOGA,PT Apollo Global Interactive Tbk,1815,IDR,Indonesia,376891427.724606,Retail Trade,stock,https://www.tradingview.com/symbols/IDX-BOGA/
+IDX:HEAL,IDX,HEAL,PT Medikaloka Hermina Tbk,452,IDR,Indonesia,371416178.988288,Health Services,stock,https://www.tradingview.com/symbols/IDX-HEAL/
+IDX:ARTO,IDX,ARTO,PT Bank Jago Tbk,500,IDR,Indonesia,365273795.953152,Finance,stock,https://www.tradingview.com/symbols/IDX-ARTO/
+IDX:SCMA,IDX,SCMA,PT Surya Citra Media Tbk,125,IDR,Indonesia,361284479.71875,Consumer Services,stock,https://www.tradingview.com/symbols/IDX-SCMA/
+IDX:RMKE,IDX,RMKE,PT RMK Energy Tbk,294,IDR,Indonesia,344925000,Distribution Services,stock,https://www.tradingview.com/symbols/IDX-RMKE/
+IDX:ACES,IDX,ACES,PT Aspirasi Hidup Indonesia Tbk,376,IDR,Indonesia,343319574.515652,Retail Trade,stock,https://www.tradingview.com/symbols/IDX-ACES/
+IDX:BKSL,IDX,BKSL,PT Sentul City Tbk,35,IDR,Indonesia,335082363.46875,Finance,stock,https://www.tradingview.com/symbols/IDX-BKSL/
+IDX:HRTA,IDX,HRTA,PT Hartadinata Abadi Tbk,1310,IDR,Indonesia,333236808.632826,Consumer Durables,stock,https://www.tradingview.com/symbols/IDX-HRTA/
+IDX:BBKP,IDX,BBKP,PT Bank KB Indonesia Tbk Class B,32,IDR,Indonesia,324669654,Finance,stock,https://www.tradingview.com/symbols/IDX-BBKP/
+IDX:MSIN,IDX,MSIN,PT MNC Digital Entertainment Tbk,100,IDR,Indonesia,316864073.17967397,Consumer Services,stock,https://www.tradingview.com/symbols/IDX-MSIN/
+IDX:WSKT,IDX,WSKT,PT Waskita Karya (Persero) Tbk Class B,202,IDR,Indonesia,314224668.15156,Industrial Services,stock,https://www.tradingview.com/symbols/IDX-WSKT/
+IDX:YULE,IDX,YULE,PT Yulie Sekuritas Indonesia Tbk,3600,IDR,Indonesia,291370478.90625,Finance,stock,https://www.tradingview.com/symbols/IDX-YULE/
+IDX:MTLA,IDX,MTLA,PT Metropolitan Land Tbk,700,IDR,Indonesia,289363780.371114,Finance,stock,https://www.tradingview.com/symbols/IDX-MTLA/
+IDX:UNIC,IDX,UNIC,PT Unggul Indah Cahaya Tbk,13950,IDR,Indonesia,288763513.385022,Consumer Non-Durables,stock,https://www.tradingview.com/symbols/IDX-UNIC/
+IDX:APIC,IDX,APIC,PT Pacific Strategic Financial Tbk Class A,434,IDR,Indonesia,275755345.52342397,Finance,stock,https://www.tradingview.com/symbols/IDX-APIC/
+IDX:MTDL,IDX,MTDL,PT Metrodata Electronics Tbk,400,IDR,Indonesia,265180689.84375,Electronic Technology,stock,https://www.tradingview.com/symbols/IDX-MTDL/
+IDX:SMDR,IDX,SMDR,PT Samudera Indonesia Tbk,300,IDR,Indonesia,263516148.914076,Transportation,stock,https://www.tradingview.com/symbols/IDX-SMDR/
+IDX:PNLF,IDX,PNLF,PT Panin Financial Tbk,151,IDR,Indonesia,261107993.179674,Commercial Services,stock,https://www.tradingview.com/symbols/IDX-PNLF/
+IDX:CYBR,IDX,CYBR,PT ITSEC Asia Tbk,350,IDR,Indonesia,260758077.29296198,Technology Services,stock,https://www.tradingview.com/symbols/IDX-CYBR/
+IDX:BIPI,IDX,BIPI,PT Astrindo Nusantara Infrastruktur Tbk,78,IDR,Indonesia,258026291.015652,Energy Minerals,stock,https://www.tradingview.com/symbols/IDX-BIPI/
+IDX:ALDO,IDX,ALDO,PT Alkindo Naratama Tbk,1795,IDR,Indonesia,258017337.773424,Process Industries,stock,https://www.tradingview.com/symbols/IDX-ALDO/
+IDX:SSIA,IDX,SSIA,PT Surya Semesta Internusa Tbk,1065,IDR,Indonesia,251761664.135754,Industrial Services,stock,https://www.tradingview.com/symbols/IDX-SSIA/
+IDX:MPMX,IDX,MPMX,PT Mitra Pinasthika Mustika Tbk,1055,IDR,Indonesia,240392163.867174,Distribution Services,stock,https://www.tradingview.com/symbols/IDX-MPMX/
+IDX:TRIM,IDX,TRIM,PT Trimegah Sekuritas Indonesia Tbk,585,IDR,Indonesia,239938868.40822,Finance,stock,https://www.tradingview.com/symbols/IDX-TRIM/
+IDX:DRMA,IDX,DRMA,PT Dharma Polimetal Tbk,925,IDR,Indonesia,235058822.094708,Producer Manufacturing,stock,https://www.tradingview.com/symbols/IDX-DRMA/
+IDX:TUGU,IDX,TUGU,PT Asuransi Tugu Pratama Indonesia Tbk,1205,IDR,Indonesia,230401288.47657597,Finance,stock,https://www.tradingview.com/symbols/IDX-TUGU/
+IDX:COIN,IDX,COIN,PT Indokripto Koin Semesta Tbk,272,IDR,Indonesia,227117639.07421198,Miscellaneous,stock,https://www.tradingview.com/symbols/IDX-COIN/
+IDX:ELSA,IDX,ELSA,PT Elnusa Tbk,580,IDR,Indonesia,224647830,Energy Minerals,stock,https://www.tradingview.com/symbols/IDX-ELSA/
+IDX:SMRA,IDX,SMRA,PT Summarecon Agung Tbk,254,IDR,Indonesia,222865672.851576,Finance,stock,https://www.tradingview.com/symbols/IDX-SMRA/
+IDX:DKFT,IDX,DKFT,PT Central Omega Resources Tbk,725,IDR,Indonesia,209853428.37888598,Non-Energy Minerals,stock,https://www.tradingview.com/symbols/IDX-DKFT/
+IDX:GJTL,IDX,GJTL,PT Gajah Tunggal Tbk,1090,IDR,Indonesia,202269910.363794,Consumer Durables,stock,https://www.tradingview.com/symbols/IDX-GJTL/
+IDX:WIFI,IDX,WIFI,PT Solusi Sinergi Digital Tbk,710,IDR,Indonesia,202096453.88671198,Technology Services,stock,https://www.tradingview.com/symbols/IDX-WIFI/
+IDX:MARK,IDX,MARK,PT Mark Dynamics Indonesia Tbk,985,IDR,Indonesia,201096012.91993198,Non-Energy Minerals,stock,https://www.tradingview.com/symbols/IDX-MARK/
+IDX:TOTL,IDX,TOTL,PT Total Bangun Persada Tbk,1100,IDR,Indonesia,199791885.69577798,Industrial Services,stock,https://www.tradingview.com/symbols/IDX-TOTL/
+IDX:ARNA,IDX,ARNA,PT Arwana Citramulia Tbk,500,IDR,Indonesia,198285589.37989798,Producer Manufacturing,stock,https://www.tradingview.com/symbols/IDX-ARNA/
+IDX:UNSP,IDX,UNSP,PT Bakrie Sumatera Plantations Tbk,216,IDR,Indonesia,194676392.671848,Distribution Services,stock,https://www.tradingview.com/symbols/IDX-UNSP/
+IDX:LPPF,IDX,LPPF,PT MDS Retailing Tbk Class A,1620,IDR,Indonesia,193639662.070326,Retail Trade,stock,https://www.tradingview.com/symbols/IDX-LPPF/
+IDX:BIRD,IDX,BIRD,PT Blue Bird Tbk,1435,IDR,Indonesia,193212169.540992,Transportation,stock,https://www.tradingview.com/symbols/IDX-BIRD/
+IDX:JTPE,IDX,JTPE,PT Jasuindo Tiga Perkasa Tbk,520,IDR,Indonesia,192405558.515652,Commercial Services,stock,https://www.tradingview.com/symbols/IDX-JTPE/
+IDX:KRAS,IDX,KRAS,PT Krakatau Steel (Persero) Tbk Class B,179,IDR,Indonesia,182823462.310788,Non-Energy Minerals,stock,https://www.tradingview.com/symbols/IDX-KRAS/
+IDX:INET,IDX,INET,PT Sinergi Inti Andalan Prima Tbk,149,IDR,Indonesia,177640641.527364,Communications,stock,https://www.tradingview.com/symbols/IDX-INET/
+IDX:WIIM,IDX,WIIM,PT Wismilak Inti Makmur Tbk,1570,IDR,Indonesia,172924605.725112,Consumer Non-Durables,stock,https://www.tradingview.com/symbols/IDX-WIIM/
+IDX:ARKO,IDX,ARKO,PT Arkora Hydro Tbk,1155,IDR,Indonesia,172371222.59763598,Industrial Services,stock,https://www.tradingview.com/symbols/IDX-ARKO/
+IDX:BULL,IDX,BULL,PT Buana Lintas Lautan Tbk,212,IDR,Indonesia,172004708.777364,Transportation,stock,https://www.tradingview.com/symbols/IDX-BULL/
+IDX:ASGR,IDX,ASGR,PT Astra Graphia Tbk,2270,IDR,Indonesia,166790198.803716,Technology Services,stock,https://www.tradingview.com/symbols/IDX-ASGR/
+IDX:TBLA,IDX,TBLA,PT Tunas Baru Lampung Tbk,505,IDR,Indonesia,162532502.226576,Process Industries,stock,https://www.tradingview.com/symbols/IDX-TBLA/
+IDX:KPIG,IDX,KPIG,PT MNC Tourism Indonesia Tbk,28,IDR,Indonesia,162257019.75,Finance,stock,https://www.tradingview.com/symbols/IDX-KPIG/
+IDX:JECX,IDX,JECX,PT Nitrasanata Dharma Tbk,915,IDR,Indonesia,161620088.832,Health Services,stock,https://www.tradingview.com/symbols/IDX-JECX/
+IDX:KEEN,IDX,KEEN,PT Kencana Energi Lestari Tbk,810,IDR,Indonesia,159374604.375,Utilities,stock,https://www.tradingview.com/symbols/IDX-KEEN/
+IDX:PRDA,IDX,PRDA,PT Prodia Widyahusada Tbk,590,IDR,Indonesia,154912502.308392,Health Services,stock,https://www.tradingview.com/symbols/IDX-PRDA/
+IDX:SOCI,IDX,SOCI,PT Soechi Lines Tbk,354,IDR,Indonesia,154206505.265652,Transportation,stock,https://www.tradingview.com/symbols/IDX-SOCI/
+IDX:BANK,IDX,BANK,PT Bank Aladin Syariah Tbk,188,IDR,Indonesia,151668153.632826,Finance,stock,https://www.tradingview.com/symbols/IDX-BANK/
+IDX:TOBA,IDX,TOBA,PT TBS Energi Utama Tbk,336,IDR,Indonesia,149152223.601576,Industrial Services,stock,https://www.tradingview.com/symbols/IDX-TOBA/
+IDX:ISSP,IDX,ISSP,PT Steel Pipe Industry of Indonesia Tbk,396,IDR,Indonesia,148033020.867174,Non-Energy Minerals,stock,https://www.tradingview.com/symbols/IDX-ISSP/
+IDX:SFAN,IDX,SFAN,PT Surya Fajar Capital Tbk,1960,IDR,Indonesia,143935410.322242,Finance,stock,https://www.tradingview.com/symbols/IDX-SFAN/
+IDX:NIRO,IDX,NIRO,PT City Retail Developments Tbk,119,IDR,Indonesia,143848684.6875,Finance,stock,https://www.tradingview.com/symbols/IDX-NIRO/
+IDX:IATA,IDX,IATA,PT Karya Pacific Energy Tbk,86,IDR,Indonesia,141867165.234348,Distribution Services,stock,https://www.tradingview.com/symbols/IDX-IATA/
+IDX:LPKR,IDX,LPKR,PT Lippo Karawaci Tbk,39,IDR,Indonesia,141475336.171848,Finance,stock,https://www.tradingview.com/symbols/IDX-LPKR/
+IDX:AGRO,IDX,AGRO,PT Bank Raya Indonesia Tbk,105,IDR,Indonesia,137606628.41013598,Finance,stock,https://www.tradingview.com/symbols/IDX-AGRO/
+IDX:BEEF,IDX,BEEF,PT Estika Tata Tiara Tbk,320,IDR,Indonesia,136809965.683188,Consumer Non-Durables,stock,https://www.tradingview.com/symbols/IDX-BEEF/
+IDX:TRAM,IDX,TRAM,PT Trada Alam Minera Tbk,50,IDR,Indonesia,134037798.046848,Transportation,stock,https://www.tradingview.com/symbols/IDX-TRAM/
+IDX:HEXA,IDX,HEXA,PT Hexindo Adiperkasa Tbk,2890,IDR,Indonesia,132904800,Distribution Services,stock,https://www.tradingview.com/symbols/IDX-HEXA/
+IDX:VICO,IDX,VICO,PT Victoria Investama Tbk,121,IDR,Indonesia,127621552.21875,Finance,stock,https://www.tradingview.com/symbols/IDX-VICO/
+IDX:PSKT,IDX,PSKT,PT Red Planet Indonesia Tbk,230,IDR,Indonesia,127444373.578152,Consumer Services,stock,https://www.tradingview.com/symbols/IDX-PSKT/
+IDX:RALS,IDX,RALS,PT Ramayana Lestari Sentosa Tbk,368,IDR,Indonesia,127444356.28125,Retail Trade,stock,https://www.tradingview.com/symbols/IDX-RALS/
+IDX:BWPT,IDX,BWPT,PT Eagle High Plantations Tbk.,75,IDR,Indonesia,125975055.09375,Process Industries,stock,https://www.tradingview.com/symbols/IDX-BWPT/
+IDX:PNIN,IDX,PNIN,PT Paninvest Tbk,570,IDR,Indonesia,125223004.42381799,Consumer Services,stock,https://www.tradingview.com/symbols/IDX-PNIN/
+IDX:RIMO,IDX,RIMO,PT Rimo International Lestari Tbk,50,IDR,Indonesia,121717624.21875,Finance,stock,https://www.tradingview.com/symbols/IDX-RIMO/
+IDX:WINS,IDX,WINS,PT Wintermar Offshore Marine Tbk,500,IDR,Indonesia,120168815.308614,Transportation,stock,https://www.tradingview.com/symbols/IDX-WINS/
+IDX:KIJA,IDX,KIJA,PT Kawasan Industri Jababeka Tbk Class A,108,IDR,Indonesia,117527403.9375,Finance,stock,https://www.tradingview.com/symbols/IDX-KIJA/
+IDX:AYAM,IDX,AYAM,PT Janu Putra Sejahtera Tbk,555,IDR,Indonesia,116640000,Process Industries,stock,https://www.tradingview.com/symbols/IDX-AYAM/
+IDX:NICL,IDX,NICL,PT PAM Mineral Tbk,204,IDR,Indonesia,116013610.546848,Non-Energy Minerals,stock,https://www.tradingview.com/symbols/IDX-NICL/
+IDX:ARII,IDX,ARII,PT Atlas Resources Tbk,575,IDR,Indonesia,114412500,Energy Minerals,stock,https://www.tradingview.com/symbols/IDX-ARII/
+IDX:INPC,IDX,INPC,PT Bank Artha Graha Internasional Tbk,105,IDR,Indonesia,113574682.40625,Finance,stock,https://www.tradingview.com/symbols/IDX-INPC/
+IDX:MAHA,IDX,MAHA,PT Mandiri Herindo Adiperkasa Tbk,124,IDR,Indonesia,110641329.84375,Energy Minerals,stock,https://www.tradingview.com/symbols/IDX-MAHA/
+IDX:TEBE,IDX,TEBE,PT Dana Brata Luhur Tbk,1525,IDR,Indonesia,106166689.914528,Industrial Services,stock,https://www.tradingview.com/symbols/IDX-TEBE/
+IDX:BTEL,IDX,BTEL,PT Bakrie Telecom Tbk Class B,50,IDR,Indonesia,98992536.328152,Communications,stock,https://www.tradingview.com/symbols/IDX-BTEL/
+IDX:IPCC,IDX,IPCC,PT Indonesia Kendaraan Terminal Tbk,1000,IDR,Indonesia,97701813.457038,Transportation,stock,https://www.tradingview.com/symbols/IDX-IPCC/
+IDX:CPRO,IDX,CPRO,PT Central Proteina Prima Tbk,29,IDR,Indonesia,96507260.15625,Process Industries,stock,https://www.tradingview.com/symbols/IDX-CPRO/
+IDX:BBYB,IDX,BBYB,PT Bank Neo Commerce Tbk,149,IDR,Indonesia,96220917.140652,Finance,stock,https://www.tradingview.com/symbols/IDX-BBYB/
+IDX:ASRI,IDX,ASRI,PT Alam Sutera Realty Tbk,91,IDR,Indonesia,95496142.851576,Finance,stock,https://www.tradingview.com/symbols/IDX-ASRI/
+IDX:BISI,IDX,BISI,PT BISI International Tbk,580,IDR,Indonesia,94770000,Process Industries,stock,https://www.tradingview.com/symbols/IDX-BISI/
+IDX:APLN,IDX,APLN,PT Agung Podomoro Land Tbk,79,IDR,Indonesia,94383806.34375,Finance,stock,https://www.tradingview.com/symbols/IDX-APLN/
+IDX:BMHS,IDX,BMHS,PT Bundamedik Tbk,200,IDR,Indonesia,93846061.898424,Health Services,stock,https://www.tradingview.com/symbols/IDX-BMHS/
+IDX:BGTG,IDX,BGTG,PT Bank Ganesha Tbk,71,IDR,Indonesia,91904806.511712,Finance,stock,https://www.tradingview.com/symbols/IDX-BGTG/
+IDX:ASSA,IDX,ASSA,PT Adi Sarana Armada Tbk,468,IDR,Indonesia,91687854.28710599,Transportation,stock,https://www.tradingview.com/symbols/IDX-ASSA/
+IDX:IIKP,IDX,IIKP,PT Inti Agri Resources Tbk Class A,50,IDR,Indonesia,90720000,Distribution Services,stock,https://www.tradingview.com/symbols/IDX-IIKP/
+IDX:TRUK,IDX,TRUK,PT Guna Timur Raya Tbk,4010,IDR,Indonesia,89496900,Transportation,stock,https://www.tradingview.com/symbols/IDX-TRUK/
+IDX:IRSX,IDX,IRSX,PT Folago Global Nusantara Tbk,250,IDR,Indonesia,86309399.865258,Technology Services,stock,https://www.tradingview.com/symbols/IDX-IRSX/
+IDX:BACA,IDX,BACA,PT Bank Capital Indonesia Tbk,82,IDR,Indonesia,86197061.25,Finance,stock,https://www.tradingview.com/symbols/IDX-BACA/
+IDX:KKGI,IDX,KKGI,PT Resource Alam Indonesia Tbk,342,IDR,Indonesia,84144218.871114,Energy Minerals,stock,https://www.tradingview.com/symbols/IDX-KKGI/
+IDX:SPTO,IDX,SPTO,PT Surya Pertiwi Tbk,565,IDR,Indonesia,81648000,Distribution Services,stock,https://www.tradingview.com/symbols/IDX-SPTO/
+IDX:UCID,IDX,UCID,PT Uni-Charm Indonesia Tbk,364,IDR,Indonesia,81440950.5,Consumer Non-Durables,stock,https://www.tradingview.com/symbols/IDX-UCID/
+IDX:MINA,IDX,MINA,PT Sanurhasta Mitra Tbk.,159,IDR,Indonesia,80265937.5,Consumer Services,stock,https://www.tradingview.com/symbols/IDX-MINA/
+IDX:BEKS,IDX,BEKS,PT Bank Pembangunan Daerah Banten (Perseroda) Tbk Class A,28,IDR,Indonesia,78428107.40625,Finance,stock,https://www.tradingview.com/symbols/IDX-BEKS/
+IDX:ERAL,IDX,ERAL,PT Sinar Eka Selaras Tbk,276,IDR,Indonesia,77314500,Retail Trade,stock,https://www.tradingview.com/symbols/IDX-ERAL/
+IDX:TRST,IDX,TRST,"PT Trias Sentosa, Tbk",505,IDR,Indonesia,75209472,Process Industries,stock,https://www.tradingview.com/symbols/IDX-TRST/
+IDX:KETR,IDX,KETR,PT Ketrosden Triasmitra Tbk,488,IDR,Indonesia,73952385.433614,Industrial Services,stock,https://www.tradingview.com/symbols/IDX-KETR/
+IDX:DOID,IDX,DOID,PT BUMA Internasional Grup Tbk,168,IDR,Indonesia,72374692.851576,Energy Minerals,stock,https://www.tradingview.com/symbols/IDX-DOID/
+IDX:BHIT,IDX,BHIT,PT MNC Asia Holding Tbk,15,IDR,Indonesia,72180929.25,Consumer Services,stock,https://www.tradingview.com/symbols/IDX-BHIT/
+IDX:HUMI,IDX,HUMI,PT Humpuss Maritim Internasional Tbk,73,IDR,Indonesia,71207387.191386,Transportation,stock,https://www.tradingview.com/symbols/IDX-HUMI/
+IDX:KBLI,IDX,KBLI,PT KMI Wire & Cable Tbk Class A,326,IDR,Indonesia,70543366.83108,Producer Manufacturing,stock,https://www.tradingview.com/symbols/IDX-KBLI/
+IDX:ASLI,IDX,ASLI,PT Asri Karya Lestari Tbk,194,IDR,Indonesia,70200000,Industrial Services,stock,https://www.tradingview.com/symbols/IDX-ASLI/
+IDX:BVIC,IDX,BVIC,PT Bank Victoria International Tbk,69,IDR,Indonesia,69625399.921848,Finance,stock,https://www.tradingview.com/symbols/IDX-BVIC/
+IDX:CFIN,IDX,CFIN,PT Clipan Finance Indonesia Tbk,324,IDR,Indonesia,69282842.589864,Finance,stock,https://www.tradingview.com/symbols/IDX-CFIN/
+IDX:DOOH,IDX,DOOH,PT Nexora Energy Infrastructure Tbk,162,IDR,Indonesia,68953519.819314,Commercial Services,stock,https://www.tradingview.com/symbols/IDX-DOOH/
+IDX:VISI,IDX,VISI,PT Satu Visi Putra Tbk,406,IDR,Indonesia,68682513.304674,Distribution Services,stock,https://www.tradingview.com/symbols/IDX-VISI/
+IDX:CARS,IDX,CARS,PT Industri dan Perdagangan Bintraco Dharma Tbk,83,IDR,Indonesia,66420004.324212,Retail Trade,stock,https://www.tradingview.com/symbols/IDX-CARS/
+IDX:PYFA,IDX,PYFA,PT Pyridam Farma Tbk,105,IDR,Indonesia,64925958.427758,Health Technology,stock,https://www.tradingview.com/symbols/IDX-PYFA/
+IDX:CBRE,IDX,CBRE,PT Cakra Buana Resources Energi Tbk,260,IDR,Indonesia,63714466.296,Transportation,stock,https://www.tradingview.com/symbols/IDX-CBRE/
+IDX:LTLS,IDX,LTLS,PT Lautan Luas Tbk,755,IDR,Indonesia,63266391.068129994,Distribution Services,stock,https://www.tradingview.com/symbols/IDX-LTLS/
+IDX:MAIN,IDX,MAIN,PT Malindo Feedmill Tbk,505,IDR,Indonesia,61655175,Process Industries,stock,https://www.tradingview.com/symbols/IDX-MAIN/
+IDX:JKON,IDX,JKON,PT Jaya Konstruksi Manggala Pratama Tbk,69,IDR,Indonesia,61646203.828152,Industrial Services,stock,https://www.tradingview.com/symbols/IDX-JKON/
+IDX:BMTR,IDX,BMTR,PT Global Mediacom Tbk,70,IDR,Indonesia,60929458.664076,Consumer Services,stock,https://www.tradingview.com/symbols/IDX-BMTR/
+IDX:ADHI,IDX,ADHI,PT Adhi Karya (Persero) Tbk,133,IDR,Indonesia,60383450.538431995,Industrial Services,stock,https://www.tradingview.com/symbols/IDX-ADHI/
+IDX:SMBR,IDX,SMBR,PT Semen Baturaja (Persero) Tbk Class B,114,IDR,Indonesia,60071972.631048,Non-Energy Minerals,stock,https://www.tradingview.com/symbols/IDX-SMBR/
+IDX:HOME,IDX,HOME,PT Hotel Mandarine Regency Tbk,50,IDR,Indonesia,59972922.070326,Consumer Services,stock,https://www.tradingview.com/symbols/IDX-HOME/
+IDX:PANS,IDX,PANS,PT Panin Sekuritas Tbk,1550,IDR,Indonesia,59810418.951408,Finance,stock,https://www.tradingview.com/symbols/IDX-PANS/
+IDX:ATIC,IDX,ATIC,PT Anabatic Technologies Tbk,378,IDR,Indonesia,59389018.066386,Technology Services,stock,https://www.tradingview.com/symbols/IDX-ATIC/
+IDX:FUTR,IDX,FUTR,PT Futura Energi Global Tbk,161,IDR,Indonesia,59122766.16210601,Commercial Services,stock,https://www.tradingview.com/symbols/IDX-FUTR/
+IDX:STAR,IDX,STAR,PT Calculus Global Ventures Tbk,228,IDR,Indonesia,59097606.011712,Finance,stock,https://www.tradingview.com/symbols/IDX-STAR/
+IDX:DILD,IDX,DILD,PT Intiland Development Tbk,103,IDR,Indonesia,57095121.164076,Finance,stock,https://www.tradingview.com/symbols/IDX-DILD/
+IDX:RANS,IDX,RANS,PT Rans Entertainmen Indonesia Tbk,82,IDR,Indonesia,56514658.5,Commercial Services,stock,https://www.tradingview.com/symbols/IDX-RANS/
+IDX:NFCX,IDX,NFCX,PT NFC Indonesia Tbk,1595,IDR,Indonesia,55622760.199577995,Technology Services,stock,https://www.tradingview.com/symbols/IDX-NFCX/
+IDX:MMIX,IDX,MMIX,PT Multi Medika Internasional Tbk,206,IDR,Indonesia,55473714.68553,Distribution Services,stock,https://www.tradingview.com/symbols/IDX-MMIX/
+IDX:OASA,IDX,OASA,PT Maharaksa Biru Energi Tbk,164,IDR,Indonesia,55182732.54786,Commercial Services,stock,https://www.tradingview.com/symbols/IDX-OASA/
+IDX:ITMA,IDX,ITMA,PT Sumber Energi Andalan Tbk,990,IDR,Indonesia,53948870.727533996,Energy Minerals,stock,https://www.tradingview.com/symbols/IDX-ITMA/
+IDX:PTPP,IDX,PTPP,PT PP (Persero) Tbk,161,IDR,Indonesia,53901908.534088,Industrial Services,stock,https://www.tradingview.com/symbols/IDX-PTPP/
+IDX:TPMA,IDX,TPMA,PT Trans Power Marine Tbk,284,IDR,Indonesia,53622020.724606,Transportation,stock,https://www.tradingview.com/symbols/IDX-TPMA/
+IDX:GTSI,IDX,GTSI,PT GTS Internasional,63,IDR,Indonesia,52962489.351576,Transportation,stock,https://www.tradingview.com/symbols/IDX-GTSI/
+IDX:DATA,IDX,DATA,PT Remala Abadi Tbk,695,IDR,Indonesia,51975000,Communications,stock,https://www.tradingview.com/symbols/IDX-DATA/
+IDX:BEST,IDX,BEST,PT Bekasi Fajar Industrial Estate Tbk,98,IDR,Indonesia,50532612.644538,Industrial Services,stock,https://www.tradingview.com/symbols/IDX-BEST/
+IDX:MNCN,IDX,MNCN,PT Media Nusantara Citra Tbk,77,IDR,Indonesia,49267592.449776,Commercial Services,stock,https://www.tradingview.com/symbols/IDX-MNCN/
+IDX:GULA,IDX,GULA,PT Aman Agrindo Tbk,860,IDR,Indonesia,48840643.103039995,Process Industries,stock,https://www.tradingview.com/symbols/IDX-GULA/
+IDX:NRCA,IDX,NRCA,PT Nusa Raya Cipta Tbk,384,IDR,Indonesia,48554270.27928,Industrial Services,stock,https://www.tradingview.com/symbols/IDX-NRCA/
+IDX:WOOD,IDX,WOOD,PT Integra Indocabinet Tbk,140,IDR,Indonesia,48319875,Consumer Durables,stock,https://www.tradingview.com/symbols/IDX-WOOD/
+IDX:BABP,IDX,BABP,PT Bank MNC Internasional Tbk,19,IDR,Indonesia,47535478.59375,Finance,stock,https://www.tradingview.com/symbols/IDX-BABP/
+IDX:BSBK,IDX,BSBK,PT Wulandari Bangun Laksana Tbk,35,IDR,Indonesia,47423658.515652,Finance,stock,https://www.tradingview.com/symbols/IDX-BSBK/
+IDX:AISA,IDX,AISA,PT FKS Food Sejahtera Tbk Class A,93,IDR,Indonesia,46261021.429674,Consumer Non-Durables,stock,https://www.tradingview.com/symbols/IDX-AISA/
+IDX:DGIK,IDX,DGIK,PT Nusa Konstruksi Enjiniring Tbk,159,IDR,Indonesia,46216867.675788,Industrial Services,stock,https://www.tradingview.com/symbols/IDX-DGIK/
+IDX:HGII,IDX,HGII,PT Hero Global Investment Tbk,135,IDR,Indonesia,45630000,Utilities,stock,https://www.tradingview.com/symbols/IDX-HGII/
+IDX:COCO,IDX,COCO,PT Wahana Interfood Nusantara Tbk,57,IDR,Indonesia,45361707.960924,Consumer Non-Durables,stock,https://www.tradingview.com/symbols/IDX-COCO/
+IDX:BACH,IDX,BACH,PT Bach Multi Global Tbk,206,IDR,Indonesia,44994080.12697,Distribution Services,stock,https://www.tradingview.com/symbols/IDX-BACH/
+IDX:DMMX,IDX,DMMX,PT Digital Mediatama Maxima Tbk,112,IDR,Indonesia,43905063.234348,Commercial Services,stock,https://www.tradingview.com/symbols/IDX-DMMX/
+IDX:PPRO,IDX,PPRO,PT PP Properti Tbk,12,IDR,Indonesia,43296321.65625,Finance,stock,https://www.tradingview.com/symbols/IDX-PPRO/
+IDX:BCAP,IDX,BCAP,PT MNC Kapital Indonesia Tbk,19,IDR,Indonesia,43215388.523424,Finance,stock,https://www.tradingview.com/symbols/IDX-BCAP/
+IDX:WSBP,IDX,WSBP,PT Waskita Beton Precast Tbk,14,IDR,Indonesia,41531007.65625,Non-Energy Minerals,stock,https://www.tradingview.com/symbols/IDX-WSBP/
+IDX:SQMI,IDX,SQMI,PT Wilton Makmur Indonesia Tbk,48,IDR,Indonesia,41112465.31053,Non-Energy Minerals,stock,https://www.tradingview.com/symbols/IDX-SQMI/
+IDX:ZINC,IDX,ZINC,PT Kapuas Prima Coal Tbk,30,IDR,Indonesia,40905000,Non-Energy Minerals,stock,https://www.tradingview.com/symbols/IDX-ZINC/
+IDX:STRK,IDX,STRK,PT Lovina Beach Brewery Tbk,69,IDR,Indonesia,40528540.08,Consumer Non-Durables,stock,https://www.tradingview.com/symbols/IDX-STRK/
+IDX:INPS,IDX,INPS,PT Indah Prakasa Sentosa Tbk,1035,IDR,Indonesia,40365000,Utilities,stock,https://www.tradingview.com/symbols/IDX-INPS/
+IDX:SPMA,IDX,SPMA,PT Suparma Tbk,138,IDR,Indonesia,40297900.78125,Process Industries,stock,https://www.tradingview.com/symbols/IDX-SPMA/
+IDX:MPPA,IDX,MPPA,PT Matahari Putra Prima Tbk,23,IDR,Indonesia,40188698.859348,Retail Trade,stock,https://www.tradingview.com/symbols/IDX-MPPA/
+IDX:BOLA,IDX,BOLA,PT Bali Bintang Sejahtera Tbk,124,IDR,Indonesia,40176000,Consumer Services,stock,https://www.tradingview.com/symbols/IDX-BOLA/
+IDX:MLPL,IDX,MLPL,PT Multipolar Tbk Class A,45,IDR,Indonesia,39766206.867174,Retail Trade,stock,https://www.tradingview.com/symbols/IDX-MLPL/
+IDX:ASPR,IDX,ASPR,PT Asia Pramulia Tbk,246,IDR,Indonesia,38662272,Producer Manufacturing,stock,https://www.tradingview.com/symbols/IDX-ASPR/
+IDX:JIHD,IDX,JIHD,PT Jakarta International Hotels & Development Tbk,306,IDR,Indonesia,37981992.919932,Finance,stock,https://www.tradingview.com/symbols/IDX-JIHD/
+IDX:ELTY,IDX,ELTY,PT Bakrieland Development Tbk Class A,16,IDR,Indonesia,37602930.375,Finance,stock,https://www.tradingview.com/symbols/IDX-ELTY/
+IDX:IPTV,IDX,IPTV,PT MNC Vision Networks Tbk Class A,16,IDR,Indonesia,36459031.5,Consumer Services,stock,https://www.tradingview.com/symbols/IDX-IPTV/
+IDX:BLTA,IDX,BLTA,PT Berlian Laju Tanker Tbk,25,IDR,Indonesia,36376460.859348,Transportation,stock,https://www.tradingview.com/symbols/IDX-BLTA/
+IDX:MITI,IDX,MITI,PT Mitra Investindo Tbk Class A,182,IDR,Indonesia,36050061.788063996,Transportation,stock,https://www.tradingview.com/symbols/IDX-MITI/
+IDX:GZCO,IDX,GZCO,PT Gozco Plantations Tbk,109,IDR,Indonesia,34668000,Process Industries,stock,https://www.tradingview.com/symbols/IDX-GZCO/
+IDX:SMRU,IDX,SMRU,PT SMR Utama Tbk,50,IDR,Indonesia,33748338.867174,Non-Energy Minerals,stock,https://www.tradingview.com/symbols/IDX-SMRU/
+IDX:ASLC,IDX,ASLC,PT Autopedia Sukses Lestari Tbk,48,IDR,Indonesia,33038553.375,Distribution Services,stock,https://www.tradingview.com/symbols/IDX-ASLC/
+IDX:TRIN,IDX,TRIN,PT Perintis Triniti Properti Tbk,133,IDR,Indonesia,32934350.144538,Finance,stock,https://www.tradingview.com/symbols/IDX-TRIN/
+IDX:TIRT,IDX,TIRT,PT Tirta Mahakam Resources Tbk,590,IDR,Indonesia,32235144.499493998,Non-Energy Minerals,stock,https://www.tradingview.com/symbols/IDX-TIRT/
+IDX:DEWI,IDX,DEWI,PT Dewi Shri Farmindo Tbk,294,IDR,Indonesia,31320000,Retail Trade,stock,https://www.tradingview.com/symbols/IDX-DEWI/
+IDX:PPRE,IDX,PPRE,PT PP Presisi Tbk,56,IDR,Indonesia,31137703.277364,Industrial Services,stock,https://www.tradingview.com/symbols/IDX-PPRE/
+IDX:LABS,IDX,LABS,PT UBC Medical Indonesia Tbk,148,IDR,Indonesia,30928500,Distribution Services,stock,https://www.tradingview.com/symbols/IDX-LABS/
+IDX:UNIQ,IDX,UNIQ,PT Ulima Nitra Tbk,179,IDR,Indonesia,30510913.886712,Industrial Services,stock,https://www.tradingview.com/symbols/IDX-UNIQ/
+IDX:JGLE,IDX,JGLE,PT Graha Andrasentra Propertindo Tbk,24,IDR,Indonesia,30485578.710924,Finance,stock,https://www.tradingview.com/symbols/IDX-JGLE/
+IDX:KOTA,IDX,KOTA,PT DMS Propertindo Tbk,54,IDR,Indonesia,30183183.035136,Finance,stock,https://www.tradingview.com/symbols/IDX-KOTA/
+IDX:IRRA,IDX,IRRA,PT Itama Ranoraya Tbk,360,IDR,Indonesia,28026000,Distribution Services,stock,https://www.tradingview.com/symbols/IDX-IRRA/
+IDX:WTON,IDX,WTON,PT Wijaya Karya Beton Tbk,58,IDR,Indonesia,27296842.007826,Industrial Services,stock,https://www.tradingview.com/symbols/IDX-WTON/
+IDX:WMPP,IDX,WMPP,PT Widodo Makmur Perkasa Tbk,17,IDR,Indonesia,27006642,Process Industries,stock,https://www.tradingview.com/symbols/IDX-WMPP/
+IDX:CHEK,IDX,CHEK,PT Diastika Biotekindo Tbk,121,IDR,Indonesia,26654388.398424,Health Technology,stock,https://www.tradingview.com/symbols/IDX-CHEK/
+IDX:CLPI,IDX,CLPI,PT Colorpak Indonesia Tbk,1605,IDR,Indonesia,26550357.879618,Process Industries,stock,https://www.tradingview.com/symbols/IDX-CLPI/
+IDX:ATAP,IDX,ATAP,PT Trimitra Prawara Goldland Tbk,416,IDR,Indonesia,26325000,Finance,stock,https://www.tradingview.com/symbols/IDX-ATAP/
+IDX:PTSP,IDX,PTSP,PT Pioneerindo Gourmet International Tbk,2360,IDR,Indonesia,26231990.240484,Consumer Services,stock,https://www.tradingview.com/symbols/IDX-PTSP/
+IDX:BELL,IDX,BELL,PT Trisula Textile Industries Tbk,68,IDR,Indonesia,26230500,Consumer Non-Durables,stock,https://www.tradingview.com/symbols/IDX-BELL/
+IDX:WMUU,IDX,WMUU,PT Widodo Makmur Unggas Tbk,35,IDR,Indonesia,25856469.210924,Process Industries,stock,https://www.tradingview.com/symbols/IDX-WMUU/
+IDX:MREI,IDX,MREI,PT Maskapai Reasuransi Indonesia Tbk,920,IDR,Indonesia,25723891.010754,Finance,stock,https://www.tradingview.com/symbols/IDX-MREI/
+IDX:PBRX,IDX,PBRX,PT Pan Brothers Tbk,22,IDR,Indonesia,25520648.484348,Process Industries,stock,https://www.tradingview.com/symbols/IDX-PBRX/
+IDX:PZZA,IDX,PZZA,PT Sarimelati Kencana Tbk,157,IDR,Indonesia,24831364.350564,Consumer Services,stock,https://www.tradingview.com/symbols/IDX-PZZA/
+IDX:APEX,IDX,APEX,PT Apexindo Pratama Duta Tbk,129,IDR,Indonesia,24800900.756814,Industrial Services,stock,https://www.tradingview.com/symbols/IDX-APEX/
+IDX:POLA,IDX,POLA,PT Pool Advista Finance Tbk,142,IDR,Indonesia,24791256.101069998,Finance,stock,https://www.tradingview.com/symbols/IDX-POLA/
+IDX:KDTN,IDX,KDTN,PT Puri Sentul Permai Tbk,342,IDR,Indonesia,24705460.501199998,Consumer Services,stock,https://www.tradingview.com/symbols/IDX-KDTN/
+IDX:ARMY,IDX,ARMY,PT Armidian Karyatama Tbk,50,IDR,Indonesia,24316875,Finance,stock,https://www.tradingview.com/symbols/IDX-ARMY/
+IDX:MAGP,IDX,MAGP,PT Multi Agro Gemilang Plantation Tbk,50,IDR,Indonesia,24300002.636712,Process Industries,stock,https://www.tradingview.com/symbols/IDX-MAGP/
+IDX:SMGA,IDX,SMGA,PT Sumber Mineral Global Abadi Tbk,48,IDR,Indonesia,24097500,Distribution Services,stock,https://www.tradingview.com/symbols/IDX-SMGA/
+IDX:DGNS,IDX,DGNS,PT Diagnos Laboratorium Utama Tbk,328,IDR,Indonesia,23760000,Health Services,stock,https://www.tradingview.com/symbols/IDX-DGNS/
+IDX:KBRI,IDX,KBRI,PT Kertas Basuki Rachmat Indonesia Tbk Class B,50,IDR,Indonesia,23457589.453152,Process Industries,stock,https://www.tradingview.com/symbols/IDX-KBRI/
+IDX:SRSN,IDX,SRSN,PT Indo Acidatama Tbk,73,IDR,Indonesia,23405758.101576,Consumer Non-Durables,stock,https://www.tradingview.com/symbols/IDX-SRSN/
+IDX:GLVA,IDX,GLVA,PT Galva Technologies Tbk,282,IDR,Indonesia,22842000,Distribution Services,stock,https://www.tradingview.com/symbols/IDX-GLVA/
+IDX:LIVE,IDX,LIVE,PT Homeco Victoria Makmur Tbk,89,IDR,Indonesia,22818048.257826,Distribution Services,stock,https://www.tradingview.com/symbols/IDX-LIVE/
+IDX:HAIS,IDX,HAIS,PT Hasnur Internasional Shipping Tbk,161,IDR,Indonesia,22690800,Transportation,stock,https://www.tradingview.com/symbols/IDX-HAIS/
+IDX:POSA,IDX,POSA,PT Bliss Properti Indonesia Tbk,50,IDR,Indonesia,22649949.316386,Finance,stock,https://www.tradingview.com/symbols/IDX-POSA/
+IDX:BTEK,IDX,BTEK,PT Bumi Teknokultura Unggul Tbk,9,IDR,Indonesia,22490863.101576,Process Industries,stock,https://www.tradingview.com/symbols/IDX-BTEK/
+IDX:MTFN,IDX,MTFN,PT Capitalinc Investment Tbk Class A,13,IDR,Indonesia,22353141.585924,Finance,stock,https://www.tradingview.com/symbols/IDX-MTFN/
+IDX:AKKU,IDX,AKKU,PT Anugerah Kagum Karya Utama Tbk,60,IDR,Indonesia,22289347.125,Consumer Services,stock,https://www.tradingview.com/symbols/IDX-AKKU/
+IDX:PEGE,IDX,PEGE,PT Panca Global Kapital Tbk,115,IDR,Indonesia,22236657.033671997,Finance,stock,https://www.tradingview.com/symbols/IDX-PEGE/
+IDX:VIVA,IDX,VIVA,PT Visi Media Asia Tbk Class A,25,IDR,Indonesia,22226763.867174,Consumer Services,stock,https://www.tradingview.com/symbols/IDX-VIVA/
+IDX:ASPI,IDX,ASPI,PT Andalan Sakti Primaindo Tbk,560,IDR,Indonesia,22091075.024436,Finance,stock,https://www.tradingview.com/symbols/IDX-ASPI/
+IDX:FUJI,IDX,FUJI,PT Fuji Finance Indonesia Tbk.,310,IDR,Indonesia,21762000,Finance,stock,https://www.tradingview.com/symbols/IDX-FUJI/
+IDX:BAYU,IDX,BAYU,PT Bayu Buana Tbk,1150,IDR,Indonesia,21458163.276648,Consumer Services,stock,https://www.tradingview.com/symbols/IDX-BAYU/
+IDX:WIRG,IDX,WIRG,PT WIR Asia Tbk,34,IDR,Indonesia,21274624.52928,Health Services,stock,https://www.tradingview.com/symbols/IDX-WIRG/
+IDX:GPRA,IDX,GPRA,PT Perdana Gapuraprima Tbk,90,IDR,Indonesia,21015484.013682,Consumer Durables,stock,https://www.tradingview.com/symbols/IDX-GPRA/
+IDX:SEMA,IDX,SEMA,PT Semacom Integrated Tbk,294,IDR,Indonesia,20807066.623536,Producer Manufacturing,stock,https://www.tradingview.com/symbols/IDX-SEMA/
+IDX:NUSA,IDX,NUSA,PT Sinergi Megah Internusa Tbk,50,IDR,Indonesia,20790000,Consumer Services,stock,https://www.tradingview.com/symbols/IDX-NUSA/
+IDX:KMDS,IDX,KMDS,PT Kurniamitra Duta Sentosa Tbk,488,IDR,Indonesia,20563200,Distribution Services,stock,https://www.tradingview.com/symbols/IDX-KMDS/
+IDX:MDLN,IDX,MDLN,PT Modernland Realty Tbk Class A,31,IDR,Indonesia,19999809.298818,Finance,stock,https://www.tradingview.com/symbols/IDX-MDLN/
+IDX:UNTD,IDX,UNTD,PT Terang Dunia Internusa Tbk,56,IDR,Indonesia,19799999.51661,Consumer Durables,stock,https://www.tradingview.com/symbols/IDX-UNTD/
+IDX:SULI,IDX,SULI,PT SLJ Global Tbk,59,IDR,Indonesia,19796673.111318,Non-Energy Minerals,stock,https://www.tradingview.com/symbols/IDX-SULI/
+IDX:PADI,IDX,PADI,PT Minna Padi Investama Sekuritas Tbk,27,IDR,Indonesia,19783159.18947,Finance,stock,https://www.tradingview.com/symbols/IDX-PADI/
+IDX:PRIM,IDX,PRIM,PT Royal Prima Tbk,108,IDR,Indonesia,19780852.587894,Health Services,stock,https://www.tradingview.com/symbols/IDX-PRIM/
+IDX:EAST,IDX,EAST,PT Eastparc Hotel Tbk,90,IDR,Indonesia,19704266.771508,Consumer Services,stock,https://www.tradingview.com/symbols/IDX-EAST/
+IDX:SURI,IDX,SURI,PT Maja Agung Latexindo Tbk,57,IDR,Indonesia,19497206.25,Consumer Non-Durables,stock,https://www.tradingview.com/symbols/IDX-SURI/
+IDX:MHKI,IDX,MHKI,PT Multi Hanna Kreasindo Tbk,95,IDR,Indonesia,19035000,Industrial Services,stock,https://www.tradingview.com/symbols/IDX-MHKI/
+IDX:RIGS,IDX,RIGS,PT Rig Tenders Indonesia Tbk,570,IDR,Indonesia,18749021.550281998,Transportation,stock,https://www.tradingview.com/symbols/IDX-RIGS/
+IDX:LEAD,IDX,LEAD,PT Logindo Samudramakmur Tbk,61,IDR,Indonesia,18739326.269538,Industrial Services,stock,https://www.tradingview.com/symbols/IDX-LEAD/
+IDX:ELIT,IDX,ELIT,PT Data Sinergitama Jaya Tbk,171,IDR,Indonesia,18652314.788064,Technology Services,stock,https://www.tradingview.com/symbols/IDX-ELIT/
+IDX:MUTU,IDX,MUTU,PT Mutuagung Lestari Tbk,101,IDR,Indonesia,18642036.621114,Commercial Services,stock,https://www.tradingview.com/symbols/IDX-MUTU/
+IDX:TARA,IDX,TARA,PT Agung Semesta Sejahtera Tbk,34,IDR,Indonesia,18487867.359348,Finance,stock,https://www.tradingview.com/symbols/IDX-TARA/
+IDX:NIKL,IDX,NIKL,PT Pelat Timah Nusantara Tbk,135,IDR,Indonesia,18258961.306644,Process Industries,stock,https://www.tradingview.com/symbols/IDX-NIKL/
+IDX:CNKO,IDX,CNKO,PT Exploitasi Energi Indonesia Tbk Class A,37,IDR,Indonesia,17894809.933614,Energy Minerals,stock,https://www.tradingview.com/symbols/IDX-CNKO/
+IDX:TOSK,IDX,TOSK,PT Topindo Solusi Komunika Tbk,71,IDR,Indonesia,17011078.3125,Technology Services,stock,https://www.tradingview.com/symbols/IDX-TOSK/
+IDX:ZATA,IDX,ZATA,PT Bersama Zatta Jaya Tbk,37,IDR,Indonesia,16975008,Retail Trade,stock,https://www.tradingview.com/symbols/IDX-ZATA/
+IDX:FOLK,IDX,FOLK,PT Multi Garam Utama Tbk,78,IDR,Indonesia,16569997.558613999,Distribution Services,stock,https://www.tradingview.com/symbols/IDX-FOLK/
+IDX:BMSR,IDX,BMSR,PT Bintang Mitra Semestaraya Tbk,282,IDR,Indonesia,16275167.314469999,Distribution Services,stock,https://www.tradingview.com/symbols/IDX-BMSR/
+IDX:OKAS,IDX,OKAS,PT Ancora Indonesia Resources Tbk,124,IDR,Indonesia,15892615.96875,Non-Energy Minerals,stock,https://www.tradingview.com/symbols/IDX-OKAS/
+IDX:HOKI,IDX,HOKI,PT Buyung Poetra Sembada Tbk,31,IDR,Indonesia,15677959.746113999,Process Industries,stock,https://www.tradingview.com/symbols/IDX-HOKI/
+IDX:MICE,IDX,MICE,PT Multi Indocitra Tbk,476,IDR,Indonesia,15470002.727028,Distribution Services,stock,https://www.tradingview.com/symbols/IDX-MICE/
+IDX:DYAN,IDX,DYAN,PT Dyandra Media International Tbk,66,IDR,Indonesia,15459585.038064,Commercial Services,stock,https://www.tradingview.com/symbols/IDX-DYAN/
+IDX:KOCI,IDX,KOCI,PT Kokoh Exa Nusantara Tbk,65,IDR,Indonesia,15209249.957999999,Finance,stock,https://www.tradingview.com/symbols/IDX-KOCI/
+IDX:INOV,IDX,INOV,PT Inocycle Technology Group Tbk,152,IDR,Indonesia,15134818.524155999,Process Industries,stock,https://www.tradingview.com/symbols/IDX-INOV/
+IDX:KOKA,IDX,KOKA,PT Koka Indonesia Tbk,97,IDR,Indonesia,14987662.294932,Industrial Services,stock,https://www.tradingview.com/symbols/IDX-KOKA/
+IDX:RMKO,IDX,RMKO,PT Royaltama Mulia Kontraktorindo Tbk,176,IDR,Indonesia,14985152.402363999,Energy Minerals,stock,https://www.tradingview.com/symbols/IDX-RMKO/
+IDX:NASA,IDX,NASA,PT Andalan Perkasa Abadi Tbk,26,IDR,Indonesia,14856653.759742,Finance,stock,https://www.tradingview.com/symbols/IDX-NASA/
+IDX:ANDI,IDX,ANDI,PT Andira Agro Tbk,29,IDR,Indonesia,14642100,Process Industries,stock,https://www.tradingview.com/symbols/IDX-ANDI/
+IDX:AHAP,IDX,AHAP,PT Asuransi Harta Aman Pratama Tbk,37,IDR,Indonesia,14609985.161147999,Finance,stock,https://www.tradingview.com/symbols/IDX-AHAP/
+IDX:SMLE,IDX,SMLE,PT Sinergi Multi Lestarindo Tbk,116,IDR,Indonesia,14583550.869144,Distribution Services,stock,https://www.tradingview.com/symbols/IDX-SMLE/
+IDX:DPUM,IDX,DPUM,PT Dua Putra Utama Makmur Tbk,62,IDR,Indonesia,14392650.375,Distribution Services,stock,https://www.tradingview.com/symbols/IDX-DPUM/
+IDX:BSML,IDX,BSML,PT Bintang Samudera Mandiri Lines Tbk,133,IDR,Indonesia,14187525.112781998,Transportation,stock,https://www.tradingview.com/symbols/IDX-BSML/
+IDX:WINE,IDX,WINE,PT Hatten Bali Tbk,93,IDR,Indonesia,14048640,Consumer Non-Durables,stock,https://www.tradingview.com/symbols/IDX-WINE/
+IDX:WEGE,IDX,WEGE,PT Wijaya Karya Bangunan Gedung Tbk,27,IDR,Indonesia,13955976,Industrial Services,stock,https://www.tradingview.com/symbols/IDX-WEGE/
+IDX:HOPE,IDX,HOPE,PT Harapan Duta Pertiwi Tbk,119,IDR,Indonesia,13804735.078151999,Producer Manufacturing,stock,https://www.tradingview.com/symbols/IDX-HOPE/
+IDX:PTPS,IDX,PTPS,PT Pulau Subur Tbk,119,IDR,Indonesia,13460265.96678,Process Industries,stock,https://www.tradingview.com/symbols/IDX-PTPS/
+IDX:LPIN,IDX,LPIN,PT Multi Prima Sejahtera Tbk,595,IDR,Indonesia,13311000,Electronic Technology,stock,https://www.tradingview.com/symbols/IDX-LPIN/
+IDX:HRME,IDX,HRME,PT Menteng Heritage Realty Tbk,42,IDR,Indonesia,13192672.5,Consumer Services,stock,https://www.tradingview.com/symbols/IDX-HRME/
+IDX:HILL,IDX,HILL,PT Hillcon Tbk,16,IDR,Indonesia,12736656,Non-Energy Minerals,stock,https://www.tradingview.com/symbols/IDX-HILL/
+IDX:CSIS,IDX,CSIS,PT Cahayasakti Investindo Sukses Tbk,127,IDR,Indonesia,12449996.07714,Finance,stock,https://www.tradingview.com/symbols/IDX-CSIS/
+IDX:JMAS,IDX,JMAS,PT Asuransi Jiwa Syariah Jasa Mitra Abadi Tbk,228,IDR,Indonesia,12312000,Finance,stock,https://www.tradingview.com/symbols/IDX-JMAS/
+IDX:PEHA,IDX,PEHA,PT Phapros Tbk,262,IDR,Indonesia,12156480,Distribution Services,stock,https://www.tradingview.com/symbols/IDX-PEHA/
+IDX:BEBS,IDX,BEBS,PT Berkah Beton Sadaya Tbk,5,IDR,Indonesia,12150000,Consumer Durables,stock,https://www.tradingview.com/symbols/IDX-BEBS/
+IDX:YOII,IDX,YOII,PT Asuransi Digital Bersama Tbk,59,IDR,Indonesia,12087254.14893,Finance,stock,https://www.tradingview.com/symbols/IDX-YOII/
+IDX:PART,IDX,PART,PT Cipta Perdana Lancar Tbk,78,IDR,Indonesia,12006701.903322,Producer Manufacturing,stock,https://www.tradingview.com/symbols/IDX-PART/
+IDX:UVCR,IDX,UVCR,PT Trimegah Karya Pratama Tbk,116,IDR,Indonesia,11988868.515371999,Technology Services,stock,https://www.tradingview.com/symbols/IDX-UVCR/
+IDX:TMPO,IDX,TMPO,PT Tempo Inti Media Tbk,204,IDR,Indonesia,11772899.094708,Consumer Services,stock,https://www.tradingview.com/symbols/IDX-TMPO/
+IDX:DKHH,IDX,DKHH,Pt Cipta Sarana Medika Tbk.,92,IDR,Indonesia,11705934.375,Health Services,stock,https://www.tradingview.com/symbols/IDX-DKHH/
+IDX:NAIK,IDX,NAIK,PT Adiwarna Anugerah Abadi Tbk,65,IDR,Indonesia,11686271.638176,Commercial Services,stock,https://www.tradingview.com/symbols/IDX-NAIK/
+IDX:BIPP,IDX,BIPP,PT Bhuwanatala Indah Permai Tbk Class A,38,IDR,Indonesia,11649416.124041999,Finance,stock,https://www.tradingview.com/symbols/IDX-BIPP/
+IDX:KLAS,IDX,KLAS,PT Pelayaran Kurnia Lautan Semesta Tbk,55,IDR,Indonesia,11611109.425788,Transportation,stock,https://www.tradingview.com/symbols/IDX-KLAS/
+IDX:JSKY,IDX,JSKY,PT Sky Energy Indonesia Tbk,52,IDR,Indonesia,11506406.589863999,Electronic Technology,stock,https://www.tradingview.com/symbols/IDX-JSKY/
+IDX:MPIX,IDX,MPIX,PT Mitra Pedagang Indonesia Tbk,140,IDR,Indonesia,11475545.0625,Commercial Services,stock,https://www.tradingview.com/symbols/IDX-MPIX/
+IDX:PADA,IDX,PADA,PT Personel Alih Daya Tbk,68,IDR,Indonesia,11396700,Commercial Services,stock,https://www.tradingview.com/symbols/IDX-PADA/
+IDX:TRON,IDX,TRON,PT Teknologi Karya Digital Nusa Tbk,72,IDR,Indonesia,11315393.903322,Technology Services,stock,https://www.tradingview.com/symbols/IDX-TRON/
+IDX:DOSS,IDX,DOSS,PT Global Sukses Digital Tbk,120,IDR,Indonesia,11271150,Retail Trade,stock,https://www.tradingview.com/symbols/IDX-DOSS/
+IDX:LPLI,IDX,LPLI,PT Star Pacific Tbk Class A,172,IDR,Indonesia,11186996.121846,Technology Services,stock,https://www.tradingview.com/symbols/IDX-LPLI/
+IDX:AMIN,IDX,AMIN,PT Ateliers Mecaniques D'Indonesie Tbk,191,IDR,Indonesia,11080800,Producer Manufacturing,stock,https://www.tradingview.com/symbols/IDX-AMIN/
+IDX:INTA,IDX,INTA,PT Intraco Penta Tbk,61,IDR,Indonesia,11015086.943862,Distribution Services,stock,https://www.tradingview.com/symbols/IDX-INTA/
+IDX:JATI,IDX,JATI,PT Informasi Teknologi Indonesia Tbk,63,IDR,Indonesia,10922917.025394,Technology Services,stock,https://www.tradingview.com/symbols/IDX-JATI/
+IDX:ASJT,IDX,ASJT,PT Asuransi Jasa Tania Tbk,142,IDR,Indonesia,10886400,Finance,stock,https://www.tradingview.com/symbols/IDX-ASJT/
+IDX:IKAI,IDX,IKAI,PT Intikeramik Alamasri Industri Tbk,15,IDR,Indonesia,10777697.84178,Producer Manufacturing,stock,https://www.tradingview.com/symbols/IDX-IKAI/
+IDX:MDRN,IDX,MDRN,PT Modern Internasional Tbk,26,IDR,Indonesia,10715563.828151999,Retail Trade,stock,https://www.tradingview.com/symbols/IDX-MDRN/
+IDX:CGAS,IDX,CGAS,PT Citra Nusantara Gemilang Tbk,112,IDR,Indonesia,10714026.09375,Utilities,stock,https://www.tradingview.com/symbols/IDX-CGAS/
+IDX:SOLA,IDX,SOLA,PT Xolare Rcr Energy Tbk,59,IDR,Indonesia,10651095,Industrial Services,stock,https://www.tradingview.com/symbols/IDX-SOLA/
+IDX:TRUE,IDX,TRUE,PT Triniti Dinamik Tbk,26,IDR,Indonesia,10629835.505856,Finance,stock,https://www.tradingview.com/symbols/IDX-TRUE/
+IDX:COAL,IDX,COAL,PT Black Diamond Resources Tbk,31,IDR,Indonesia,10462500,Energy Minerals,stock,https://www.tradingview.com/symbols/IDX-COAL/
+IDX:KBAG,IDX,KBAG,PT Karya Bersama Anugerah Tbk,28,IDR,Indonesia,10424703.559572,Finance,stock,https://www.tradingview.com/symbols/IDX-KBAG/
+IDX:TFAS,IDX,TFAS,PT Telefast Indonesia Tbk,116,IDR,Indonesia,10378301.027363999,Technology Services,stock,https://www.tradingview.com/symbols/IDX-TFAS/
+IDX:IOTF,IDX,IOTF,PT Sumber Sinergi Makmur Tbk,36,IDR,Indonesia,10284339.023424,Distribution Services,stock,https://www.tradingview.com/symbols/IDX-IOTF/
+IDX:PRDL,IDX,PRDL,PT Prodia Diagnostic Line Tbk,105,IDR,Indonesia,9882243.138402,Health Technology,stock,https://www.tradingview.com/symbols/IDX-PRDL/
+IDX:KREN,IDX,KREN,PT Quantum Clovera Investama Tbk,10,IDR,Indonesia,9831154.570326,Finance,stock,https://www.tradingview.com/symbols/IDX-KREN/
+IDX:GAMA,IDX,GAMA,PT Aksara Global Development Tbk,18,IDR,Indonesia,9730718.578151999,Finance,stock,https://www.tradingview.com/symbols/IDX-GAMA/
+IDX:VTNY,IDX,VTNY,PT Venteny Fortuna International Tbk,30,IDR,Indonesia,9472972.359348,Technology Services,stock,https://www.tradingview.com/symbols/IDX-VTNY/
+IDX:CINT,IDX,CINT,PT Chitose Internasional Tbk,173,IDR,Indonesia,9450000,Producer Manufacturing,stock,https://www.tradingview.com/symbols/IDX-CINT/
+IDX:MAXI,IDX,MAXI,PT Maxindo Karya Anugerah Tbk,17,IDR,Indonesia,9341016.820326,Consumer Non-Durables,stock,https://www.tradingview.com/symbols/IDX-MAXI/
+IDX:WAPO,IDX,WAPO,PT Wahana Pronatural Tbk,138,IDR,Indonesia,9247358.909178,Consumer Non-Durables,stock,https://www.tradingview.com/symbols/IDX-WAPO/
+IDX:INCI,IDX,INCI,PT Intanwijaya Internasional Tbk,820,IDR,Indonesia,9138967.679448,Process Industries,stock,https://www.tradingview.com/symbols/IDX-INCI/
+IDX:MTPS,IDX,MTPS,PT Meta Epsi Tbk,81,IDR,Indonesia,9119137.530744,Industrial Services,stock,https://www.tradingview.com/symbols/IDX-MTPS/
+IDX:TAMA,IDX,TAMA,PT Lancartama Sejati Tbk,139,IDR,Indonesia,9072005.537106,Consumer Durables,stock,https://www.tradingview.com/symbols/IDX-TAMA/
+IDX:HELI,IDX,HELI,PT Jaya Trishindo Tbk,195,IDR,Indonesia,8770040.711064,Transportation,stock,https://www.tradingview.com/symbols/IDX-HELI/
+IDX:HKMU,IDX,HKMU,PT HK Metals Utama Tbk,50,IDR,Indonesia,8698725,Non-Energy Minerals,stock,https://www.tradingview.com/symbols/IDX-HKMU/
+IDX:REAL,IDX,REAL,PT Repower Asia Indonesia Tbk,24,IDR,Indonesia,8597158.382826,Finance,stock,https://www.tradingview.com/symbols/IDX-REAL/
+IDX:CSMI,IDX,CSMI,PT Cipta Selera Murni Tbk,183,IDR,Indonesia,8593127.84178,Consumer Services,stock,https://www.tradingview.com/symbols/IDX-CSMI/
+IDX:NASI,IDX,NASI,PT Wahana Inti Makmur Tbk,197,IDR,Indonesia,8458322.655744,Consumer Non-Durables,stock,https://www.tradingview.com/symbols/IDX-NASI/
+IDX:OBAT,IDX,OBAT,PT Brigit Biofarmaka Teknologi Tbk,234,IDR,Indonesia,8306007.046848,Producer Manufacturing,stock,https://www.tradingview.com/symbols/IDX-OBAT/
+IDX:ASMI,IDX,ASMI,PT Asuransi Maximus Graha Persada Tbk,17,IDR,Indonesia,8223792.732431999,Finance,stock,https://www.tradingview.com/symbols/IDX-ASMI/
+IDX:BEER,IDX,BEER,PT Jobubu Jarum Minahasa Tbk,40,IDR,Indonesia,8208000,Consumer Non-Durables,stock,https://www.tradingview.com/symbols/IDX-BEER/
+IDX:ASHA,IDX,ASHA,PT Cilacap Samudera Fishing Industry Tbk,31,IDR,Indonesia,8100000,Process Industries,stock,https://www.tradingview.com/symbols/IDX-ASHA/
+IDX:ACRO,IDX,ACRO,PT Samcro Hyosung Adilestari Tbk Class A,44,IDR,Indonesia,7868475.500957999,Process Industries,stock,https://www.tradingview.com/symbols/IDX-ACRO/
+IDX:SAGE,IDX,SAGE,PT Saptausaha Gemilangindah Tbk,17,IDR,Indonesia,7808588.578152,Finance,stock,https://www.tradingview.com/symbols/IDX-SAGE/
+IDX:ITIC,IDX,ITIC,PT Indonesian Tobacco Tbk,158,IDR,Indonesia,7721429.519537999,Consumer Non-Durables,stock,https://www.tradingview.com/symbols/IDX-ITIC/
+IDX:MCAS,IDX,MCAS,PT M Cash Integrasi Tbk,171,IDR,Indonesia,7686417.203604,Technology Services,stock,https://www.tradingview.com/symbols/IDX-MCAS/
+IDX:MRAT,IDX,MRAT,PT Mustika Ratu Tbk,328,IDR,Indonesia,7673184,Distribution Services,stock,https://www.tradingview.com/symbols/IDX-MRAT/
+IDX:LAPD,IDX,LAPD,PT JSI Sinergi Internasional Tbk,35,IDR,Indonesia,7496401.684572,Utilities,stock,https://www.tradingview.com/symbols/IDX-LAPD/
+IDX:LPPS,IDX,LPPS,PT Lenox Pasifik InvestamaTbk Class A,52,IDR,Indonesia,7407571.5,Finance,stock,https://www.tradingview.com/symbols/IDX-LPPS/
+IDX:PUDP,IDX,PUDP,PT Pudjiadi Prestige Tbk Class A,226,IDR,Indonesia,7403235.785135999,Finance,stock,https://www.tradingview.com/symbols/IDX-PUDP/
+IDX:OBMD,IDX,OBMD,PT OBM Drilchem Tbk,173,IDR,Indonesia,7399014.822,Process Industries,stock,https://www.tradingview.com/symbols/IDX-OBMD/
+IDX:WEHA,IDX,WEHA,PT WEHA Transportasi Indonesia Tbk,89,IDR,Indonesia,7222292.819820001,Transportation,stock,https://www.tradingview.com/symbols/IDX-WEHA/
+IDX:EPAC,IDX,EPAC,PT Megalestari Epack Sentosaraya Tbk,41,IDR,Indonesia,7135343.7890759995,Technology Services,stock,https://www.tradingview.com/symbols/IDX-EPAC/
+IDX:NPGF,IDX,NPGF,PT Nusa Palapa Gemilang Tbk,39,IDR,Indonesia,6998909.4140759995,Process Industries,stock,https://www.tradingview.com/symbols/IDX-NPGF/
+IDX:PMMP,IDX,PMMP,PT Panca Mitra Multiperdana Tbk,50,IDR,Indonesia,6988410.131814,Consumer Non-Durables,stock,https://www.tradingview.com/symbols/IDX-PMMP/
+IDX:DSFI,IDX,DSFI,PT Dharma Samudera Fishing Industries Tbk,68,IDR,Indonesia,6819401.548818,Consumer Non-Durables,stock,https://www.tradingview.com/symbols/IDX-DSFI/
+IDX:RUIS,IDX,RUIS,PT Radiant Utama Interinsco Tbk,163,IDR,Indonesia,6777540,Industrial Services,stock,https://www.tradingview.com/symbols/IDX-RUIS/
+IDX:KARW,IDX,KARW,PT Meratus Jasa Prima Tbk,212,IDR,Indonesia,6721724.223648,Transportation,stock,https://www.tradingview.com/symbols/IDX-KARW/
+IDX:FIRE,IDX,FIRE,PT Alfa Energi Investama Tbk,83,IDR,Indonesia,6595810.6662719995,Energy Minerals,stock,https://www.tradingview.com/symbols/IDX-FIRE/
+IDX:KBLV,IDX,KBLV,PT First Media Tbk,76,IDR,Indonesia,6585394.460472,Consumer Services,stock,https://www.tradingview.com/symbols/IDX-KBLV/
+IDX:CPRI,IDX,CPRI,PT Capri Nusa Satu Properti Tbk,50,IDR,Indonesia,6570125.683614,Finance,stock,https://www.tradingview.com/symbols/IDX-CPRI/
+IDX:MARI,IDX,MARI,PT Mahaka Radio Integra Tbk,23,IDR,Indonesia,6523783.9013519995,Consumer Services,stock,https://www.tradingview.com/symbols/IDX-MARI/
+IDX:FWCT,IDX,FWCT,PT Wijaya Cahaya Timber Tbk,59,IDR,Indonesia,6466122,Non-Energy Minerals,stock,https://www.tradingview.com/symbols/IDX-FWCT/
+IDX:PAMG,IDX,PAMG,PT Bima Sakti Pertiwi Tbk,38,IDR,Indonesia,6412500,Finance,stock,https://www.tradingview.com/symbols/IDX-PAMG/
+IDX:ABBA,IDX,ABBA,PT Mahaka Media Tbk,30,IDR,Indonesia,6376146.372072,Consumer Services,stock,https://www.tradingview.com/symbols/IDX-ABBA/
+IDX:POOL,IDX,POOL,PT Pool Advista Indonesia Tbk,50,IDR,Indonesia,6321688.769538,Finance,stock,https://www.tradingview.com/symbols/IDX-POOL/
+IDX:NTBK,IDX,NTBK,PT Nusatama Berkah Tbk,42,IDR,Indonesia,6269550.93,Consumer Durables,stock,https://www.tradingview.com/symbols/IDX-NTBK/
+IDX:SLIS,IDX,SLIS,PT Gaya Abadi Sempurna Tbk,48,IDR,Indonesia,6252027.780743999,Distribution Services,stock,https://www.tradingview.com/symbols/IDX-SLIS/
+IDX:PURA,IDX,PURA,PT Putra Rajawali Kencana Tbk,19,IDR,Indonesia,6125477.080068,Transportation,stock,https://www.tradingview.com/symbols/IDX-PURA/
+IDX:DIVA,IDX,DIVA,PT Distribusi Voucher Nusantara Tbk,82,IDR,Indonesia,6123546.0725219995,Technology Services,stock,https://www.tradingview.com/symbols/IDX-DIVA/
+IDX:DADA,IDX,DADA,PT Diamond Citra Propertindo Tbk,15,IDR,Indonesia,6019539.917003999,Finance,stock,https://www.tradingview.com/symbols/IDX-DADA/
+IDX:MBTO,IDX,MBTO,PT Martina Berto Tbk,106,IDR,Indonesia,6009120,Consumer Non-Durables,stock,https://www.tradingview.com/symbols/IDX-MBTO/
+IDX:PTMP,IDX,PTMP,PT Mitra Pack Tbk,35,IDR,Indonesia,5989787.907714,Distribution Services,stock,https://www.tradingview.com/symbols/IDX-PTMP/
+IDX:AYLS,IDX,AYLS,PT Arkayana Lestari Grup Tbk,130,IDR,Indonesia,5944946.560164,Process Industries,stock,https://www.tradingview.com/symbols/IDX-AYLS/
+IDX:GPSO,IDX,GPSO,PT Geoprima Solusi Tbk,150,IDR,Indonesia,5901057.895409999,Technology Services,stock,https://www.tradingview.com/symbols/IDX-GPSO/
+IDX:LCKM,IDX,LCKM,PT LCK Global Kedaton Tbk,109,IDR,Indonesia,5886000,Industrial Services,stock,https://www.tradingview.com/symbols/IDX-LCKM/
+IDX:PTDU,IDX,PTDU,PT Djasa Ubersakti Tbk,70,IDR,Indonesia,5670000,Consumer Durables,stock,https://www.tradingview.com/symbols/IDX-PTDU/
+IDX:DPNS,IDX,DPNS,PT Duta Pertiwi Nusantara Tbk,310,IDR,Indonesia,5543115.2600219995,Process Industries,stock,https://www.tradingview.com/symbols/IDX-DPNS/
+IDX:PGLI,IDX,PGLI,PT Pembangunan Graha Lestari Indah Tbk,208,IDR,Indonesia,5481216,Consumer Services,stock,https://www.tradingview.com/symbols/IDX-PGLI/
+IDX:SDMU,IDX,SDMU,PT Sidomulyo Selaras Tbk,44,IDR,Indonesia,5469178.930686,Transportation,stock,https://www.tradingview.com/symbols/IDX-SDMU/
+IDX:BAUT,IDX,BAUT,PT Mitra Angkasa Sejahtera Tbk,22,IDR,Indonesia,5443407.641609999,Distribution Services,stock,https://www.tradingview.com/symbols/IDX-BAUT/
+IDX:DFAM,IDX,DFAM,PT Dafam Property Indonesia Tbk,52,IDR,Indonesia,5437379.014866,Consumer Services,stock,https://www.tradingview.com/symbols/IDX-DFAM/
+IDX:GEMA,IDX,GEMA,PT Gema Grahasarana Tbk,62,IDR,Indonesia,5356800,Producer Manufacturing,stock,https://www.tradingview.com/symbols/IDX-GEMA/
+IDX:JAYA,IDX,JAYA,PT Armada Berjaya Trans Tbk,123,IDR,Indonesia,5260513.978998,Transportation,stock,https://www.tradingview.com/symbols/IDX-JAYA/
+IDX:PURI,IDX,PURI,PT Puri Global Sukses Tbk,99,IDR,Indonesia,5184000,Finance,stock,https://www.tradingview.com/symbols/IDX-PURI/
+IDX:IBFN,IDX,IBFN,PT Intan Baru Prana Tbk,63,IDR,Indonesia,5161964.81616,Finance,stock,https://www.tradingview.com/symbols/IDX-IBFN/
+IDX:ENZO,IDX,ENZO,PT Morenzo Abadi Perkasa Tbk,43,IDR,Indonesia,5138211.955068,Consumer Non-Durables,stock,https://www.tradingview.com/symbols/IDX-ENZO/
+IDX:LABA,IDX,LABA,PT Green Power Group Tbk,87,IDR,Indonesia,5124201.051294,Non-Energy Minerals,stock,https://www.tradingview.com/symbols/IDX-LABA/
+IDX:RGAS,IDX,RGAS,PT Kian Santang Muliatama Tbk,64,IDR,Indonesia,5121911.691,Industrial Services,stock,https://www.tradingview.com/symbols/IDX-RGAS/
+IDX:WOWS,IDX,WOWS,PT Ginting Jaya Energi Tbk,39,IDR,Indonesia,5080177.379898,Industrial Services,stock,https://www.tradingview.com/symbols/IDX-WOWS/
+IDX:CBMF,IDX,CBMF,PT Cahaya Bintang Medan Tbk,50,IDR,Indonesia,5062500.329616,Producer Manufacturing,stock,https://www.tradingview.com/symbols/IDX-CBMF/
+IDX:ATLA,IDX,ATLA,PT Atlantis Subsea Indonesia Tbk,15,IDR,Indonesia,5021657.885753999,Industrial Services,stock,https://www.tradingview.com/symbols/IDX-ATLA/
+IDX:TAXI,IDX,TAXI,PT Express Transindo Utama Tbk,9,IDR,Indonesia,4968692.665992,Transportation,stock,https://www.tradingview.com/symbols/IDX-TAXI/
+IDX:OILS,IDX,OILS,PT Indo Oil Perkasa Tbk,198,IDR,Indonesia,4879291.6863,Process Industries,stock,https://www.tradingview.com/symbols/IDX-OILS/
+IDX:PCAR,IDX,PCAR,PT Prima Cakrawala Abadi Tbk,76,IDR,Indonesia,4851000.3384,Consumer Non-Durables,stock,https://www.tradingview.com/symbols/IDX-PCAR/
+IDX:LAND,IDX,LAND,PT Trimitra Propertindo Tbk,32,IDR,Indonesia,4825647.5625,Consumer Durables,stock,https://www.tradingview.com/symbols/IDX-LAND/
+IDX:AIMS,IDX,AIMS,PT Artha Mahiya Investama Tbk,406,IDR,Indonesia,4775760,Distribution Services,stock,https://www.tradingview.com/symbols/IDX-AIMS/
+IDX:SBMA,IDX,SBMA,PT Surya Biru Murni Acetylene Tbk,97,IDR,Indonesia,4770522.075816,Process Industries,stock,https://www.tradingview.com/symbols/IDX-SBMA/
+IDX:RBMS,IDX,RBMS,PT Ristia Bintang Mahkotasejati Tbk,34,IDR,Indonesia,4733370.936036,Consumer Services,stock,https://www.tradingview.com/symbols/IDX-RBMS/
+IDX:MEDS,IDX,MEDS,PT Hetzer Medical Indonesia Tbk,55,IDR,Indonesia,4725000,Health Technology,stock,https://www.tradingview.com/symbols/IDX-MEDS/
+IDX:ESIP,IDX,ESIP,PT Sinergi Inti Plastindo Tbk,80,IDR,Indonesia,4675125.647466,Producer Manufacturing,stock,https://www.tradingview.com/symbols/IDX-ESIP/
+IDX:ISEA,IDX,ISEA,PT Indo American Seafoods Tbk,63,IDR,Indonesia,4653764.95608,Consumer Non-Durables,stock,https://www.tradingview.com/symbols/IDX-ISEA/
+IDX:ICON,IDX,ICON,PT Island Concepts Indonesia Tbk,80,IDR,Indonesia,4590027,Consumer Services,stock,https://www.tradingview.com/symbols/IDX-ICON/
+IDX:LAJU,IDX,LAJU,PT Jasa Berdikari Logistics Tbk,39,IDR,Indonesia,4527780.200676,Transportation,stock,https://www.tradingview.com/symbols/IDX-LAJU/
+IDX:MERI,IDX,MERI,PT Merry Riana Edukasi Tbk,81,IDR,Indonesia,4471772.167962,Commercial Services,stock,https://www.tradingview.com/symbols/IDX-MERI/
+IDX:YELO,IDX,YELO,PT Yelooo Integra Datanet Tbk,42,IDR,Indonesia,4441462.18947,Distribution Services,stock,https://www.tradingview.com/symbols/IDX-YELO/
+IDX:PICO,IDX,PICO,PT Pelangi Indah Canindo Tbk,137,IDR,Indonesia,4358299.5,Process Industries,stock,https://www.tradingview.com/symbols/IDX-PICO/
+IDX:BAPI,IDX,BAPI,PT Bhakti Agung Propertindo Tbk,14,IDR,Indonesia,4227536.865258,Finance,stock,https://www.tradingview.com/symbols/IDX-BAPI/
+IDX:CHEM,IDX,CHEM,PT Chemstar Indonesia Tbk,45,IDR,Indonesia,4039234.6895999997,Process Industries,stock,https://www.tradingview.com/symbols/IDX-CHEM/
+IDX:TGRA,IDX,TGRA,PT Terregra Asia Energy Tbk,27,IDR,Indonesia,4009500.355968,Utilities,stock,https://www.tradingview.com/symbols/IDX-TGRA/
+IDX:POLY,IDX,POLY,PT Asia Pacific Fibers Tbk Class A,32,IDR,Indonesia,3997059.75,Process Industries,stock,https://www.tradingview.com/symbols/IDX-POLY/
+IDX:INCF,IDX,INCF,PT Indo Komoditi Korpora Tbk Class A,50,IDR,Indonesia,3883599.9755639997,Producer Manufacturing,stock,https://www.tradingview.com/symbols/IDX-INCF/
+IDX:BCIP,IDX,BCIP,PT Bumi Citra Permai Tbk,51,IDR,Indonesia,3860771.9238179997,Finance,stock,https://www.tradingview.com/symbols/IDX-BCIP/
+IDX:JAST,IDX,JAST,PT Jasnita Telekomindo Tbk,65,IDR,Indonesia,3799841.0778719997,Communications,stock,https://www.tradingview.com/symbols/IDX-JAST/
+IDX:PURE,IDX,PURE,PT Trinitan Metals & Minerals Tbk,51,IDR,Indonesia,3787249.902084,Producer Manufacturing,stock,https://www.tradingview.com/symbols/IDX-PURE/
+IDX:BOSS,IDX,BOSS,PT Borneo Olah Sarana Sukses Tbk,50,IDR,Indonesia,3780000,Energy Minerals,stock,https://www.tradingview.com/symbols/IDX-BOSS/
+IDX:KRYA,IDX,KRYA,PT Bangun Karya Perkasa Jaya Tbk,43,IDR,Indonesia,3773823.815934,Producer Manufacturing,stock,https://www.tradingview.com/symbols/IDX-KRYA/
+IDX:KUAS,IDX,KUAS,PT Ace Oldfields Tbk,53,IDR,Indonesia,3700016.7822,Producer Manufacturing,stock,https://www.tradingview.com/symbols/IDX-KUAS/
+IDX:CTTH,IDX,CTTH,PT Citatah Tbk,56,IDR,Indonesia,3655593.9733679993,Non-Energy Minerals,stock,https://www.tradingview.com/symbols/IDX-CTTH/
+IDX:IPPE,IDX,IPPE,PT Indo Pureco Pratama Tbk,14,IDR,Indonesia,3477600,Process Industries,stock,https://www.tradingview.com/symbols/IDX-IPPE/
+IDX:INAI,IDX,INAI,PT Indal Aluminium Industry Tbk,103,IDR,Indonesia,3455654.2668359997,Non-Energy Minerals,stock,https://www.tradingview.com/symbols/IDX-INAI/
+IDX:WINR,IDX,WINR,PT Winner Nusantara Jaya Tbk,12,IDR,Indonesia,3392484.7148639997,Finance,stock,https://www.tradingview.com/symbols/IDX-WINR/
+IDX:TECH,IDX,TECH,PT Indosterling Technomedia Tbk,50,IDR,Indonesia,3392010.1318139997,Technology Services,stock,https://www.tradingview.com/symbols/IDX-TECH/
+IDX:KJEN,IDX,KJEN,PT Krida Jaringan Nusantara Tbk,122,IDR,Indonesia,3348000,Transportation,stock,https://www.tradingview.com/symbols/IDX-KJEN/
+IDX:OPMS,IDX,OPMS,PT Optima Prima Metal Sinergi Tbk,76,IDR,Indonesia,3289877.2661039997,Distribution Services,stock,https://www.tradingview.com/symbols/IDX-OPMS/
+IDX:SNLK,IDX,SNLK,PT Sunter Lakeside Hotel Tbk,136,IDR,Indonesia,3280500,Consumer Services,stock,https://www.tradingview.com/symbols/IDX-SNLK/
+IDX:MSKY,IDX,MSKY,PT MNC Vision Network,28,IDR,Indonesia,3230880.183108,Communications,stock,https://www.tradingview.com/symbols/IDX-MSKY/
+IDX:MIRA,IDX,MIRA,PT Mitra International Resources Tbk,16,IDR,Indonesia,3208776.042456,Industrial Services,stock,https://www.tradingview.com/symbols/IDX-MIRA/
+IDX:KIOS,IDX,KIOS,PT Kioson Komersial Indonesia Tbk,53,IDR,Indonesia,3195313.220214,Retail Trade,stock,https://www.tradingview.com/symbols/IDX-KIOS/
+IDX:TNCA,IDX,TNCA,PT Trimuda Nuansa Citra Tbk,141,IDR,Indonesia,3119292.828378,Transportation,stock,https://www.tradingview.com/symbols/IDX-TNCA/
+IDX:LUCK,IDX,LUCK,PT Sentral Mitra Informatika Tbk,80,IDR,Indonesia,3014737.457544,Distribution Services,stock,https://www.tradingview.com/symbols/IDX-LUCK/
+IDX:TAYS,IDX,TAYS,PT Jaya Swarasa Agung Tbk,50,IDR,Indonesia,2967084.118638,Consumer Non-Durables,stock,https://www.tradingview.com/symbols/IDX-TAYS/
+IDX:MPOW,IDX,MPOW,PT Megapower Makmur Tbk,68,IDR,Indonesia,2955895.400394,Utilities,stock,https://www.tradingview.com/symbols/IDX-MPOW/
+IDX:KICI,IDX,KICI,PT Kedaung Indah Can Tbk,190,IDR,Indonesia,2861568,Consumer Durables,stock,https://www.tradingview.com/symbols/IDX-KICI/
+IDX:IKAN,IDX,IKAN,PT Era Mandiri Cemerlang Tbk,60,IDR,Indonesia,2699998.945326,Consumer Non-Durables,stock,https://www.tradingview.com/symbols/IDX-IKAN/
+IDX:SWAT,IDX,SWAT,PT Sriwahana Adityakarta Tbk,16,IDR,Indonesia,2608588.757826,Process Industries,stock,https://www.tradingview.com/symbols/IDX-SWAT/
+IDX:DIGI,IDX,DIGI,PT Arkadia Digital Media Tbk,29,IDR,Indonesia,2544750,Technology Services,stock,https://www.tradingview.com/symbols/IDX-DIGI/
+IDX:DEFI,IDX,DEFI,PT Danasupra Erapacific Tbk,69,IDR,Indonesia,2449418.385474,Finance,stock,https://www.tradingview.com/symbols/IDX-DEFI/
+IDX:BAPA,IDX,BAPA,PT Bekasi Asri Pemula Tbk,68,IDR,Indonesia,2430072.628434,Consumer Durables,stock,https://www.tradingview.com/symbols/IDX-BAPA/
+IDX:HDIT,IDX,HDIT,PT Hensel Davest Indonesia Tbk,30,IDR,Indonesia,2387648.772972,Commercial Services,stock,https://www.tradingview.com/symbols/IDX-HDIT/
+IDX:ARKA,IDX,ARKA,PT Arkha Jayanti Persada Tbk,22,IDR,Indonesia,2376000,Transportation,stock,https://www.tradingview.com/symbols/IDX-ARKA/
+IDX:ALTO,IDX,ALTO,PT Tri Banyan Tirta Tbk,18,IDR,Indonesia,2130498.228492,Consumer Non-Durables,stock,https://www.tradingview.com/symbols/IDX-ALTO/
+IDX:RICY,IDX,RICY,PT Ricky Putra Globalindo Tbk,54,IDR,Indonesia,1836595.568862,Consumer Non-Durables,stock,https://www.tradingview.com/symbols/IDX-RICY/
+IDX:TOPS,IDX,TOPS,PT Totalindo Eka Persada Tbk,1,IDR,Indonesia,1799820,Consumer Durables,stock,https://www.tradingview.com/symbols/IDX-TOPS/
+IDX:HADE,IDX,HADE,PT Himalaya Energi Perkasa Tbk,14,IDR,Indonesia,1717200,Distribution Services,stock,https://www.tradingview.com/symbols/IDX-HADE/
+IDX:INDX,IDX,INDX,PT Tanah Laut Tbk,60,IDR,Indonesia,1418840.079336,Technology Services,stock,https://www.tradingview.com/symbols/IDX-INDX/
+IDX:LMSH,IDX,LMSH,PT Lionmesh Prima Tbk,256,IDR,Indonesia,1327104,Producer Manufacturing,stock,https://www.tradingview.com/symbols/IDX-LMSH/
+IDX:SIMA,IDX,SIMA,PT Siwani Makmur Tbk,50,IDR,Indonesia,1194992.578152,Producer Manufacturing,stock,https://www.tradingview.com/symbols/IDX-SIMA/
+IDX:ARTI,IDX,ARTI,PT Ratu Prabu Energi Tbk Class A,2,IDR,Indonesia,846720,Energy Minerals,stock,https://www.tradingview.com/symbols/IDX-ARTI/
+IDX:KAYU,IDX,KAYU,PT Darmi Bersaudara Tbk,18,IDR,Indonesia,646380,Non-Energy Minerals,stock,https://www.tradingview.com/symbols/IDX-KAYU/
+IDX:DEAL,IDX,DEAL,PT Dewata Freight International,6,IDR,Indonesia,371359.410642,Transportation,stock,https://www.tradingview.com/symbols/IDX-DEAL/
+IDX:JELI,IDX,JELI,PT Niramas Utama Tbk,204,IDR,Indonesia,,Consumer Non-Durables,stock,https://www.tradingview.com/symbols/IDX-JELI/
+IDX:BAIK,IDX,BAIK,PT Bersama Mencapai Puncak Tbk,187,IDR,Indonesia,,Consumer Services,stock,https://www.tradingview.com/symbols/IDX-BAIK/
+IDX:RAFI,IDX,RAFI,PT Sari Kreasi Boga Tbk,36,IDR,Indonesia,,Consumer Services,stock,https://www.tradingview.com/symbols/IDX-RAFI/
+IDX:KKES,IDX,KKES,PT Kusuma Kemindo Sentosa Tbk,36,IDR,Indonesia,,Distribution Services,stock,https://www.tradingview.com/symbols/IDX-KKES/
+IDX:PJHB,IDX,PJHB,PT Pelayaran Jaya Hidup Baru,102,IDR,Indonesia,,Transportation,stock,https://www.tradingview.com/symbols/IDX-PJHB/
+IDX:GRPH,IDX,GRPH,PT Griptha Putra Persada Tbk,72,IDR,Indonesia,,Consumer Services,stock,https://www.tradingview.com/symbols/IDX-GRPH/
+IDX:TGUK,IDX,TGUK,PT Platinum Wahab Nusantara Tbk,85,IDR,Indonesia,,Consumer Services,stock,https://www.tradingview.com/symbols/IDX-TGUK/
+IDX:KAQI,IDX,KAQI,PT Jantra Grupo Indonesia Tbk,50,IDR,Indonesia,,Consumer Services,stock,https://www.tradingview.com/symbols/IDX-KAQI/
+IDX:PPRI,IDX,PPRI,PT Paperocks Indonesia Tbk,67,IDR,Indonesia,,Distribution Services,stock,https://www.tradingview.com/symbols/IDX-PPRI/
+IDX:SICO,IDX,SICO,PT Sigma Energy Compressindo Tbk,94,IDR,Indonesia,,Energy Minerals,stock,https://www.tradingview.com/symbols/IDX-SICO/
+IDX:PIPA,IDX,PIPA,PT Oxala Energy International Tbk,77,IDR,Indonesia,,Non-Energy Minerals,stock,https://www.tradingview.com/symbols/IDX-PIPA/
+IDX:BRRC,IDX,BRRC,PT Raja Roti Cemerlang Tbk,34,IDR,Indonesia,,Consumer Non-Durables,stock,https://www.tradingview.com/symbols/IDX-BRRC/
+IDX:EMMI,IDX,EMMI,PT ESA Medika Mandiri Tbk,362,IDR,Indonesia,,Distribution Services,stock,https://www.tradingview.com/symbols/IDX-EMMI/
+IDX:TOOL,IDX,TOOL,PT Rohartindo Nusantara Luas Tbk,39,IDR,Indonesia,,Commercial Services,stock,https://www.tradingview.com/symbols/IDX-TOOL/

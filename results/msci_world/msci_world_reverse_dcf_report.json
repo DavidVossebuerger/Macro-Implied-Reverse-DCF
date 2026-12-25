@@ -1,0 +1,398 @@
+{
+  "generated_utc": "2026-12-19T13:27:23Z",
+  "n_positions": 1213,
+  "n_solved_5y": 1207,
+  "n_solved_10y": 1207,
+  "weight_solved_5y_pct": 99.86301777736405,
+  "weight_solved_10y_pct": 99.86301777736405,
+  "index_implied_5y": 0.2802129742219535,
+  "index_forecast_5y": 0.07757766660558753,
+  "index_gap_5y_pp": 20.2635307616366,
+  "index_implied_10y": 0.14970443699994443,
+  "index_forecast_10y": 0.07593681333626852,
+  "index_gap_10y_pp": 7.376762366367591,
+  "index_forecast_open_5y": 0.07990588380896012,
+  "index_forecast_open_10y": 0.0778493974094286,
+  "index_gap_open_5y_pp": 20.03070904129934,
+  "index_gap_open_10y_pp": 7.185503959051583,
+  "index_forecast_sector_5y": 0.07744695170723152,
+  "index_forecast_sector_10y": 0.07594558112694069,
+  "index_gap_sector_5y_pp": 20.276602251472198,
+  "index_gap_sector_10y_pp": 7.375885587300374,
+  "ai_methods": {
+    "company_api": 777,
+    "sp500_segments_api_reuse": 389,
+    "sp500_gics_fallback_reuse": 47
+  },
+  "n_nonsp_ai_changed_bridge": 156,
+  "weight_nonsp_ai_changed_bridge_pct": 4.796096128242477,
+  "ai_macro_attribution": [
+    {
+      "ai_primary_macro": "FINANCIALS_RE_UTIL_HC",
+      "n": 451,
+      "n_solved_5y": 450,
+      "n_solved_10y": 450,
+      "weight_pct": 30.367812085279475,
+      "weight_solved_5y_pct": 30.338193056774927,
+      "weight_solved_10y_pct": 30.338193056774927,
+      "implied_5y": 0.14750800245595141,
+      "forecast_5y": 0.06303177148361047,
+      "delta_5y": 0.08447623097234093,
+      "contribution_5y_pp": 2.5628562039475886,
+      "implied_10y": 0.08134056915186502,
+      "forecast_10y": 0.06061820731350278,
+      "delta_10y": 0.020722361838362235,
+      "contribution_10y_pp": 0.6286790140445788
+    },
+    {
+      "ai_primary_macro": "CONSUMER_PCE",
+      "n": 260,
+      "n_solved_5y": 257,
+      "n_solved_10y": 257,
+      "weight_pct": 28.10009004267935,
+      "weight_solved_5y_pct": 28.025694120131995,
+      "weight_solved_10y_pct": 28.025694120131995,
+      "implied_5y": 0.34208583347225985,
+      "forecast_5y": 0.10334614988012379,
+      "delta_5y": 0.23873968359213607,
+      "contribution_5y_pp": 6.690845346690301,
+      "implied_10y": 0.181538896319652,
+      "forecast_10y": 0.1021607909043575,
+      "delta_10y": 0.07937810541529451,
+      "contribution_10y_pp": 2.224626502204637
+    },
+    {
+      "ai_primary_macro": "B2B_TECH_IP",
+      "n": 146,
+      "n_solved_5y": 145,
+      "n_solved_10y": 145,
+      "weight_pct": 23.92288992921481,
+      "weight_solved_5y_pct": 23.89059697074142,
+      "weight_solved_10y_pct": 23.89059697074142,
+      "implied_5y": 0.4679959553425575,
+      "forecast_5y": 0.09879134637496421,
+      "delta_5y": 0.36920460896759333,
+      "contribution_5y_pp": 8.820518512584956,
+      "implied_10y": 0.24253229090449743,
+      "forecast_10y": 0.09848325425015717,
+      "delta_10y": 0.1440490366543403,
+      "contribution_10y_pp": 3.441417478732402
+    },
+    {
+      "ai_primary_macro": "INDUSTRIALS_GFCF",
+      "n": 356,
+      "n_solved_5y": 355,
+      "n_solved_10y": 355,
+      "weight_pct": 17.60920794282631,
+      "weight_solved_5y_pct": 17.608533629715723,
+      "weight_solved_10y_pct": 17.608533629715723,
+      "implied_5y": 0.15560019608181572,
+      "forecast_5y": 0.03284418987218071,
+      "delta_5y": 0.122756006209635,
+      "contribution_5y_pp": 2.16155326359195,
+      "implied_10y": 0.09087731001899689,
+      "forecast_10y": 0.03000145624949386,
+      "delta_10y": 0.06087585376950305,
+      "contribution_10y_pp": 1.0719345183379512
+    }
+  ],
+  "sum_contributions_5y_pp": 20.235773326814794,
+  "sum_contributions_10y_pp": 7.36665751331957,
+  "regions": [
+    {
+      "region": "USA",
+      "n_titles": 497,
+      "n_solved_5y": 496,
+      "n_solved_10y": 496,
+      "weight_pct": 73.17879643063563,
+      "weight_solved_5y_pct": 73.14650347216224,
+      "weight_solved_10y_pct": 73.14650347216224,
+      "weight_share_solved_5y_pct": 73.2468386197141,
+      "weight_share_solved_10y_pct": 73.2468386197141,
+      "implied_5y": 0.33425977081797786,
+      "forecast_5y": 0.09283056541958244,
+      "delta_5y": 0.2414292053983954,
+      "implied_10y": 0.17751180104454523,
+      "forecast_10y": 0.09259045881143967,
+      "delta_10y": 0.08492134223310555,
+      "contribution_5y_pp": 17.6597022109551,
+      "contribution_10y_pp": 6.211699254514532,
+      "share_of_total_gap_5y_pct": 87.26971747382595,
+      "share_of_total_gap_10y_pct": 84.32181411017451
+    },
+    {
+      "region": "Ex-USA",
+      "n_titles": 716,
+      "n_solved_5y": 711,
+      "n_solved_10y": 711,
+      "weight_pct": 26.821203569364314,
+      "weight_solved_5y_pct": 26.71651430520182,
+      "weight_solved_10y_pct": 26.71651430520182,
+      "weight_share_solved_5y_pct": 26.753161380285917,
+      "weight_share_solved_10y_pct": 26.753161380285917,
+      "implied_5y": 0.1322395466367312,
+      "forecast_5y": 0.03581712092537551,
+      "delta_5y": 0.0964224257113557,
+      "implied_10y": 0.07357132220045723,
+      "forecast_10y": 0.030341196982357183,
+      "delta_10y": 0.04323012521810006,
+      "contribution_5y_pp": 2.5760711158596945,
+      "contribution_10y_pp": 1.1549582588050362,
+      "share_of_total_gap_5y_pct": 12.730282526174058,
+      "share_of_total_gap_10y_pct": 15.678185889825464
+    }
+  ],
+  "top10_us_megacaps": {
+    "weight_share_pct": 25.99592178040606,
+    "contribution_5y_pp": 8.260672381976965,
+    "contribution_10y_pp": 2.669804377479945,
+    "gap_share_5y_pct": 40.82212351642917,
+    "gap_share_10y_pct": 36.2417334137321,
+    "flag_ge_50pct_5y": false,
+    "flag_ge_50pct_10y": false,
+    "names": [
+      "APPLE",
+      "NVIDIA",
+      "MICROSOFT",
+      "AMAZON.COM INC",
+      "BROADCOM INC",
+      "ALPHABET CLASS A",
+      "META PLATFORMS CLASS A",
+      "ALPHABET CLASS C",
+      "TESLA INC",
+      "ELI LILLY"
+    ],
+    "symbols": [
+      "AAPL",
+      "NVDA",
+      "MSFT",
+      "AMZN",
+      "AVGO",
+      "GOOGL",
+      "META",
+      "GOOG",
+      "TSLA",
+      "LLY"
+    ]
+  },
+  "top10_by_contribution": {
+    "share_5y_pct": 46.53314768823831,
+    "share_10y_pct": 46.79633955083443,
+    "top5_5y": [
+      {
+        "symbol": "TSLA",
+        "name": "TESLA INC",
+        "contribution_5y_pp": 1.738845152452328,
+        "delta_5y": 1.363003340021694
+      },
+      {
+        "symbol": "AMZN",
+        "name": "AMAZON.COM INC",
+        "contribution_5y_pp": 1.7273022597171175,
+        "delta_5y": 0.579329164940047
+      },
+      {
+        "symbol": "AAPL",
+        "name": "APPLE",
+        "contribution_5y_pp": 1.2940664516925475,
+        "delta_5y": 0.227868826632239
+      },
+      {
+        "symbol": "NET",
+        "name": "CLOUDFLARE CLASS A",
+        "contribution_5y_pp": 0.8127754655435879,
+        "delta_5y": 6.099844267788598
+      },
+      {
+        "symbol": "AMD",
+        "name": "ADVANCED MICRO DEVICES",
+        "contribution_5y_pp": 0.7645795125198094,
+        "delta_5y": 0.7800176838705676
+      }
+    ],
+    "top10_10y": [
+      {
+        "symbol": "TSLA",
+        "name": "TESLA INC",
+        "contribution_10y_pp": 0.6628285150046442,
+        "delta_10y": 0.5195617784244985
+      },
+      {
+        "symbol": "AAPL",
+        "name": "APPLE",
+        "contribution_10y_pp": 0.5712611121190836,
+        "delta_10y": 0.1005918970768054
+      },
+      {
+        "symbol": "AMZN",
+        "name": "AMAZON.COM INC",
+        "contribution_10y_pp": 0.5712180715777722,
+        "delta_10y": 0.19158389132195688
+      },
+      {
+        "symbol": "MU",
+        "name": "MICRON TECHNOLOGY",
+        "contribution_10y_pp": 0.32901291373588193,
+        "delta_10y": 0.2856794694964294
+      },
+      {
+        "symbol": "AMD",
+        "name": "ADVANCED MICRO DEVICES",
+        "contribution_10y_pp": 0.29981612754602815,
+        "delta_10y": 0.3058699292435415
+      },
+      {
+        "symbol": "MSFT",
+        "name": "MICROSOFT",
+        "contribution_10y_pp": 0.24768904108661194,
+        "delta_10y": 0.06752822919972279
+      },
+      {
+        "symbol": "NET",
+        "name": "CLOUDFLARE CLASS A",
+        "contribution_10y_pp": 0.23351602482555894,
+        "delta_10y": 1.752527537868423
+      },
+      {
+        "symbol": "PLTR",
+        "name": "PALANTIR TECHNOLOGIES CLASS A",
+        "contribution_10y_pp": 0.23271421288412764,
+        "delta_10y": 0.46168069041928855
+      },
+      {
+        "symbol": "AVGO",
+        "name": "BROADCOM INC",
+        "contribution_10y_pp": 0.16337748132656993,
+        "delta_10y": 0.0782181410470994
+      },
+      {
+        "symbol": "CRWD",
+        "name": "CROWDSTRIKE HOLDINGS CLASS A",
+        "contribution_10y_pp": 0.13589256337380332,
+        "delta_10y": 0.47586732237884233
+      }
+    ]
+  },
+  "model_mix": [
+    {
+      "model": "FCFF/EV (bestehend)",
+      "n": 326,
+      "n_solved_5y": 326,
+      "n_solved_10y": 326,
+      "weight_pct": 59.36910175553302,
+      "weight_solved_5y_pct": 59.36910175553302,
+      "weight_solved_10y_pct": 59.36910175553302,
+      "implied_5y": 0.3427199742881617,
+      "forecast_5y": 0.09945375478842622,
+      "delta_5y": 0.24326621949973545,
+      "contribution_5y_pp": 14.442496939163625,
+      "implied_10y": 0.18337944245833532,
+      "forecast_10y": 0.09945375478842622,
+      "delta_10y": 0.0839256876699091,
+      "contribution_10y_pp": 4.982592691177916
+    },
+    {
+      "model": "FCFF/EV",
+      "n": 549,
+      "n_solved_5y": 546,
+      "n_solved_10y": 546,
+      "weight_pct": 19.00179538333504,
+      "weight_solved_5y_pct": 18.927399460787683,
+      "weight_solved_10y_pct": 18.927399460787683,
+      "implied_5y": 0.12246325057079215,
+      "forecast_5y": 0.03569344744016831,
+      "delta_5y": 0.08676980313062385,
+      "contribution_5y_pp": 1.6423267249872233,
+      "implied_10y": 0.07203613672984123,
+      "forecast_10y": 0.03080641115006892,
+      "delta_10y": 0.041229725579772294,
+      "contribution_10y_pp": 0.7803714857070063
+    },
+    {
+      "model": "FCFE/Ke (Financials)",
+      "n": 162,
+      "n_solved_5y": 162,
+      "n_solved_10y": 162,
+      "weight_pct": 10.659203038751224,
+      "weight_solved_5y_pct": 10.659203038751224,
+      "weight_solved_10y_pct": 10.659203038751224,
+      "implied_5y": 0.09881804101629511,
+      "forecast_5y": 0.06609584212421842,
+      "delta_5y": 0.0327221988920767,
+      "contribution_5y_pp": 0.34879256186504587,
+      "implied_10y": 0.051854806690672196,
+      "forecast_10y": 0.06317220281308845,
+      "delta_10y": -0.011317396122416272,
+      "contribution_10y_pp": -0.12063442313881086
+    },
+    {
+      "model": "Shareholder Yield/DDM (Financials)",
+      "n": 87,
+      "n_solved_5y": 86,
+      "n_solved_10y": 86,
+      "weight_pct": 6.222971817849271,
+      "weight_solved_5y_pct": 6.190678859375882,
+      "weight_solved_10y_pct": 6.190678859375882,
+      "implied_5y": 0.35864360348395263,
+      "forecast_5y": 0.048060867148246166,
+      "delta_5y": 0.3105827363357065,
+      "contribution_5y_pp": 1.9227179799205716,
+      "implied_10y": 0.15842433635527556,
+      "forecast_10y": 0.043329471080329716,
+      "delta_10y": 0.11509486527494585,
+      "contribution_10y_pp": 0.7125153492803226
+    },
+    {
+      "model": "Target-Margin FCFF/EV",
+      "n": 88,
+      "n_solved_5y": 87,
+      "n_solved_10y": 87,
+      "weight_pct": 4.746253691420796,
+      "weight_solved_5y_pct": 4.716634662916245,
+      "weight_solved_10y_pct": 4.716634662916245,
+      "implied_5y": 0.433456594601003,
+      "forecast_5y": 0.03498623274425286,
+      "delta_5y": 0.39847036185675017,
+      "contribution_5y_pp": 1.8794391208783268,
+      "implied_10y": 0.24719367073876264,
+      "forecast_10y": 0.03267368294993913,
+      "delta_10y": 0.21451998778882353,
+      "contribution_10y_pp": 1.0118124102931345
+    },
+    {
+      "model": "Keine Daten",
+      "n": 1,
+      "n_solved_5y": 0,
+      "n_solved_10y": 0,
+      "weight_pct": 0.0006743131105845,
+      "weight_solved_5y_pct": 0.0,
+      "weight_solved_10y_pct": 0.0,
+      "implied_5y": NaN,
+      "forecast_5y": NaN,
+      "delta_5y": NaN,
+      "contribution_5y_pp": 0.0,
+      "implied_10y": NaN,
+      "forecast_10y": NaN,
+      "delta_10y": NaN,
+      "contribution_10y_pp": 0.0
+    }
+  ],
+  "coverage_by_region": [
+    {
+      "region": "USA",
+      "weight_pct": 73.17879643063563,
+      "weight_solved_5y_pct": 73.14650347216224,
+      "weight_solved_10y_pct": 73.14650347216224
+    },
+    {
+      "region": "Ex-USA",
+      "weight_pct": 26.821203569364314,
+      "weight_solved_5y_pct": 26.71651430520182,
+      "weight_solved_10y_pct": 26.71651430520182
+    }
+  ],
+  "n_sp500": 436,
+  "weight_sp500_pct": 71.2525550880808,
+  "n_nonsp": 777,
+  "weight_nonsp_pct": 28.747444911919132
+}

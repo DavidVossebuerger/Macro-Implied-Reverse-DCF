@@ -1,0 +1,101 @@
+﻿portfolio,horizon_y,industry_group,n_solved,weight_pct,tg_sector_pct,implied_base_pct,implied_sector_pct,delta_implied_pp,tv_share_pct,value_chg_plus05_pct,value_chg_minus05_pct
+MSCI World,5,Automobiles & Components,24,2.01,1.812,94.06,97.2,3.13,85.7,9.3,-6.6
+MSCI World,5,Banks,80,6.79,2.562,13.31,13.13,-0.18,72.4,6.0,-5.2
+MSCI World,5,Capital Goods,166,8.29,2.062,24.13,25.71,1.57,79.3,7.2,-6.1
+MSCI World,5,Commercial & Professional Services,33,1.13,2.312,9.28,10.04,0.77,79.7,9.8,-7.7
+MSCI World,5,Consumer Discretionary Distribution & Retail,36,4.73,2.625,55.68,55.21,-0.48,81.8,6.8,-5.8
+MSCI World,5,Consumer Durables & Apparel,23,0.72,2.375,6.92,7.32,0.4,75.8,7.3,-6.2
+MSCI World,5,Consumer Services,24,1.39,2.688,18.78,18.08,-0.7,79.1,8.8,-7.0
+MSCI World,5,Consumer Staples Distribution & Retail,22,1.75,1.75,19.8,23.37,3.57,82.6,9.6,-7.7
+MSCI World,5,Energy,50,4.04,2.125,-0.87,0.5,1.37,76.3,8.9,-7.2
+MSCI World,5,Equity Real Estate Investment Trusts (REITs),26,1.35,2.188,26.07,27.7,1.63,87.2,10.8,-8.7
+MSCI World,5,Financial Services,78,6.12,2.875,15.91,14.7,-1.21,76.2,7.3,-6.1
+MSCI World,5,"Food, Beverage & Tobacco",47,2.58,1.688,2.57,6.64,4.07,81.4,11.4,-8.9
+MSCI World,5,Health Care Equipment & Services,48,2.81,2.75,5.29,4.19,-1.09,80.8,12.1,-9.2
+MSCI World,5,Household & Personal Products,15,1.15,1.625,4.96,8.81,3.85,80.3,9.7,-7.8
+MSCI World,5,Insurance,64,2.93,2.0,-2.7,-1.28,1.42,69.3,6.5,-5.5
+MSCI World,5,Materials,88,3.15,2.25,17.3,18.22,0.92,80.5,8.0,-6.6
+MSCI World,5,Media & Entertainment,29,6.87,2.812,38.34,37.38,-0.96,78.6,5.8,-5.1
+MSCI World,5,"Pharmaceuticals, Biotechnology & Life Sciences",62,7.63,2.438,20.08,20.37,0.29,82.9,10.5,-8.3
+MSCI World,5,Real Estate Management & Development,17,0.26,1.562,0.59,5.41,4.82,80.0,11.9,-8.9
+MSCI World,5,Semiconductors & Semiconductor Equipment,39,11.78,3.0,43.7,42.5,-1.2,74.6,4.2,-3.8
+MSCI World,5,Software & Services,56,8.18,2.938,57.23,55.61,-1.61,80.5,6.5,-5.6
+MSCI World,5,Technology Hardware & Equipment,39,8.97,2.5,34.06,34.06,0.0,77.9,5.7,-5.0
+MSCI World,5,Telecommunication Services,25,1.2,1.5,-13.4,-8.11,5.29,79.7,13.4,-10.0
+MSCI World,5,Transportation,42,1.45,1.938,10.46,12.52,2.06,78.1,8.0,-6.6
+MSCI World,5,Utilities,72,2.58,1.875,27.99,32.53,4.54,91.3,14.4,-10.8
+MSCI World,10,Automobiles & Components,24,2.01,1.812,42.38,43.66,1.28,86.2,9.1,-6.5
+MSCI World,10,Banks,80,6.79,2.562,7.0,6.93,-0.07,53.4,4.5,-3.9
+MSCI World,10,Capital Goods,166,8.29,2.062,13.53,14.18,0.65,64.9,5.9,-5.0
+MSCI World,10,Commercial & Professional Services,33,1.13,2.312,6.05,6.39,0.34,64.4,8.0,-6.3
+MSCI World,10,Consumer Discretionary Distribution & Retail,36,4.73,2.625,28.22,28.04,-0.18,69.5,5.7,-4.9
+MSCI World,10,Consumer Durables & Apparel,23,0.72,2.375,4.56,4.73,0.17,58.0,5.6,-4.7
+MSCI World,10,Consumer Services,24,1.39,2.688,10.94,10.65,-0.3,63.9,7.2,-5.7
+MSCI World,10,Consumer Staples Distribution & Retail,22,1.75,1.75,11.28,12.79,1.51,69.6,8.1,-6.5
+MSCI World,10,Energy,50,4.04,2.125,0.26,0.87,0.61,58.1,6.8,-5.5
+MSCI World,10,Equity Real Estate Investment Trusts (REITs),26,1.35,2.188,14.65,15.34,0.69,78.1,9.8,-7.8
+MSCI World,10,Financial Services,78,6.12,2.875,9.3,8.79,-0.5,59.4,5.8,-4.8
+MSCI World,10,"Food, Beverage & Tobacco",47,2.58,1.688,2.32,4.16,1.83,66.7,9.4,-7.3
+MSCI World,10,Health Care Equipment & Services,48,2.81,2.75,3.5,3.01,-0.49,65.1,9.7,-7.4
+MSCI World,10,Household & Personal Products,15,1.15,1.625,3.79,5.5,1.71,65.2,8.0,-6.4
+MSCI World,10,Insurance,64,2.93,2.0,-1.78,-1.19,0.59,48.1,4.6,-3.9
+MSCI World,10,Materials,88,3.15,2.25,10.18,10.57,0.39,70.3,6.9,-5.7
+MSCI World,10,Media & Entertainment,29,6.87,2.812,21.2,20.82,-0.38,64.2,4.8,-4.1
+MSCI World,10,"Pharmaceuticals, Biotechnology & Life Sciences",62,7.63,2.438,10.83,10.96,0.12,70.4,8.9,-7.0
+MSCI World,10,Real Estate Management & Development,17,0.26,1.562,1.09,3.3,2.22,64.8,9.9,-7.4
+MSCI World,10,Semiconductors & Semiconductor Equipment,39,11.78,3.0,24.49,24.04,-0.45,59.3,3.4,-3.1
+MSCI World,10,Software & Services,56,8.18,2.938,26.81,26.22,-0.6,67.7,5.5,-4.7
+MSCI World,10,Technology Hardware & Equipment,39,8.97,2.5,18.9,18.9,0.0,62.9,4.6,-4.0
+MSCI World,10,Telecommunication Services,25,1.2,1.5,-6.66,-4.11,2.55,62.8,10.6,-7.9
+MSCI World,10,Transportation,42,1.45,1.938,6.51,7.4,0.88,61.8,6.4,-5.3
+MSCI World,10,Utilities,72,2.58,1.875,15.3,17.24,1.94,87.3,14.0,-10.5
+S&P 500,5,Automobiles & Components,4,2.5,1.812,139.2,142.07,2.87,81.5,6.2,-4.5
+S&P 500,5,Banks,13,2.89,2.562,7.21,7.04,-0.17,73.2,6.0,-5.2
+S&P 500,5,Capital Goods,57,5.98,2.062,26.14,27.69,1.55,78.7,7.0,-5.9
+S&P 500,5,Commercial & Professional Services,12,0.87,2.312,9.25,10.09,0.84,81.6,10.6,-8.4
+S&P 500,5,Consumer Discretionary Distribution & Retail,14,5.81,2.625,60.83,60.36,-0.47,82.1,6.4,-5.6
+S&P 500,5,Consumer Durables & Apparel,12,0.46,2.375,17.78,18.16,0.37,74.8,6.1,-5.3
+S&P 500,5,Consumer Services,18,1.7,2.688,20.02,19.29,-0.73,79.7,10.1,-7.4
+S&P 500,5,Consumer Staples Distribution & Retail,8,2.5,1.75,24.55,28.49,3.94,84.8,10.2,-8.2
+S&P 500,5,Energy,21,3.28,2.125,-0.9,0.64,1.54,79.1,10.1,-8.1
+S&P 500,5,Equity Real Estate Investment Trusts (REITs),28,1.77,2.188,25.0,26.66,1.66,87.5,11.1,-8.9
+S&P 500,5,Financial Services,41,7.89,2.875,16.03,14.78,-1.25,76.9,7.6,-6.3
+S&P 500,5,"Food, Beverage & Tobacco",19,2.22,1.688,1.32,5.92,4.6,83.5,13.1,-10.0
+S&P 500,5,Health Care Equipment & Services,36,3.26,2.75,3.13,2.01,-1.11,80.8,12.7,-9.5
+S&P 500,5,Household & Personal Products,6,0.93,1.625,1.19,5.66,4.47,82.5,11.7,-9.2
+S&P 500,5,Insurance,23,1.66,2.0,-5.89,-4.16,1.73,74.4,8.5,-6.9
+S&P 500,5,Materials,24,1.62,2.25,22.0,23.05,1.05,82.5,8.8,-7.3
+S&P 500,5,Media & Entertainment,18,9.42,2.812,39.18,38.23,-0.95,78.6,5.8,-5.0
+S&P 500,5,"Pharmaceuticals, Biotechnology & Life Sciences",23,6.69,2.438,18.92,19.23,0.32,84.4,11.8,-9.2
+S&P 500,5,Real Estate Management & Development,2,0.08,1.562,35.82,39.46,3.63,80.5,6.6,-5.7
+S&P 500,5,Semiconductors & Semiconductor Equipment,20,13.67,3.0,44.0,42.91,-1.09,73.5,3.8,-3.4
+S&P 500,5,Software & Services,29,9.59,2.938,49.42,47.93,-1.5,79.6,6.3,-5.4
+S&P 500,5,Technology Hardware & Equipment,27,11.06,2.5,35.34,35.34,0.0,77.7,5.5,-4.9
+S&P 500,5,Telecommunication Services,4,0.85,1.5,-14.31,-8.37,5.94,82.6,15.4,-11.2
+S&P 500,5,Transportation,14,1.26,1.938,11.95,13.93,1.98,78.2,7.5,-6.3
+S&P 500,5,Utilities,30,2.03,1.875,36.76,42.43,5.66,95.6,17.4,-12.7
+S&P 500,10,Automobiles & Components,4,2.5,1.812,62.25,63.25,1.01,71.8,5.5,-4.0
+S&P 500,10,Banks,13,2.89,2.562,5.02,4.95,-0.07,54.1,4.5,-3.9
+S&P 500,10,Capital Goods,57,5.98,2.062,14.51,15.15,0.63,63.9,5.7,-4.8
+S&P 500,10,Commercial & Professional Services,12,0.87,2.312,6.1,6.47,0.37,67.2,8.8,-7.0
+S&P 500,10,Consumer Discretionary Distribution & Retail,14,5.81,2.625,30.74,30.57,-0.18,70.2,5.5,-4.7
+S&P 500,10,Consumer Durables & Apparel,12,0.46,2.375,9.82,9.97,0.15,56.9,4.6,-4.0
+S&P 500,10,Consumer Services,18,1.7,2.688,11.54,11.22,-0.31,64.9,8.4,-6.1
+S&P 500,10,Consumer Staples Distribution & Retail,8,2.5,1.75,13.73,15.39,1.66,73.4,8.9,-7.1
+S&P 500,10,Energy,21,3.28,2.125,0.43,1.12,0.69,62.4,8.0,-6.4
+S&P 500,10,Equity Real Estate Investment Trusts (REITs),28,1.77,2.188,14.13,14.84,0.71,78.6,10.0,-8.0
+S&P 500,10,Financial Services,41,7.89,2.875,9.51,8.99,-0.52,60.5,6.1,-5.0
+S&P 500,10,"Food, Beverage & Tobacco",19,2.22,1.688,1.62,3.72,2.1,70.0,11.0,-8.4
+S&P 500,10,Health Care Equipment & Services,36,3.26,2.75,2.38,1.87,-0.51,65.1,10.1,-7.6
+S&P 500,10,Household & Personal Products,6,0.93,1.625,1.74,3.78,2.03,68.4,9.7,-7.6
+S&P 500,10,Insurance,23,1.66,2.0,-2.71,-1.95,0.77,54.8,6.3,-5.1
+S&P 500,10,Materials,24,1.62,2.25,12.66,13.1,0.44,69.7,7.5,-6.2
+S&P 500,10,Media & Entertainment,18,9.42,2.812,21.71,21.34,-0.37,64.3,4.7,-4.1
+S&P 500,10,"Pharmaceuticals, Biotechnology & Life Sciences",23,6.69,2.438,10.53,10.67,0.14,72.2,10.0,-7.8
+S&P 500,10,Real Estate Management & Development,2,0.08,1.562,18.71,20.13,1.42,66.9,5.5,-4.8
+S&P 500,10,Semiconductors & Semiconductor Equipment,20,13.67,3.0,25.02,24.62,-0.4,57.9,3.0,-2.7
+S&P 500,10,Software & Services,29,9.59,2.938,24.81,24.24,-0.57,65.7,5.1,-4.5
+S&P 500,10,Technology Hardware & Equipment,27,11.06,2.5,19.58,19.58,0.0,62.8,4.5,-3.9
+S&P 500,10,Telecommunication Services,4,0.85,1.5,-6.79,-3.87,2.92,67.8,12.5,-9.1
+S&P 500,10,Transportation,14,1.26,1.938,7.48,8.31,0.84,62.3,6.0,-5.0
+S&P 500,10,Utilities,30,2.03,1.875,19.51,21.92,2.4,94.9,17.4,-12.7

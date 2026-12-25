@@ -1,0 +1,226 @@
+symbol,exchange,ticker,name,price,currency,country,market_cap_basic,sector,type,tradingview_url
+TSE:7203,TSE,7203,Toyota Motor Corp.,3595,JPY,Japan,261523504938.56912,Consumer Durables,stock,https://www.tradingview.com/symbols/TSE-7203/
+TSE:8306,TSE,8306,"Mitsubishi UFJ Financial Group, Inc.",3030,JPY,Japan,211637662890.241,Finance,stock,https://www.tradingview.com/symbols/TSE-8306/
+TSE:6501,TSE,6501,"Hitachi, Ltd.",5789,JPY,Japan,164801522584.01562,Producer Manufacturing,stock,https://www.tradingview.com/symbols/TSE-6501/
+TSE:9984,TSE,9984,SoftBank Group Corp.,4429,JPY,Japan,156274012619.6456,Communications,stock,https://www.tradingview.com/symbols/TSE-9984/
+TSE:6758,TSE,6758,Sony Group Corporation,4262,JPY,Japan,155952331712.94745,Electronic Technology,stock,https://www.tradingview.com/symbols/TSE-6758/
+TSE:9983,TSE,9983,"FAST RETAILING CO., LTD.",76280,JPY,Japan,150076249960.42035,Retail Trade,stock,https://www.tradingview.com/symbols/TSE-9983/
+TSE:6098,TSE,6098,"Recruit Holdings Co., Ltd.",16385,JPY,Japan,139657859487.46472,Technology Services,stock,https://www.tradingview.com/symbols/TSE-6098/
+TSE:8316,TSE,8316,"Sumitomo Mitsui Financial Group, Inc.",2938,JPY,Japan,139200435314.34457,Finance,stock,https://www.tradingview.com/symbols/TSE-8316/
+TSE:6857,TSE,6857,Advantest Corp.,27155,JPY,Japan,124542926606.52672,Electronic Technology,stock,https://www.tradingview.com/symbols/TSE-6857/
+TSE:8035,TSE,8035,Tokyo Electron Ltd.,8061,JPY,Japan,118932945029.01065,Producer Manufacturing,stock,https://www.tradingview.com/symbols/TSE-8035/
+TSE:6861,TSE,6861,Keyence Corporation,15295,JPY,Japan,117189102592.52698,Electronic Technology,stock,https://www.tradingview.com/symbols/TSE-6861/
+TSE:8001,TSE,8001,Itochu Corporation,2333,JPY,Japan,113514994157.01396,Distribution Services,stock,https://www.tradingview.com/symbols/TSE-8001/
+TSE:8411,TSE,8411,"Mizuho Financial Group, Inc.",7461,JPY,Japan,112749099393.79451,Finance,stock,https://www.tradingview.com/symbols/TSE-8411/
+TSE:8058,TSE,8058,Mitsubishi Corporation,5107,JPY,Japan,106108139243.59447,Distribution Services,stock,https://www.tradingview.com/symbols/TSE-8058/
+TSE:8766,TSE,8766,"Tokio Marine Holdings, Inc.",579.4,JPY,Japan,103890248724.33902,Finance,stock,https://www.tradingview.com/symbols/TSE-8766/
+TSE:9432,TSE,9432,NTT Inc,179.1,JPY,Japan,94620371410.19754,Communications,stock,https://www.tradingview.com/symbols/TSE-9432/
+TSE:285A,TSE,285A,Kioxia Holdings Corporation,9190,JPY,Japan,93157678926.80103,Electronic Technology,stock,https://www.tradingview.com/symbols/TSE-285A/
+TSE:8031,TSE,8031,"Mitsui & Co.,Ltd",4826,JPY,Japan,83010843958.55847,Process Industries,stock,https://www.tradingview.com/symbols/TSE-8031/
+TSE:4519,TSE,4519,"Chugai Pharmaceutical Co., Ltd.",7251,JPY,Japan,74482757455.98036,Health Technology,stock,https://www.tradingview.com/symbols/TSE-4519/
+TSE:9434,TSE,9434,SoftBank Corp.,250.9,JPY,Japan,74326979387.08566,Communications,stock,https://www.tradingview.com/symbols/TSE-9434/
+TSE:7011,TSE,7011,"Mitsubishi Heavy Industries, Ltd.",3493,JPY,Japan,71943378748.64961,Producer Manufacturing,stock,https://www.tradingview.com/symbols/TSE-7011/
+TSE:4502,TSE,4502,Takeda Pharmaceutical Co. Ltd.,6920,JPY,Japan,69002062389.05911,Health Technology,stock,https://www.tradingview.com/symbols/TSE-4502/
+TSE:6503,TSE,6503,Mitsubishi Electric Corp.,5276,JPY,Japan,68114878510.966965,Producer Manufacturing,stock,https://www.tradingview.com/symbols/TSE-6503/
+TSE:4063,TSE,4063,"Shin-Etsu Chemical Co., Ltd.",5513,JPY,Japan,67581194946.54521,Process Industries,stock,https://www.tradingview.com/symbols/TSE-4063/
+TSE:9433,TSE,9433,KDDI Corporation,2868,JPY,Japan,66021989703.25593,Communications,stock,https://www.tradingview.com/symbols/TSE-9433/
+TSE:7974,TSE,7974,"Nintendo Co., Ltd.",9222,JPY,Japan,65419292702.439285,Consumer Durables,stock,https://www.tradingview.com/symbols/TSE-7974/
+TSE:2914,TSE,2914,Japan Tobacco Inc.,5985,JPY,Japan,65053829133.44177,Consumer Non-Durables,stock,https://www.tradingview.com/symbols/TSE-2914/
+TSE:6981,TSE,6981,"Murata Manufacturing Co., Ltd.",5311,JPY,Japan,62426749185.90861,Electronic Technology,stock,https://www.tradingview.com/symbols/TSE-6981/
+TSE:7741,TSE,7741,HOYA CORPORATION,24680,JPY,Japan,51527802856.769485,Health Technology,stock,https://www.tradingview.com/symbols/TSE-7741/
+TSE:8053,TSE,8053,Sumitomo Corporation,1642,JPY,Japan,48615477148.78871,Distribution Services,stock,https://www.tradingview.com/symbols/TSE-8053/
+TSE:6701,TSE,6701,NEC Corporation,5711,JPY,Japan,48133329816.9521,Technology Services,stock,https://www.tradingview.com/symbols/TSE-6701/
+TSE:8002,TSE,8002,Marubeni Corporation,4659,JPY,Japan,47801806619.20147,Process Industries,stock,https://www.tradingview.com/symbols/TSE-8002/
+TSE:7267,TSE,7267,"Honda Motor Co., Ltd.",1935.5,JPY,Japan,46519741061.764984,Consumer Durables,stock,https://www.tradingview.com/symbols/TSE-7267/
+TSE:8725,TSE,8725,"MS&AD Insurance Group Holdings, Inc.",5160,JPY,Japan,45614396350.85427,Finance,stock,https://www.tradingview.com/symbols/TSE-8725/
+TSE:6702,TSE,6702,Fujitsu Limited,4049,JPY,Japan,44005813233.84707,Technology Services,stock,https://www.tradingview.com/symbols/TSE-6702/
+TSE:6367,TSE,6367,"DAIKIN INDUSTRIES, LTD.",23440,JPY,Japan,42909707121.46224,Producer Manufacturing,stock,https://www.tradingview.com/symbols/TSE-6367/
+TSE:6752,TSE,6752,Panasonic Holdings Corporation,2937.5,JPY,Japan,42331499075.89458,Consumer Durables,stock,https://www.tradingview.com/symbols/TSE-6752/
+TSE:4578,TSE,4578,"Otsuka Holdings Co., Ltd.",12390,JPY,Japan,39928485005.81652,Health Technology,stock,https://www.tradingview.com/symbols/TSE-4578/
+TSE:8750,TSE,8750,Daiichi Life Group. Inc.,1766.5,JPY,Japan,38975136466.09802,Finance,stock,https://www.tradingview.com/symbols/TSE-8750/
+TSE:8630,TSE,8630,"Sompo Holdings,Inc.",7076,JPY,Japan,38612687624.01135,Finance,stock,https://www.tradingview.com/symbols/TSE-8630/
+TSE:6178,TSE,6178,"JAPAN POST HOLDINGS Co., Ltd.",2252.5,JPY,Japan,37892670937.92423,Finance,stock,https://www.tradingview.com/symbols/TSE-6178/
+TSE:8015,TSE,8015,Toyota Tsusho Corp.,6199,JPY,Japan,36258560419.185135,Distribution Services,stock,https://www.tradingview.com/symbols/TSE-8015/
+TSE:4661,TSE,4661,"Oriental Land Co., Ltd.",3504,JPY,Japan,35577019190.50472,Consumer Services,stock,https://www.tradingview.com/symbols/TSE-4661/
+TSE:6954,TSE,6954,Fanuc Corporation,6034,JPY,Japan,35179189863.032845,Producer Manufacturing,stock,https://www.tradingview.com/symbols/TSE-6954/
+TSE:8591,TSE,8591,ORIX Corporation,5304,JPY,Japan,34206755466.722706,Finance,stock,https://www.tradingview.com/symbols/TSE-8591/
+TSE:4568,TSE,4568,"Daiichi Sankyo Company, Limited",3010,JPY,Japan,33719334702.16773,Health Technology,stock,https://www.tradingview.com/symbols/TSE-4568/
+TSE:5108,TSE,5108,Bridgestone Corporation,4352,JPY,Japan,33188038292.459755,Consumer Durables,stock,https://www.tradingview.com/symbols/TSE-5108/
+TSE:6301,TSE,6301,Komatsu Ltd.,6129,JPY,Japan,33085363094.60446,Producer Manufacturing,stock,https://www.tradingview.com/symbols/TSE-6301/
+TSE:3382,TSE,3382,"Seven & I Holdings Co., Ltd.",2240,JPY,Japan,31764200300.731186,Retail Trade,stock,https://www.tradingview.com/symbols/TSE-3382/
+TSE:8802,TSE,8802,"Mitsubishi Estate Company, Limited",4283,JPY,Japan,31453698126.386353,Finance,stock,https://www.tradingview.com/symbols/TSE-8802/
+TSE:4901,TSE,4901,FUJIFILM Holdings Corp,4179,JPY,Japan,31208061037.30357,Health Technology,stock,https://www.tradingview.com/symbols/TSE-4901/
+TSE:6146,TSE,6146,Disco Corporation,45110,JPY,Japan,31059599107.204575,Producer Manufacturing,stock,https://www.tradingview.com/symbols/TSE-6146/
+TSE:5802,TSE,5802,"Sumitomo Electric Industries, Ltd.",1545.5,JPY,Japan,30124773974.859562,Producer Manufacturing,stock,https://www.tradingview.com/symbols/TSE-5802/
+TSE:6762,TSE,6762,TDK Corporation,2541.5,JPY,Japan,30121815340.96875,Electronic Technology,stock,https://www.tradingview.com/symbols/TSE-6762/
+TSE:4503,TSE,4503,Astellas Pharma Inc.,2682.5,JPY,Japan,29979964856.086796,Health Technology,stock,https://www.tradingview.com/symbols/TSE-4503/
+TSE:7751,TSE,7751,Canon Inc.,4966,JPY,Japan,29737490287.87385,Electronic Technology,stock,https://www.tradingview.com/symbols/TSE-7751/
+TSE:7832,TSE,7832,Bandai Namco Holdings Inc.,7233,JPY,Japan,29151196820.90478,Consumer Durables,stock,https://www.tradingview.com/symbols/TSE-7832/
+TSE:9020,TSE,9020,East Japan Railway Company,4057,JPY,Japan,28319857927.714603,Transportation,stock,https://www.tradingview.com/symbols/TSE-9020/
+TSE:8309,TSE,8309,"Sumitomo Mitsui Trust Group, Inc.",1612.5,JPY,Japan,27615228664.567223,Finance,stock,https://www.tradingview.com/symbols/TSE-8309/
+TSE:8308,TSE,8308,"Resona Holdings, Inc.",1925,JPY,Japan,27579603903.676144,Finance,stock,https://www.tradingview.com/symbols/TSE-8308/
+TSE:6723,TSE,6723,Renesas Electronics Corporation,2506,JPY,Japan,27515312939.158924,Electronic Technology,stock,https://www.tradingview.com/symbols/TSE-6723/
+TSE:9766,TSE,9766,KONAMI Group Corporation,31940,JPY,Japan,27314944272.50657,Technology Services,stock,https://www.tradingview.com/symbols/TSE-9766/
+TSE:8801,TSE,8801,"Mitsui Fudosan Co., Ltd.",1620.5,JPY,Japan,26957167283.288586,Finance,stock,https://www.tradingview.com/symbols/TSE-8801/
+TSE:7269,TSE,7269,Suzuki Motor Corp.,2179,JPY,Japan,26906464614.23189,Consumer Durables,stock,https://www.tradingview.com/symbols/TSE-7269/
+TSE:6902,TSE,6902,DENSO CORPORATION,2039,JPY,Japan,26494144815.796875,Producer Manufacturing,stock,https://www.tradingview.com/symbols/TSE-6902/
+TSE:9022,TSE,9022,Central Japan Railway Company,4467,JPY,Japan,26242524977.455547,Transportation,stock,https://www.tradingview.com/symbols/TSE-9022/
+TSE:5803,TSE,5803,Fujikura Ltd,2370,JPY,Japan,26067165173.27072,Producer Manufacturing,stock,https://www.tradingview.com/symbols/TSE-5803/
+TSE:6273,TSE,6273,SMC Corporation,64980,JPY,Japan,25248807130.82481,Producer Manufacturing,stock,https://www.tradingview.com/symbols/TSE-6273/
+TSE:8604,TSE,8604,"Nomura Holdings, Inc.",1420,JPY,Japan,25060211811.45159,Finance,stock,https://www.tradingview.com/symbols/TSE-8604/
+TSE:4307,TSE,4307,"Nomura Research Institute,Ltd.",7306,JPY,Japan,24868976511.298214,Technology Services,stock,https://www.tradingview.com/symbols/TSE-4307/
+TSE:2802,TSE,2802,"Ajinomoto Co., Inc.",4260,JPY,Japan,24798411958.53476,Consumer Non-Durables,stock,https://www.tradingview.com/symbols/TSE-2802/
+TSE:1605,TSE,1605,Inpex Corporation,3382,JPY,Japan,24616303133.226063,Energy Minerals,stock,https://www.tradingview.com/symbols/TSE-1605/
+TSE:6971,TSE,6971,Kyocera Corporation,2925.5,JPY,Japan,24112684843.02902,Electronic Technology,stock,https://www.tradingview.com/symbols/TSE-6971/
+TSE:4543,TSE,4543,Terumo Corporation,2712.5,JPY,Japan,24100822635.9632,Health Technology,stock,https://www.tradingview.com/symbols/TSE-4543/
+TSE:5401,TSE,5401,NIPPON STEEL CORP.,694.8,JPY,Japan,22957028430.52959,Non-Energy Minerals,stock,https://www.tradingview.com/symbols/TSE-5401/
+TSE:4452,TSE,4452,Kao Corporation,4073,JPY,Japan,22914337843.485905,Consumer Non-Durables,stock,https://www.tradingview.com/symbols/TSE-4452/
+TSE:4689,TSE,4689,LY Corporation,533.3,JPY,Japan,22338994253.933243,Technology Services,stock,https://www.tradingview.com/symbols/TSE-4689/
+TSE:6920,TSE,6920,Lasertec Corp.,37900,JPY,Japan,21744779291.51763,Electronic Technology,stock,https://www.tradingview.com/symbols/TSE-6920/
+TSE:8830,TSE,8830,"Sumitomo Realty & Development Co., Ltd.",3660,JPY,Japan,21054321980.338074,Finance,stock,https://www.tradingview.com/symbols/TSE-8830/
+TSE:9735,TSE,9735,"Secom Co., Ltd.",7625,JPY,Japan,20817231267.407177,Commercial Services,stock,https://www.tradingview.com/symbols/TSE-9735/
+TSE:5020,TSE,5020,"ENEOS Holdings, Inc.",1222,JPY,Japan,19818553719.263138,Energy Minerals,stock,https://www.tradingview.com/symbols/TSE-5020/
+TSE:4062,TSE,4062,"IBIDEN CO., LTD.",5533,JPY,Japan,19721961881.67755,Electronic Technology,stock,https://www.tradingview.com/symbols/TSE-4062/
+TSE:8267,TSE,8267,"AEON Co., Ltd.",1143.5,JPY,Japan,19470787817.025322,Retail Trade,stock,https://www.tradingview.com/symbols/TSE-8267/
+TSE:1925,TSE,1925,"Daiwa House Industry Co., Ltd.",2344,JPY,Japan,18975778557.205868,Consumer Durables,stock,https://www.tradingview.com/symbols/TSE-1925/
+TSE:9503,TSE,9503,"Kansai Electric Power Company, Incorporated",2779,JPY,Japan,18491621825.808228,Utilities,stock,https://www.tradingview.com/symbols/TSE-9503/
+TSE:7013,TSE,7013,IHI Corporation,2774,JPY,Japan,18069508637.296047,Producer Manufacturing,stock,https://www.tradingview.com/symbols/TSE-7013/
+TSE:4507,TSE,4507,"Shionogi & Co., Ltd.",3299,JPY,Japan,17858489761.322258,Health Technology,stock,https://www.tradingview.com/symbols/TSE-4507/
+TSE:6326,TSE,6326,Kubota Corporation,2496.5,JPY,Japan,17492800455.294388,Producer Manufacturing,stock,https://www.tradingview.com/symbols/TSE-6326/
+TSE:9101,TSE,9101,Nippon Yusen Kabushiki Kaisha,6979,JPY,Japan,17022853936.835587,Transportation,stock,https://www.tradingview.com/symbols/TSE-9101/
+TSE:2502,TSE,2502,Asahi Group Holdings Ltd,1772.5,JPY,Japan,16834239581.762497,Consumer Non-Durables,stock,https://www.tradingview.com/symbols/TSE-2502/
+TSE:4004,TSE,4004,Resonac Holdings Corporation,14400,JPY,Japan,16692388608.136513,Process Industries,stock,https://www.tradingview.com/symbols/TSE-4004/
+TSE:3659,TSE,3659,"NEXON Co., Ltd.",3417,JPY,Japan,16049724541.703125,Technology Services,stock,https://www.tradingview.com/symbols/TSE-3659/
+TSE:7453,TSE,7453,"Ryohin Keikaku Co., Ltd.",4595,JPY,Japan,15694908935.8331,Retail Trade,stock,https://www.tradingview.com/symbols/TSE-7453/
+TSE:9104,TSE,9104,"Mitsui O.S.K.Lines,Ltd.",7073,JPY,Japan,15672461848.313871,Transportation,stock,https://www.tradingview.com/symbols/TSE-9104/
+TSE:1802,TSE,1802,Obayashi Corporation,3599,JPY,Japan,15322963808.163584,Consumer Durables,stock,https://www.tradingview.com/symbols/TSE-1802/
+TSE:2503,TSE,2503,Kirin Holdings Co. Ltd.,2985,JPY,Japan,15097689701.779398,Consumer Non-Durables,stock,https://www.tradingview.com/symbols/TSE-2503/
+TSE:9531,TSE,9531,"TOKYO GAS Co., Ltd.",7165,JPY,Japan,14689833285.157206,Utilities,stock,https://www.tradingview.com/symbols/TSE-9531/
+TSE:9532,TSE,9532,"Osaka Gas Co., Ltd.",6200,JPY,Japan,14503752429.701786,Utilities,stock,https://www.tradingview.com/symbols/TSE-9532/
+TSE:1812,TSE,1812,Kajima Corporation,5068,JPY,Japan,14500350539.191965,Industrial Services,stock,https://www.tradingview.com/symbols/TSE-1812/
+TSE:7532,TSE,7532,Pan Pacific International Holdings Corporation,743.7,JPY,Japan,14455637125.21154,Retail Trade,stock,https://www.tradingview.com/symbols/TSE-7532/
+TSE:6532,TSE,6532,"BayCurrent, Inc",15055,JPY,Japan,14309748959.797766,Commercial Services,stock,https://www.tradingview.com/symbols/TSE-6532/
+TSE:8601,TSE,8601,Daiwa Securities Group Inc.,1700.5,JPY,Japan,14195004849.386354,Finance,stock,https://www.tradingview.com/symbols/TSE-8601/
+TSE:6988,TSE,6988,Nitto Denko Corp.,3585,JPY,Japan,14067169970.259119,Electronic Technology,stock,https://www.tradingview.com/symbols/TSE-6988/
+TSE:8697,TSE,8697,"Japan Exchange Group, Inc.",2217.5,JPY,Japan,14056622820.360394,Finance,stock,https://www.tradingview.com/symbols/TSE-8697/
+TSE:8795,TSE,8795,"T&D Holdings, Inc.",4690,JPY,Japan,13907812136.750063,Finance,stock,https://www.tradingview.com/symbols/TSE-8795/
+TSE:7733,TSE,7733,Olympus Corp.,1976,JPY,Japan,13584605928.716389,Health Technology,stock,https://www.tradingview.com/symbols/TSE-7733/
+TSE:3402,TSE,3402,"Toray Industries, Inc.",1456,JPY,Japan,13321491722.215693,Process Industries,stock,https://www.tradingview.com/symbols/TSE-3402/
+TSE:3407,TSE,3407,Asahi Kasei Corporation,1602,JPY,Japan,13286844043.723406,Process Industries,stock,https://www.tradingview.com/symbols/TSE-3407/
+TSE:1801,TSE,1801,Taisei Corporation,12575,JPY,Japan,12846342668.622862,Industrial Services,stock,https://www.tradingview.com/symbols/TSE-1801/
+TSE:7270,TSE,7270,Subaru Corporation,2886.5,JPY,Japan,12815258796.126114,Consumer Durables,stock,https://www.tradingview.com/symbols/TSE-7270/
+TSE:1928,TSE,1928,"Sekisui House, Ltd.",3235,JPY,Japan,12814438357.975891,Consumer Durables,stock,https://www.tradingview.com/symbols/TSE-1928/
+TSE:9502,TSE,9502,"Chubu Electric Power Company,Incorporated",2602,JPY,Japan,12170591626.945087,Utilities,stock,https://www.tradingview.com/symbols/TSE-9502/
+TSE:9697,TSE,9697,"Capcom Co., Ltd.",4630,JPY,Japan,12124171523.193428,Technology Services,stock,https://www.tradingview.com/symbols/TSE-9697/
+TSE:9843,TSE,9843,Nitori Holdings Co. Ltd.,3258,JPY,Japan,11476753039.212118,Retail Trade,stock,https://www.tradingview.com/symbols/TSE-9843/
+TSE:9107,TSE,9107,"Kawasaki Kisen Kaisha, Ltd.",3241,JPY,Japan,11354490228.213839,Transportation,stock,https://www.tradingview.com/symbols/TSE-9107/
+TSE:5016,TSE,5016,JX Advanced Metals Corporation,1896,JPY,Japan,11203103071.867664,Non-Energy Minerals,stock,https://www.tradingview.com/symbols/TSE-5016/
+TSE:6504,TSE,6504,"Fuji Electric Co., Ltd.",12420,JPY,Japan,11066897990.448328,Producer Manufacturing,stock,https://www.tradingview.com/symbols/TSE-6504/
+TSE:2801,TSE,2801,Kikkoman Corporation,1787.5,JPY,Japan,10688582290.013012,Consumer Non-Durables,stock,https://www.tradingview.com/symbols/TSE-2801/
+TSE:7186,TSE,7186,"Yokohama Financial Group, Inc.",1548,JPY,Japan,10593525865.044514,Finance,stock,https://www.tradingview.com/symbols/TSE-7186/
+TSE:9202,TSE,9202,ANA Holdings Inc.,3533,JPY,Japan,10559087145.579496,Transportation,stock,https://www.tradingview.com/symbols/TSE-9202/
+TSE:6361,TSE,6361,Ebara Corporation,3684,JPY,Japan,10478224387.939987,Producer Manufacturing,stock,https://www.tradingview.com/symbols/TSE-6361/
+TSE:7012,TSE,7012,Kawasaki Heavy Industries Ltd.,1943,JPY,Japan,10442459818.50925,Consumer Durables,stock,https://www.tradingview.com/symbols/TSE-7012/
+TSE:7272,TSE,7272,"Yamaha Motor Co., Ltd.",1744.5,JPY,Japan,10291174414.390814,Consumer Durables,stock,https://www.tradingview.com/symbols/TSE-7272/
+TSE:4911,TSE,4911,"Shiseido Company,Limited",4063,JPY,Japan,10146081154.473215,Consumer Non-Durables,stock,https://www.tradingview.com/symbols/TSE-4911/
+TSE:9201,TSE,9201,"Japan Airlines Co., Ltd.",3686,JPY,Japan,10131981828.315878,Transportation,stock,https://www.tradingview.com/symbols/TSE-9201/
+TSE:5713,TSE,5713,"Sumitomo Metal Mining Co., Ltd.",6027,JPY,Japan,10127085312.093624,Non-Energy Minerals,stock,https://www.tradingview.com/symbols/TSE-5713/
+TSE:1803,TSE,1803,Shimizu Corporation,2380.5,JPY,Japan,9948858077.720219,Industrial Services,stock,https://www.tradingview.com/symbols/TSE-1803/
+TSE:8331,TSE,8331,"Chiba Bank, Ltd.",2315,JPY,Japan,9835941976.93833,Finance,stock,https://www.tradingview.com/symbols/TSE-8331/
+TSE:9602,TSE,9602,"Toho Co., Ltd.",1888,JPY,Japan,9829407982.006248,Consumer Services,stock,https://www.tradingview.com/symbols/TSE-9602/
+TSE:5831,TSE,5831,"Shizuoka Financial Group, Inc.",2804.5,JPY,Japan,9483246249.780071,Finance,stock,https://www.tradingview.com/symbols/TSE-5831/
+TSE:9021,TSE,9021,West Japan Railway Company,3290,JPY,Japan,9334614919.86352,Transportation,stock,https://www.tradingview.com/symbols/TSE-9021/
+TSE:7202,TSE,7202,Isuzu Motors Limited,2202,JPY,Japan,9289955536.43323,Consumer Durables,stock,https://www.tradingview.com/symbols/TSE-7202/
+TSE:4523,TSE,4523,"Eisai Co., Ltd.",5217,JPY,Japan,9152537440.087055,Commercial Services,stock,https://www.tradingview.com/symbols/TSE-4523/
+TSE:5801,TSE,5801,"Furukawa Electric Co., Ltd.",2025,JPY,Japan,9059742629.01859,Producer Manufacturing,stock,https://www.tradingview.com/symbols/TSE-5801/
+TSE:4188,TSE,4188,Mitsubishi Chemical Group Corporation,1061,JPY,Japan,8913607899.466263,Process Industries,stock,https://www.tradingview.com/symbols/TSE-4188/
+TSE:6479,TSE,6479,MinebeaMitsumi Inc.,3521,JPY,Japan,8830117448.917856,Electronic Technology,stock,https://www.tradingview.com/symbols/TSE-6479/
+TSE:4151,TSE,4151,"Kyowa Kirin Co., Ltd.",2592,JPY,Japan,8491392042.745409,Health Technology,stock,https://www.tradingview.com/symbols/TSE-4151/
+TSE:7735,TSE,7735,"SCREEN Holdings Co., Ltd",7210,JPY,Japan,8489723175.106551,Producer Manufacturing,stock,https://www.tradingview.com/symbols/TSE-7735/
+TSE:5019,TSE,5019,"Idemitsu Kosan Co., Ltd.",1140,JPY,Japan,8456599450.658674,Energy Minerals,stock,https://www.tradingview.com/symbols/TSE-5019/
+TSE:9147,TSE,9147,"Nippon Express Holdings, Inc.",5661,JPY,Japan,8277249914.623039,Transportation,stock,https://www.tradingview.com/symbols/TSE-9147/
+TSE:4755,TSE,4755,"Rakuten Group, Inc.",603.6,JPY,Japan,8201351821.4442425,Retail Trade,stock,https://www.tradingview.com/symbols/TSE-4755/
+TSE:5333,TSE,5333,NGK Corp.,4822,JPY,Japan,8180014868.332013,Producer Manufacturing,stock,https://www.tradingview.com/symbols/TSE-5333/
+TSE:2269,TSE,2269,"Meiji Holdings Co., Ltd.",4772,JPY,Japan,8126548958.019197,Consumer Non-Durables,stock,https://www.tradingview.com/symbols/TSE-2269/
+TSE:8354,TSE,8354,"Fukuoka Financial Group, Inc.",6381,JPY,Japan,7522198616.476754,Finance,stock,https://www.tradingview.com/symbols/TSE-8354/
+TSE:5101,TSE,5101,"Yokohama Rubber Co., Ltd.",7575,JPY,Japan,7437483547.193874,Consumer Durables,stock,https://www.tradingview.com/symbols/TSE-5101/
+TSE:6963,TSE,6963,ROHM Company Limited,3122,JPY,Japan,7425689642.736988,Electronic Technology,stock,https://www.tradingview.com/symbols/TSE-6963/
+TSE:6525,TSE,6525,Kokusai Electric Corporation,4860,JPY,Japan,7364966600.860204,Producer Manufacturing,stock,https://www.tradingview.com/symbols/TSE-6525/
+TSE:6841,TSE,6841,Yokogawa Electric Corp.,4582,JPY,Japan,7282129749.7479925,Electronic Technology,stock,https://www.tradingview.com/symbols/TSE-6841/
+TSE:3099,TSE,3099,Isetan Mitsukoshi Holdings Ltd.,1644,JPY,Japan,7204747179.1872425,Retail Trade,stock,https://www.tradingview.com/symbols/TSE-3099/
+TSE:7911,TSE,7911,TOPPAN Holdings Inc.,2026,JPY,Japan,7117444322.996364,Commercial Services,stock,https://www.tradingview.com/symbols/TSE-7911/
+TSE:7912,TSE,7912,"Dai Nippon Printing Co., Ltd.",2677,JPY,Japan,7108696809.878888,Commercial Services,stock,https://www.tradingview.com/symbols/TSE-7912/
+TSE:6506,TSE,6506,Yaskawa Electric Corporation,4366,JPY,Japan,7099810859.556953,Producer Manufacturing,stock,https://www.tradingview.com/symbols/TSE-6506/
+TSE:5411,TSE,5411,"JFE Holdings, Inc.",1871.5,JPY,Japan,6923869672.415878,Non-Energy Minerals,stock,https://www.tradingview.com/symbols/TSE-5411/
+TSE:2413,TSE,2413,"M3, Inc.",1650,JPY,Japan,6814499722.697064,Technology Services,stock,https://www.tradingview.com/symbols/TSE-2413/
+TSE:6305,TSE,6305,"Hitachi Construction Machinery Co., Ltd.",5172,JPY,Japan,6788864728.125108,Producer Manufacturing,stock,https://www.tradingview.com/symbols/TSE-6305/
+TSE:5201,TSE,5201,AGC Inc.,5000,JPY,Japan,6596950754.530228,Consumer Durables,stock,https://www.tradingview.com/symbols/TSE-5201/
+TSE:4704,TSE,4704,Trend Micro Incorporated,8018,JPY,Japan,6575953290.234615,Technology Services,stock,https://www.tradingview.com/symbols/TSE-4704/
+TSE:6976,TSE,6976,"Taiyo Yuden Co., Ltd.",7499,JPY,Japan,6288181997.762658,Electronic Technology,stock,https://www.tradingview.com/symbols/TSE-6976/
+TSE:3092,TSE,3092,"ZOZO, Inc.",1130,JPY,Japan,6227786350.63648,Retail Trade,stock,https://www.tradingview.com/symbols/TSE-3092/
+TSE:6645,TSE,6645,OMRON Corporation,4931,JPY,Japan,6080555864.9193535,Producer Manufacturing,stock,https://www.tradingview.com/symbols/TSE-6645/
+TSE:9005,TSE,9005,TOKYU CORPORATION,1593.5,JPY,Japan,5915007531.10204,Retail Trade,stock,https://www.tradingview.com/symbols/TSE-9005/
+TSE:2768,TSE,2768,Sojitz Corp.,5053,JPY,Japan,5905305394.521239,Non-Energy Minerals,stock,https://www.tradingview.com/symbols/TSE-2768/
+TSE:6724,TSE,6724,Seiko Epson Corp.,2925.5,JPY,Japan,5807391271.497004,Electronic Technology,stock,https://www.tradingview.com/symbols/TSE-6724/
+TSE:4324,TSE,4324,Dentsu Group Inc.,3466,JPY,Japan,5651070660.061099,Commercial Services,stock,https://www.tradingview.com/symbols/TSE-4324/
+TSE:7752,TSE,7752,"Ricoh Company, Ltd.",1627.5,JPY,Japan,5574993100.094768,Electronic Technology,stock,https://www.tradingview.com/symbols/TSE-7752/
+TSE:3289,TSE,3289,Tokyu Fudosan Holdings Corp.,1226,JPY,Japan,5473153730.072196,Finance,stock,https://www.tradingview.com/symbols/TSE-3289/
+TSE:7201,TSE,7201,"Nissan Motor Co., Ltd.",255.6,JPY,Japan,5452490853.214726,Consumer Durables,stock,https://www.tradingview.com/symbols/TSE-7201/
+TSE:4021,TSE,4021,Nissan Chemical Corporation,6456,JPY,Japan,5379186269.486799,Process Industries,stock,https://www.tradingview.com/symbols/TSE-4021/
+TSE:5332,TSE,5332,TOTO Ltd,5177,JPY,Japan,5144458310.585426,Producer Manufacturing,stock,https://www.tradingview.com/symbols/TSE-5332/
+TSE:4506,TSE,4506,Sumitomo Pharma Co.Ltd.,1836,JPY,Japan,5096327066.359312,Health Technology,stock,https://www.tradingview.com/symbols/TSE-4506/
+TSE:2501,TSE,2501,Sapporo Breweries Limited,2085,JPY,Japan,5079459223.746684,Consumer Non-Durables,stock,https://www.tradingview.com/symbols/TSE-2501/
+TSE:3436,TSE,3436,SUMCO Corporation,2299,JPY,Japan,4998643255.566359,Producer Manufacturing,stock,https://www.tradingview.com/symbols/TSE-3436/
+TSE:4042,TSE,4042,Tosoh Corporation,2538,JPY,Japan,4964335866.132398,Process Industries,stock,https://www.tradingview.com/symbols/TSE-4042/
+TSE:9064,TSE,9064,"Yamato Holdings Co., Ltd.",2308.5,JPY,Japan,4881775721.911641,Transportation,stock,https://www.tradingview.com/symbols/TSE-9064/
+TSE:9009,TSE,9009,"Keisei Electric Railway Co., Ltd.",1537.5,JPY,Japan,4862935770.588679,Transportation,stock,https://www.tradingview.com/symbols/TSE-9009/
+TSE:5406,TSE,5406,"Kobe Steel, Ltd.",1999,JPY,Japan,4861739377.563775,Non-Energy Minerals,stock,https://www.tradingview.com/symbols/TSE-5406/
+TSE:4005,TSE,4005,"Sumitomo Chemical Co., Ltd.",474.8,JPY,Japan,4790900950.197593,Process Industries,stock,https://www.tradingview.com/symbols/TSE-4005/
+TSE:9501,TSE,9501,"Tokyo Electric Power Company Holdings, Incorporated",482.6,JPY,Japan,4776256912.104027,Utilities,stock,https://www.tradingview.com/symbols/TSE-9501/
+TSE:6113,TSE,6113,"AMADA Co., Ltd.",2526.5,JPY,Japan,4771261582.478475,Producer Manufacturing,stock,https://www.tradingview.com/symbols/TSE-6113/
+TSE:8804,TSE,8804,"Tokyo Tatemono Co., Ltd.",3505,JPY,Japan,4543424275.677581,Finance,stock,https://www.tradingview.com/symbols/TSE-8804/
+TSE:3861,TSE,3861,Oji Holdings Corp.,853.9,JPY,Japan,4492723818.256856,Process Industries,stock,https://www.tradingview.com/symbols/TSE-3861/
+TSE:3086,TSE,3086,"J. FRONT RETAILING Co., Ltd.",2930.5,JPY,Japan,4481964395.993448,Retail Trade,stock,https://www.tradingview.com/symbols/TSE-3086/
+TSE:6473,TSE,6473,JTEKT Corporation,2269,JPY,Japan,4397627958.699969,Producer Manufacturing,stock,https://www.tradingview.com/symbols/TSE-6473/
+TSE:5706,TSE,5706,"Mitsui Kinzoku Co., Ltd.",1233.5,JPY,Japan,4378199424.254208,Non-Energy Minerals,stock,https://www.tradingview.com/symbols/TSE-5706/
+TSE:8253,TSE,8253,"Credit Saison Co., Ltd.",4878,JPY,Japan,4376132223.813392,Finance,stock,https://www.tradingview.com/symbols/TSE-8253/
+TSE:1808,TSE,1808,Haseko Corporation,2571.5,JPY,Japan,4220532651.833162,Consumer Durables,stock,https://www.tradingview.com/symbols/TSE-1808/
+TSE:1721,TSE,1721,COMSYS Holdings Corporation,5748,JPY,Japan,4145299997.47465,Industrial Services,stock,https://www.tradingview.com/symbols/TSE-1721/
+TSE:6302,TSE,6302,"Sumitomo Heavy Industries, Ltd.",5501,JPY,Japan,4120641556.102806,Producer Manufacturing,stock,https://www.tradingview.com/symbols/TSE-6302/
+TSE:7261,TSE,7261,Mazda Motor Corp.,1061.5,JPY,Japan,4048926463.611736,Consumer Durables,stock,https://www.tradingview.com/symbols/TSE-7261/
+TSE:4183,TSE,4183,"Mitsui Chemicals, Inc.",1728.5,JPY,Japan,4009404088.7605247,Process Industries,stock,https://www.tradingview.com/symbols/TSE-4183/
+TSE:2002,TSE,2002,Nisshin Seifun Group Inc.,2361,JPY,Japan,3997959150.874045,Process Industries,stock,https://www.tradingview.com/symbols/TSE-2002/
+TSE:9007,TSE,9007,"Odakyu Electric Railway Co., Ltd.",1794,JPY,Japan,3976636920.662756,Transportation,stock,https://www.tradingview.com/symbols/TSE-9007/
+TSE:4385,TSE,4385,"Mercari, Inc.",3900,JPY,Japan,3973464403.861176,Retail Trade,stock,https://www.tradingview.com/symbols/TSE-4385/
+TSE:4751,TSE,4751,CyberAgent Incorporated,1249,JPY,Japan,3924683582.806028,Technology Services,stock,https://www.tradingview.com/symbols/TSE-4751/
+TSE:7951,TSE,7951,Yamaha Corporation,1344,JPY,Japan,3692659342.847769,Consumer Durables,stock,https://www.tradingview.com/symbols/TSE-7951/
+TSE:8233,TSE,8233,"Takashimaya Company, Limited",1969.5,JPY,Japan,3613045933.4129157,Retail Trade,stock,https://www.tradingview.com/symbols/TSE-8233/
+TSE:2871,TSE,2871,Nichirei Corporation,2264,JPY,Japan,3554310820.392346,Process Industries,stock,https://www.tradingview.com/symbols/TSE-2871/
+TSE:2282,TSE,2282,NH Foods Ltd.,2040.5,JPY,Japan,3539648560.055594,Consumer Non-Durables,stock,https://www.tradingview.com/symbols/TSE-2282/
+TSE:9001,TSE,9001,"Tobu Railway Co., Ltd.",2846.5,JPY,Japan,3427932619.828262,Transportation,stock,https://www.tradingview.com/symbols/TSE-9001/
+TSE:1963,TSE,1963,JGC Holdings Corporation,2322,JPY,Japan,3324132682.419262,Industrial Services,stock,https://www.tradingview.com/symbols/TSE-1963/
+TSE:3405,TSE,3405,"Kuraray Co., Ltd.",1768.5,JPY,Japan,3307584115.585043,Process Industries,stock,https://www.tradingview.com/symbols/TSE-3405/
+TSE:6471,TSE,6471,NSK Ltd.,1064.5,JPY,Japan,3211840087.1814737,Producer Manufacturing,stock,https://www.tradingview.com/symbols/TSE-6471/
+TSE:8252,TSE,8252,"Marui Group Co., Ltd.",2930,JPY,Japan,3147094120.2476788,Finance,stock,https://www.tradingview.com/symbols/TSE-8252/
+TSE:7731,TSE,7731,Nikon Corp.,1581,JPY,Japan,3109705688.25056,Consumer Durables,stock,https://www.tradingview.com/symbols/TSE-7731/
+TSE:5711,TSE,5711,Mitsubishi Materials Corp.,3820,JPY,Japan,3077468700.67546,Producer Manufacturing,stock,https://www.tradingview.com/symbols/TSE-5711/
+TSE:5714,TSE,5714,"DOWA HOLDINGS CO., LTD.",7805,JPY,Japan,2829742801.646502,Non-Energy Minerals,stock,https://www.tradingview.com/symbols/TSE-5714/
+TSE:5233,TSE,5233,Taiheiyo Cement Corporation,3946,JPY,Japan,2731761337.548236,Non-Energy Minerals,stock,https://www.tradingview.com/symbols/TSE-5233/
+TSE:9008,TSE,9008,Keio Corporation,732.3,JPY,Japan,2619384944.4413557,Transportation,stock,https://www.tradingview.com/symbols/TSE-9008/
+TSE:7211,TSE,7211,Mitsubishi Motors Corporation,296.3,JPY,Japan,2618039879.273343,Consumer Durables,stock,https://www.tradingview.com/symbols/TSE-7211/
+TSE:5631,TSE,5631,"Japan Steel Works, Ltd.",5515,JPY,Japan,2532935338.325735,Producer Manufacturing,stock,https://www.tradingview.com/symbols/TSE-5631/
+TSE:5214,TSE,5214,"Nippon Electric Glass Co., Ltd.",5073,JPY,Japan,2531437530.257461,Electronic Technology,stock,https://www.tradingview.com/symbols/TSE-5214/
+TSE:6770,TSE,6770,"Alps Alpine Co., Ltd.",1968.5,JPY,Japan,2400888046.395342,Electronic Technology,stock,https://www.tradingview.com/symbols/TSE-6770/
+TSE:8304,TSE,8304,"Aozora Bank, Ltd.",2741,JPY,Japan,2352023038.828365,Finance,stock,https://www.tradingview.com/symbols/TSE-8304/
+TSE:6526,TSE,6526,Socionext Inc.,1874.5,JPY,Japan,2159152450.6042747,Electronic Technology,stock,https://www.tradingview.com/symbols/TSE-6526/
+TSE:3697,TSE,3697,"SHIFT, Inc.",1252.5,JPY,Japan,2089196277.124285,Technology Services,stock,https://www.tradingview.com/symbols/TSE-3697/
+TSE:1332,TSE,1332,Nissui Corporation,1122.5,JPY,Japan,2088105330.908611,Consumer Non-Durables,stock,https://www.tradingview.com/symbols/TSE-1332/
+TSE:3401,TSE,3401,Teijin Limited,1748.5,JPY,Japan,2081345937.9122128,Process Industries,stock,https://www.tradingview.com/symbols/TSE-3401/
+TSE:4208,TSE,4208,UBE Corporation,3446,JPY,Japan,2070664676.64987,Process Industries,stock,https://www.tradingview.com/symbols/TSE-4208/
+TSE:5301,TSE,5301,"Tokai Carbon Co., Ltd.",1569,JPY,Japan,1976098299.879648,Producer Manufacturing,stock,https://www.tradingview.com/symbols/TSE-5301/
+TSE:6753,TSE,6753,Sharp Corporation,471,JPY,Japan,1878117152.532908,Consumer Durables,stock,https://www.tradingview.com/symbols/TSE-6753/
+TSE:4043,TSE,4043,Tokuyama Corporation,3780,JPY,Japan,1675327949.229921,Process Industries,stock,https://www.tradingview.com/symbols/TSE-4043/
+TSE:6103,TSE,6103,Okuma Corporation,4150,JPY,Japan,1671750848.132078,Producer Manufacturing,stock,https://www.tradingview.com/symbols/TSE-6103/
+TSE:4061,TSE,4061,"Denka Co., Ltd.",3095,JPY,Japan,1650164469.5789537,Process Industries,stock,https://www.tradingview.com/symbols/TSE-4061/
+TSE:2432,TSE,2432,"DeNA Co., Ltd.",2585.5,JPY,Japan,1493035085.999863,Technology Services,stock,https://www.tradingview.com/symbols/TSE-2432/
+TSE:6472,TSE,6472,NTN Corporation,359.9,JPY,Japan,1323239367.201038,Producer Manufacturing,stock,https://www.tradingview.com/symbols/TSE-6472/

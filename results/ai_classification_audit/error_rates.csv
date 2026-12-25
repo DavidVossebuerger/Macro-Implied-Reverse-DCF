@@ -1,0 +1,13 @@
+source,metric,k,n,rate_pct,ci95_low_pct,ci95_high_pct
+sp500,clear_error,1,25,4.0000,0.7096,19.5441
+sp500,borderline,2,25,8.0000,2.2220,24.9661
+sp500,clear_plus_borderline,3,25,12.0000,4.1668,29.9558
+russell2000,clear_error,1,25,4.0000,0.7096,19.5441
+russell2000,borderline,5,25,20.0000,8.8606,39.1310
+russell2000,clear_plus_borderline,6,25,24.0000,11.4963,43.4297
+msci_world_tv,clear_error,3,25,12.0000,4.1668,29.9558
+msci_world_tv,borderline,7,25,28.0000,14.2839,47.5766
+msci_world_tv,clear_plus_borderline,10,25,40.0000,23.4033,59.2605
+all,clear_error,5,75,6.6667,2.8810,14.6751
+all,borderline,14,75,18.6667,11.4581,28.9286
+all,clear_plus_borderline,19,75,25.3333,16.8600,36.2103

@@ -1,0 +1,552 @@
+{
+  "fetched_utc": "2026-12-19T13:02:46+00:00",
+  "sources": {
+    "ifs": "DBnomics IMF/IFS annual: NCP_XDC, NFI_XDC, NGDP_XDC (23 Länder)",
+    "wdi_gdp": "DBnomics WB/WDI NY.GDP.MKTP.CD (23 Länder + WLD)",
+    "wdi_exports": "DBnomics WB/WDI NE.EXP.GNFS.ZS",
+    "fx": "https://open.er-api.com/v6/latest/USD",
+    "rf": "10J-Staatsanleihen, Web-Recherche 16.-18.12.2026 (USD 4,98%, EUR/German Bund 3,18%, JPY 2,70%, GBP 5,02%, CHF 0,50%, CAD 3,68%, AUD 4,78%, SEK 3,03%, DKK 2,98%, NOK 4,20%, HKD 3,94%, SGD 2,15%, ILS 4,05%, NZD 4,73%, CNY ca. 1,50%)"
+  },
+  "rows": {
+    "ifs": 3003,
+    "wdi_gdp": 1536,
+    "wdi_exports": 1302,
+    "fx": 15,
+    "rf": 15
+  },
+  "ifs_latest_year": 2024,
+  "wdi_gdp_latest_year": 2023,
+  "wdi_exports_latest_year": 2023,
+  "fx_as_of_utc": "Sat, 19 Dec 2026 00:02:31 +0000",
+  "country_coverage": {
+    "AUS": {
+      "ifs_years": 65,
+      "ifs_max": 2024,
+      "has_2014_2019_2024": {
+        "consumption_local_mn": {
+          "2014": true,
+          "2019": true,
+          "2024": true
+        },
+        "gfcf_local_mn": {
+          "2014": true,
+          "2019": true,
+          "2024": true
+        },
+        "gdp_local_mn": {
+          "2014": true,
+          "2019": true,
+          "2024": true
+        }
+      },
+      "wdi_gdp_max": 2023,
+      "exports_max": 2023
+    },
+    "AUT": {
+      "ifs_years": 30,
+      "ifs_max": 2024,
+      "has_2014_2019_2024": {
+        "consumption_local_mn": {
+          "2014": true,
+          "2019": true,
+          "2024": true
+        },
+        "gfcf_local_mn": {
+          "2014": true,
+          "2019": true,
+          "2024": true
+        },
+        "gdp_local_mn": {
+          "2014": true,
+          "2019": true,
+          "2024": true
+        }
+      },
+      "wdi_gdp_max": 2023,
+      "exports_max": 2023
+    },
+    "BEL": {
+      "ifs_years": 30,
+      "ifs_max": 2024,
+      "has_2014_2019_2024": {
+        "consumption_local_mn": {
+          "2014": true,
+          "2019": true,
+          "2024": true
+        },
+        "gfcf_local_mn": {
+          "2014": true,
+          "2019": true,
+          "2024": true
+        },
+        "gdp_local_mn": {
+          "2014": true,
+          "2019": true,
+          "2024": true
+        }
+      },
+      "wdi_gdp_max": 2023,
+      "exports_max": 2023
+    },
+    "CAN": {
+      "ifs_years": 64,
+      "ifs_max": 2024,
+      "has_2014_2019_2024": {
+        "consumption_local_mn": {
+          "2014": true,
+          "2019": true,
+          "2024": true
+        },
+        "gfcf_local_mn": {
+          "2014": true,
+          "2019": true,
+          "2024": true
+        },
+        "gdp_local_mn": {
+          "2014": true,
+          "2019": true,
+          "2024": true
+        }
+      },
+      "wdi_gdp_max": 2023,
+      "exports_max": 2023
+    },
+    "DNK": {
+      "ifs_years": 59,
+      "ifs_max": 2024,
+      "has_2014_2019_2024": {
+        "consumption_local_mn": {
+          "2014": true,
+          "2019": true,
+          "2024": true
+        },
+        "gfcf_local_mn": {
+          "2014": true,
+          "2019": true,
+          "2024": true
+        },
+        "gdp_local_mn": {
+          "2014": true,
+          "2019": true,
+          "2024": true
+        }
+      },
+      "wdi_gdp_max": 2023,
+      "exports_max": 2023
+    },
+    "FIN": {
+      "ifs_years": 45,
+      "ifs_max": 2024,
+      "has_2014_2019_2024": {
+        "consumption_local_mn": {
+          "2014": true,
+          "2019": true,
+          "2024": true
+        },
+        "gfcf_local_mn": {
+          "2014": true,
+          "2019": true,
+          "2024": true
+        },
+        "gdp_local_mn": {
+          "2014": true,
+          "2019": true,
+          "2024": true
+        }
+      },
+      "wdi_gdp_max": 2023,
+      "exports_max": 2023
+    },
+    "FRA": {
+      "ifs_years": 75,
+      "ifs_max": 2024,
+      "has_2014_2019_2024": {
+        "consumption_local_mn": {
+          "2014": true,
+          "2019": true,
+          "2024": true
+        },
+        "gfcf_local_mn": {
+          "2014": true,
+          "2019": true,
+          "2024": true
+        },
+        "gdp_local_mn": {
+          "2014": true,
+          "2019": true,
+          "2024": true
+        }
+      },
+      "wdi_gdp_max": 2023,
+      "exports_max": 2023
+    },
+    "DEU": {
+      "ifs_years": 34,
+      "ifs_max": 2024,
+      "has_2014_2019_2024": {
+        "consumption_local_mn": {
+          "2014": true,
+          "2019": true,
+          "2024": true
+        },
+        "gfcf_local_mn": {
+          "2014": true,
+          "2019": true,
+          "2024": true
+        },
+        "gdp_local_mn": {
+          "2014": true,
+          "2019": true,
+          "2024": true
+        }
+      },
+      "wdi_gdp_max": 2023,
+      "exports_max": 2023
+    },
+    "HKG": {
+      "ifs_years": 64,
+      "ifs_max": 2024,
+      "has_2014_2019_2024": {
+        "consumption_local_mn": {
+          "2014": true,
+          "2019": true,
+          "2024": true
+        },
+        "gfcf_local_mn": {
+          "2014": true,
+          "2019": true,
+          "2024": true
+        },
+        "gdp_local_mn": {
+          "2014": true,
+          "2019": true,
+          "2024": true
+        }
+      },
+      "wdi_gdp_max": 2023,
+      "exports_max": 2023
+    },
+    "IRL": {
+      "ifs_years": 30,
+      "ifs_max": 2024,
+      "has_2014_2019_2024": {
+        "consumption_local_mn": {
+          "2014": true,
+          "2019": true,
+          "2024": true
+        },
+        "gfcf_local_mn": {
+          "2014": true,
+          "2019": true,
+          "2024": true
+        },
+        "gdp_local_mn": {
+          "2014": true,
+          "2019": true,
+          "2024": true
+        }
+      },
+      "wdi_gdp_max": 2023,
+      "exports_max": 2023
+    },
+    "ISR": {
+      "ifs_years": 30,
+      "ifs_max": 2024,
+      "has_2014_2019_2024": {
+        "consumption_local_mn": {
+          "2014": true,
+          "2019": true,
+          "2024": true
+        },
+        "gfcf_local_mn": {
+          "2014": true,
+          "2019": true,
+          "2024": true
+        },
+        "gdp_local_mn": {
+          "2014": true,
+          "2019": true,
+          "2024": true
+        }
+      },
+      "wdi_gdp_max": 2023,
+      "exports_max": 2023
+    },
+    "ITA": {
+      "ifs_years": 30,
+      "ifs_max": 2024,
+      "has_2014_2019_2024": {
+        "consumption_local_mn": {
+          "2014": true,
+          "2019": true,
+          "2024": true
+        },
+        "gfcf_local_mn": {
+          "2014": true,
+          "2019": true,
+          "2024": true
+        },
+        "gdp_local_mn": {
+          "2014": true,
+          "2019": true,
+          "2024": true
+        }
+      },
+      "wdi_gdp_max": 2023,
+      "exports_max": 2023
+    },
+    "JPN": {
+      "ifs_years": 31,
+      "ifs_max": 2024,
+      "has_2014_2019_2024": {
+        "consumption_local_mn": {
+          "2014": true,
+          "2019": true,
+          "2024": true
+        },
+        "gfcf_local_mn": {
+          "2014": true,
+          "2019": true,
+          "2024": true
+        },
+        "gdp_local_mn": {
+          "2014": true,
+          "2019": true,
+          "2024": true
+        }
+      },
+      "wdi_gdp_max": 2023,
+      "exports_max": 2022
+    },
+    "NLD": {
+      "ifs_years": 30,
+      "ifs_max": 2024,
+      "has_2014_2019_2024": {
+        "consumption_local_mn": {
+          "2014": true,
+          "2019": true,
+          "2024": true
+        },
+        "gfcf_local_mn": {
+          "2014": true,
+          "2019": true,
+          "2024": true
+        },
+        "gdp_local_mn": {
+          "2014": true,
+          "2019": true,
+          "2024": true
+        }
+      },
+      "wdi_gdp_max": 2023,
+      "exports_max": 2023
+    },
+    "NZL": {
+      "ifs_years": 37,
+      "ifs_max": 2024,
+      "has_2014_2019_2024": {
+        "consumption_local_mn": {
+          "2014": true,
+          "2019": true,
+          "2024": true
+        },
+        "gfcf_local_mn": {
+          "2014": true,
+          "2019": true,
+          "2024": true
+        },
+        "gdp_local_mn": {
+          "2014": true,
+          "2019": true,
+          "2024": true
+        }
+      },
+      "wdi_gdp_max": 2023,
+      "exports_max": 2022
+    },
+    "NOR": {
+      "ifs_years": 55,
+      "ifs_max": 2024,
+      "has_2014_2019_2024": {
+        "consumption_local_mn": {
+          "2014": true,
+          "2019": true,
+          "2024": true
+        },
+        "gfcf_local_mn": {
+          "2014": true,
+          "2019": true,
+          "2024": true
+        },
+        "gdp_local_mn": {
+          "2014": true,
+          "2019": true,
+          "2024": true
+        }
+      },
+      "wdi_gdp_max": 2023,
+      "exports_max": 2023
+    },
+    "PRT": {
+      "ifs_years": 30,
+      "ifs_max": 2024,
+      "has_2014_2019_2024": {
+        "consumption_local_mn": {
+          "2014": true,
+          "2019": true,
+          "2024": true
+        },
+        "gfcf_local_mn": {
+          "2014": true,
+          "2019": true,
+          "2024": true
+        },
+        "gdp_local_mn": {
+          "2014": true,
+          "2019": true,
+          "2024": true
+        }
+      },
+      "wdi_gdp_max": 2023,
+      "exports_max": 2023
+    },
+    "SGP": {
+      "ifs_years": 65,
+      "ifs_max": 2024,
+      "has_2014_2019_2024": {
+        "consumption_local_mn": {
+          "2014": true,
+          "2019": true,
+          "2024": true
+        },
+        "gfcf_local_mn": {
+          "2014": true,
+          "2019": true,
+          "2024": true
+        },
+        "gdp_local_mn": {
+          "2014": true,
+          "2019": true,
+          "2024": true
+        }
+      },
+      "wdi_gdp_max": 2023,
+      "exports_max": 2023
+    },
+    "ESP": {
+      "ifs_years": 30,
+      "ifs_max": 2024,
+      "has_2014_2019_2024": {
+        "consumption_local_mn": {
+          "2014": true,
+          "2019": true,
+          "2024": true
+        },
+        "gfcf_local_mn": {
+          "2014": true,
+          "2019": true,
+          "2024": true
+        },
+        "gdp_local_mn": {
+          "2014": true,
+          "2019": true,
+          "2024": true
+        }
+      },
+      "wdi_gdp_max": 2023,
+      "exports_max": 2023
+    },
+    "SWE": {
+      "ifs_years": 32,
+      "ifs_max": 2024,
+      "has_2014_2019_2024": {
+        "consumption_local_mn": {
+          "2014": true,
+          "2019": true,
+          "2024": true
+        },
+        "gfcf_local_mn": {
+          "2014": true,
+          "2019": true,
+          "2024": true
+        },
+        "gdp_local_mn": {
+          "2014": true,
+          "2019": true,
+          "2024": true
+        }
+      },
+      "wdi_gdp_max": 2023,
+      "exports_max": 2023
+    },
+    "CHE": {
+      "ifs_years": 30,
+      "ifs_max": 2024,
+      "has_2014_2019_2024": {
+        "consumption_local_mn": {
+          "2014": true,
+          "2019": true,
+          "2024": true
+        },
+        "gfcf_local_mn": {
+          "2014": true,
+          "2019": true,
+          "2024": true
+        },
+        "gdp_local_mn": {
+          "2014": true,
+          "2019": true,
+          "2024": true
+        }
+      },
+      "wdi_gdp_max": 2023,
+      "exports_max": 2023
+    },
+    "GBR": {
+      "ifs_years": 30,
+      "ifs_max": 2024,
+      "has_2014_2019_2024": {
+        "consumption_local_mn": {
+          "2014": true,
+          "2019": true,
+          "2024": true
+        },
+        "gfcf_local_mn": {
+          "2014": true,
+          "2019": true,
+          "2024": true
+        },
+        "gdp_local_mn": {
+          "2014": true,
+          "2019": true,
+          "2024": true
+        }
+      },
+      "wdi_gdp_max": 2023,
+      "exports_max": 2023
+    },
+    "USA": {
+      "ifs_years": 75,
+      "ifs_max": 2024,
+      "has_2014_2019_2024": {
+        "consumption_local_mn": {
+          "2014": true,
+          "2019": true,
+          "2024": true
+        },
+        "gfcf_local_mn": {
+          "2014": true,
+          "2019": true,
+          "2024": true
+        },
+        "gdp_local_mn": {
+          "2014": true,
+          "2019": true,
+          "2024": true
+        }
+      },
+      "wdi_gdp_max": 2023,
+      "exports_max": 2022
+    }
+  }
+}

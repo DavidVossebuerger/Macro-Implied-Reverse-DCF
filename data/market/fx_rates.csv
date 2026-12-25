@@ -1,0 +1,3 @@
+currency,yfinance_symbol,usd_per_unit,date,source
+EUR,EURUSD=X,1.0752688646316528,2026-12-15,Yahoo Finance FX Close
+CNY,CNYUSD=X,0.14949247241020203,2026-12-15,Yahoo Finance FX Close

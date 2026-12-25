@@ -1,0 +1,83 @@
+{
+  "as_of": "2026-12-25",
+  "inputs": {
+    "company_csv": "results/sp500/sp500_hybrid_index_company.csv",
+    "multifactor_company_csv": "results/multifactor_macro/sp500_multifactor_macro_company.csv"
+  },
+  "validation": {
+    "headline_wavg_5y_pct": 32.599116,
+    "headline_wavg_10y_pct": 17.562879,
+    "recomputed_wavg_5y_pct": 32.599116,
+    "recomputed_wavg_10y_pct": 17.562879,
+    "max_abs_baseline_resolve_diff": 3.3306690738754696e-16,
+    "multifactor_wavg_forecast_pct": 9.456528,
+    "multifactor_wavg_delta_5y_pp": 22.948486,
+    "multifactor_wavg_delta_10y_pp": 8.003282,
+    "n_sbc_workbooks_ok": 405,
+    "sbc_status_counts": {
+      "OK": 405,
+      "NO_ROW": 76,
+      "NONCONSEC": 21,
+      "LT4": 1
+    },
+    "sbc_coverage_weight_pct": 84.543184,
+    "n_sbc_adjusted": 342,
+    "sbc_adjusted_weight_pct": 72.66151,
+    "n_fcff_not_solvable": 13,
+    "weight_fcff_not_solvable_pct": 4.717768
+  },
+  "normalized_margin": {
+    "trigger": "Modell FCFF/EV (bestehend), fcf_margin_base > 0 und fcf_margin_last <= 0",
+    "capex_subset_rule": "Zusaetzlich capex_pct_last / capex_pct_base >= 1.3",
+    "n_flagged": 20,
+    "weight_flagged_pct": 11.20661,
+    "n_capex_depressed": 11,
+    "weight_capex_depressed_pct": 10.460151,
+    "n_solved": 20,
+    "index_capex_subset_5y_base_pct": 56.831943,
+    "index_capex_subset_5y_norm_const_pct": 32.832733,
+    "index_capex_subset_10y_base_pct": 29.406222,
+    "index_capex_subset_10y_norm_const_pct": 18.744883,
+    "index_5y_base_pct": 32.599116,
+    "index_5y_norm_const_pct": 29.90908,
+    "index_5y_norm_ramp_pct": 30.229075,
+    "index_10y_base_pct": 17.562879,
+    "index_10y_norm_const_pct": 16.366528,
+    "index_10y_norm_ramp_pct": 16.678878,
+    "amzn": {
+      "weight_pct": 4.314699,
+      "fcf_margin_base_pct": 2.541207,
+      "fcf_margin_last_pct": -3.786208,
+      "capex_pct_base": 14.493696,
+      "capex_pct_last": 26.984846,
+      "target_margin_pct": 11.202861,
+      "g_5y_base_pct": 76.921421,
+      "g_5y_norm_const_pct": 29.086909,
+      "g_5y_norm_ramp_pct": 32.263033,
+      "g_10y_base_pct": 38.449748,
+      "g_10y_norm_const_pct": 17.022579,
+      "g_10y_norm_ramp_pct": 20.149095
+    }
+  },
+  "definitions": {
+    "sbc_ttm": "Summe der letzten 4 aufeinanderfolgenden Quartale 'Share-Based Compensation Expense' aus CASH_FLOW.",
+    "sbc_adjustment": "FCFF/EV: base_fcff - sbc_ttm; Target-Margin: Startmarge - sbc/umsatz, Zielmarge unverändert. FCFF-Titel mit FCF <= 0 nach SBC werden nicht neu gelöst (kein Modellwechsel). FCFE/DDM unverändert.",
+    "cap40": "Einzel-Implied je Titel auf maximal 40% gedeckelt.",
+    "winsor_p1_p99": "Einzel-Implied je Titel auf 1. und 99. Perzentil (ungewichtet über Titel) geklippt.",
+    "ex_top10": "Die 10 Titel mit dem höchsten Indexgewicht werden entfernt, Gewichte der übrigen renormalisiert.",
+    "mag7": [
+      "AAPL",
+      "AMZN",
+      "GOOG",
+      "GOOGL",
+      "META",
+      "MSFT",
+      "NVDA",
+      "TSLA"
+    ],
+    "pure_consumer": "Consumer Discretionary + Consumer Staples ohne AMZN und TSLA.",
+    "macro_delta": "implied_5y/implied_10y minus g_forecast (5%-Szenario) aus dem Multi-Faktor-Modul.",
+    "normalized_margin_const": "FCFF/EV mit Basis-FCFF = TTM-Umsatz × Sektor-Zielmarge (Mittelwert positiver FCFF-Margen des Sektors, wie im Target-Margin-Modul); gleiche Formel, gleicher WACC, TG 2,5 %, Mid-Year-Discounting.",
+    "normalized_margin_ramp": "Target-Margin-Formel: Marge steigt linear von der letzten TTM-Marge auf die Sektor-Zielmarge über H Jahre."
+  }
+}

@@ -1,0 +1,27 @@
+﻿metric,value,unit,note
+n_titles,503.000000,count,S&P 500
+tg_anchor_wavg,0.032040,%,50/50 Geo- und Sektor-Anker
+tg_sector_wavg,0.025358,%,bisheriger Default
+tg_geo_wavg,0.038723,%,geo-gewichteter nominaler BIP-Anker
+tg_4stage_wavg,0.028287,%,finales 4-Stufen-TG
+tg_4stage_median,0.026659,%,
+tg_4stage_min,0.000000,%,
+tg_4stage_max,0.036653,%,
+tg_4stage_weight_gt_3,54.464571,%,
+tg_4stage_weight_ge_35,11.249589,%,
+roic_gt_wacc_weight,90.561612,%,
+roic_median,0.155824,%,
+ir_wavg,0.152773,%,g / ROIC
+ir_median,0.170945,%,
+hybrid_wavg_5y_default,0.325991,%,Sektor-TG Default
+hybrid_wavg_10y_default,0.175629,%,Sektor-TG Default
+hybrid_wavg_5y_4stage,0.313970,%,4-Stufen-TG
+hybrid_wavg_10y_4stage,0.170547,%,4-Stufen-TG
+hybrid_median_5y_4stage,0.127243,%,
+hybrid_median_10y_4stage,0.081617,%,
+delta_5y_pp,-1.202136,pp,4-Stufen minus Default
+delta_10y_pp,-0.508200,pp,
+macro_gap_5y_pp,23.100980,pp,"vs Makro-Brücke Basis 8,30 %"
+macro_gap_10y_pp,10.731679,pp,"vs Makro-Brücke Basis 6,32 %"
+n_solved_5y,503.000000,count,
+n_solved_10y,503.000000,count,

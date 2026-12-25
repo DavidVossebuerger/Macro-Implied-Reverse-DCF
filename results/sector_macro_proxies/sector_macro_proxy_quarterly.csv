@@ -1,0 +1,894 @@
+﻿sector,proxy_key,indicator,role,series_key,source,unit,quarter,level,yoy_pct
+Industrials,INDUSTRIALS,US Industrial Production,primary,united-states/industrial-production,"TradingEconomics (Federal Reserve), via Macrodata",%,2017Q1,100.0,
+Industrials,INDUSTRIALS,US Industrial Production,primary,united-states/industrial-production,"TradingEconomics (Federal Reserve), via Macrodata",%,2017Q2,100.0,
+Industrials,INDUSTRIALS,US Industrial Production,primary,united-states/industrial-production,"TradingEconomics (Federal Reserve), via Macrodata",%,2017Q3,100.0,
+Industrials,INDUSTRIALS,US Industrial Production,primary,united-states/industrial-production,"TradingEconomics (Federal Reserve), via Macrodata",%,2017Q4,101.83333333333333,
+Industrials,INDUSTRIALS,US Industrial Production,primary,united-states/industrial-production,"TradingEconomics (Federal Reserve), via Macrodata",%,2018Q1,103.10000000000001,3.100000000000014
+Industrials,INDUSTRIALS,US Industrial Production,primary,united-states/industrial-production,"TradingEconomics (Federal Reserve), via Macrodata",%,2018Q2,102.76666666666667,2.766666666666673
+Industrials,INDUSTRIALS,US Industrial Production,primary,united-states/industrial-production,"TradingEconomics (Federal Reserve), via Macrodata",%,2018Q3,103.96666666666665,3.9666666666666517
+Industrials,INDUSTRIALS,US Industrial Production,primary,united-states/industrial-production,"TradingEconomics (Federal Reserve), via Macrodata",%,2018Q4,104.68299999999999,2.7983633387888673
+Industrials,INDUSTRIALS,US Industrial Production,primary,united-states/industrial-production,"TradingEconomics (Federal Reserve), via Macrodata",%,2019Q1,104.4046,1.2653734238603276
+Industrials,INDUSTRIALS,US Industrial Production,primary,united-states/industrial-production,"TradingEconomics (Federal Reserve), via Macrodata",%,2019Q2,102.18246666666666,-0.5684722672721465
+Industrials,INDUSTRIALS,US Industrial Production,primary,united-states/industrial-production,"TradingEconomics (Federal Reserve), via Macrodata",%,2019Q3,102.40686666666666,-1.500288554023721
+Industrials,INDUSTRIALS,US Industrial Production,primary,united-states/industrial-production,"TradingEconomics (Federal Reserve), via Macrodata",%,2019Q4,102.31250833333333,-2.2644475862046987
+Industrials,INDUSTRIALS,US Industrial Production,primary,united-states/industrial-production,"TradingEconomics (Federal Reserve), via Macrodata",%,2020Q1,101.3126004,-2.961554950643941
+Industrials,INDUSTRIALS,US Industrial Production,primary,united-states/industrial-production,"TradingEconomics (Federal Reserve), via Macrodata",%,2020Q2,87.22752233333334,-14.635528795872988
+Industrials,INDUSTRIALS,US Industrial Production,primary,united-states/industrial-production,"TradingEconomics (Federal Reserve), via Macrodata",%,2020Q3,95.78500613333334,-6.466227069408747
+Industrials,INDUSTRIALS,US Industrial Production,primary,united-states/industrial-production,"TradingEconomics (Federal Reserve), via Macrodata",%,2020Q4,97.98218895833332,-4.232443760338523
+Industrials,INDUSTRIALS,US Industrial Production,primary,united-states/industrial-production,"TradingEconomics (Federal Reserve), via Macrodata",%,2021Q1,98.9650992404,-2.317087065509771
+Industrials,INDUSTRIALS,US Industrial Production,primary,united-states/industrial-production,"TradingEconomics (Federal Reserve), via Macrodata",%,2021Q2,99.07651478533332,13.584006670188288
+Industrials,INDUSTRIALS,US Industrial Production,primary,united-states/industrial-production,"TradingEconomics (Federal Reserve), via Macrodata",%,2021Q3,99.93086807546666,4.328299500615218
+Industrials,INDUSTRIALS,US Industrial Production,primary,united-states/industrial-production,"TradingEconomics (Federal Reserve), via Macrodata",%,2021Q4,101.21072096200164,3.295019266247712
+Industrials,INDUSTRIALS,US Industrial Production,primary,united-states/industrial-production,"TradingEconomics (Federal Reserve), via Macrodata",%,2022Q1,102.24225145244198,3.3114221449738857
+Industrials,INDUSTRIALS,US Industrial Production,primary,united-states/industrial-production,"TradingEconomics (Federal Reserve), via Macrodata",%,2022Q2,101.25368495152732,2.1974634159378947
+Industrials,INDUSTRIALS,US Industrial Production,primary,united-states/industrial-production,"TradingEconomics (Federal Reserve), via Macrodata",%,2022Q3,101.42590904223907,1.4960752323730064
+Industrials,INDUSTRIALS,US Industrial Production,primary,united-states/industrial-production,"TradingEconomics (Federal Reserve), via Macrodata",%,2022Q4,101.30397730836229,0.09214077863910486
+Industrials,INDUSTRIALS,US Industrial Production,primary,united-states/industrial-production,"TradingEconomics (Federal Reserve), via Macrodata",%,2023Q1,102.07058745393958,-0.16789927457949716
+Industrials,INDUSTRIALS,US Industrial Production,primary,united-states/industrial-production,"TradingEconomics (Federal Reserve), via Macrodata",%,2023Q2,100.64705391120698,-0.5991199634963862
+Industrials,INDUSTRIALS,US Industrial Production,primary,united-states/industrial-production,"TradingEconomics (Federal Reserve), via Macrodata",%,2023Q3,101.35834948947513,-0.06660975819876569
+Industrials,INDUSTRIALS,US Industrial Production,primary,united-states/industrial-production,"TradingEconomics (Federal Reserve), via Macrodata",%,2023Q4,101.91223584437724,0.6004290770967868
+Industrials,INDUSTRIALS,US Industrial Production,primary,united-states/industrial-production,"TradingEconomics (Federal Reserve), via Macrodata",%,2024Q1,102.17286948561416,0.1002071548973138
+Industrials,INDUSTRIALS,US Industrial Production,primary,united-states/industrial-production,"TradingEconomics (Federal Reserve), via Macrodata",%,2024Q2,101.41397447510046,0.7619900772953381
+Industrials,INDUSTRIALS,US Industrial Production,primary,united-states/industrial-production,"TradingEconomics (Federal Reserve), via Macrodata",%,2024Q3,101.0880547706392,-0.26667237597826077
+Industrials,INDUSTRIALS,US Industrial Production,primary,united-states/industrial-production,"TradingEconomics (Federal Reserve), via Macrodata",%,2024Q4,101.26461732160165,-0.635466896992154
+Industrials,INDUSTRIALS,US Industrial Production,primary,united-states/industrial-production,"TradingEconomics (Federal Reserve), via Macrodata",%,2025Q1,103.09154622060214,0.8991396048804612
+Industrials,INDUSTRIALS,US Industrial Production,primary,united-states/industrial-production,"TradingEconomics (Federal Reserve), via Macrodata",%,2025Q2,101.71776339746454,0.29955331495135074
+Industrials,INDUSTRIALS,US Industrial Production,primary,united-states/industrial-production,"TradingEconomics (Federal Reserve), via Macrodata",%,2025Q3,102.29958377118345,1.19848878613118
+Industrials,INDUSTRIALS,US Industrial Production,primary,united-states/industrial-production,"TradingEconomics (Federal Reserve), via Macrodata",%,2025Q4,102.20720588382358,0.9308172855958308
+Industrials,INDUSTRIALS,US Industrial Production,primary,united-states/industrial-production,"TradingEconomics (Federal Reserve), via Macrodata",%,2026Q1,103.19472956069869,0.10008904112830397
+Industrials,INDUSTRIALS,US Industrial Production,primary,united-states/industrial-production,"TradingEconomics (Federal Reserve), via Macrodata",%,2026Q2,102.7006678153641,0.9663055744342675
+Industrials,INDUSTRIALS,US Industrial Production,primary,united-states/industrial-production,"TradingEconomics (Federal Reserve), via Macrodata",%,2026Q3,103.56116445101766,1.2332217134490175
+Industrials,INDUSTRIALS,US Manufacturing Production,supplement,united-states/manufacturing-production,"TradingEconomics (Federal Reserve), via Macrodata",%,2017Q1,100.0,
+Industrials,INDUSTRIALS,US Manufacturing Production,supplement,united-states/manufacturing-production,"TradingEconomics (Federal Reserve), via Macrodata",%,2017Q2,100.0,
+Industrials,INDUSTRIALS,US Manufacturing Production,supplement,united-states/manufacturing-production,"TradingEconomics (Federal Reserve), via Macrodata",%,2017Q3,100.0,
+Industrials,INDUSTRIALS,US Manufacturing Production,supplement,united-states/manufacturing-production,"TradingEconomics (Federal Reserve), via Macrodata",%,2017Q4,100.36666666666667,
+Industrials,INDUSTRIALS,US Manufacturing Production,supplement,united-states/manufacturing-production,"TradingEconomics (Federal Reserve), via Macrodata",%,2018Q1,101.36666666666666,1.3666666666666494
+Industrials,INDUSTRIALS,US Manufacturing Production,supplement,united-states/manufacturing-production,"TradingEconomics (Federal Reserve), via Macrodata",%,2018Q2,101.10000000000001,1.100000000000012
+Industrials,INDUSTRIALS,US Manufacturing Production,supplement,united-states/manufacturing-production,"TradingEconomics (Federal Reserve), via Macrodata",%,2018Q3,102.06666666666666,2.066666666666661
+Industrials,INDUSTRIALS,US Manufacturing Production,supplement,united-states/manufacturing-production,"TradingEconomics (Federal Reserve), via Macrodata",%,2018Q4,101.1707,0.8010959814015228
+Industrials,INDUSTRIALS,US Manufacturing Production,supplement,united-states/manufacturing-production,"TradingEconomics (Federal Reserve), via Macrodata",%,2019Q1,100.85589999999998,-0.5038803025320782
+Industrials,INDUSTRIALS,US Manufacturing Production,supplement,united-states/manufacturing-production,"TradingEconomics (Federal Reserve), via Macrodata",%,2019Q2,99.14453333333334,-1.9341905703923468
+Industrials,INDUSTRIALS,US Manufacturing Production,supplement,united-states/manufacturing-production,"TradingEconomics (Federal Reserve), via Macrodata",%,2019Q3,99.3448,-2.666753755715212
+Industrials,INDUSTRIALS,US Manufacturing Production,supplement,united-states/manufacturing-production,"TradingEconomics (Federal Reserve), via Macrodata",%,2019Q4,98.20369109999997,-2.9326760613498037
+Industrials,INDUSTRIALS,US Manufacturing Production,supplement,united-states/manufacturing-production,"TradingEconomics (Federal Reserve), via Macrodata",%,2020Q1,97.76350996666663,-3.066146882168863
+Industrials,INDUSTRIALS,US Manufacturing Production,supplement,united-states/manufacturing-production,"TradingEconomics (Federal Reserve), via Macrodata",%,2020Q2,84.0483496,-15.226440859405276
+Industrials,INDUSTRIALS,US Manufacturing Production,supplement,united-states/manufacturing-production,"TradingEconomics (Federal Reserve), via Macrodata",%,2020Q3,94.2448404,-5.133594913875717
+Industrials,INDUSTRIALS,US Manufacturing Production,supplement,united-states/manufacturing-production,"TradingEconomics (Federal Reserve), via Macrodata",%,2020Q4,95.7500636958,-2.498508331730087
+Industrials,INDUSTRIALS,US Manufacturing Production,supplement,united-states/manufacturing-production,"TradingEconomics (Federal Reserve), via Macrodata",%,2021Q1,96.53774218876664,-1.2538090933088664
+Industrials,INDUSTRIALS,US Manufacturing Production,supplement,united-states/manufacturing-production,"TradingEconomics (Federal Reserve), via Macrodata",%,2021Q2,97.0922522184,15.519522608686675
+Industrials,INDUSTRIALS,US Manufacturing Production,supplement,united-states/manufacturing-production,"TradingEconomics (Federal Reserve), via Macrodata",%,2021Q3,98.19320035966666,4.189470683921548
+Industrials,INDUSTRIALS,US Manufacturing Production,supplement,united-states/manufacturing-production,"TradingEconomics (Federal Reserve), via Macrodata",%,2021Q4,98.39494176710758,2.7622729105543087
+Industrials,INDUSTRIALS,US Manufacturing Production,supplement,united-states/manufacturing-production,"TradingEconomics (Federal Reserve), via Macrodata",%,2022Q1,99.04751790387341,2.5997870451530236
+Industrials,INDUSTRIALS,US Manufacturing Production,supplement,united-states/manufacturing-production,"TradingEconomics (Federal Reserve), via Macrodata",%,2022Q2,98.1884458275552,1.129022742916086
+Industrials,INDUSTRIALS,US Manufacturing Production,supplement,united-states/manufacturing-production,"TradingEconomics (Federal Reserve), via Macrodata",%,2022Q3,98.15571832266073,-0.03817172357010179
+Industrials,INDUSTRIALS,US Manufacturing Production,supplement,united-states/manufacturing-production,"TradingEconomics (Federal Reserve), via Macrodata",%,2022Q4,96.71333153056014,-1.709041345364759
+Industrials,INDUSTRIALS,US Manufacturing Production,supplement,united-states/manufacturing-production,"TradingEconomics (Federal Reserve), via Macrodata",%,2023Q1,97.62335982133608,-1.4378533785364467
+Industrials,INDUSTRIALS,US Manufacturing Production,supplement,united-states/manufacturing-production,"TradingEconomics (Federal Reserve), via Macrodata",%,2023Q2,96.91190396922968,-1.3000937611004293
+Industrials,INDUSTRIALS,US Manufacturing Production,supplement,united-states/manufacturing-production,"TradingEconomics (Federal Reserve), via Macrodata",%,2023Q3,97.50130433877804,-0.6667099941457089
+Industrials,INDUSTRIALS,US Manufacturing Production,supplement,united-states/manufacturing-production,"TradingEconomics (Federal Reserve), via Macrodata",%,2023Q4,97.19093355966542,0.49383267182183666
+Industrials,INDUSTRIALS,US Manufacturing Production,supplement,united-states/manufacturing-production,"TradingEconomics (Federal Reserve), via Macrodata",%,2024Q1,97.88243222386575,0.26537951879939126
+Industrials,INDUSTRIALS,US Manufacturing Production,supplement,united-states/manufacturing-production,"TradingEconomics (Federal Reserve), via Macrodata",%,2024Q2,97.4270366890115,0.5315474143871679
+Industrials,INDUSTRIALS,US Manufacturing Production,supplement,united-states/manufacturing-production,"TradingEconomics (Federal Reserve), via Macrodata",%,2024Q3,97.24113850701038,-0.26683318088104313
+Industrials,INDUSTRIALS,US Manufacturing Production,supplement,united-states/manufacturing-production,"TradingEconomics (Federal Reserve), via Macrodata",%,2024Q4,96.18648786879872,-1.0334767391138144
+Industrials,INDUSTRIALS,US Manufacturing Production,supplement,united-states/manufacturing-production,"TradingEconomics (Federal Reserve), via Macrodata",%,2025Q1,97.91436809611298,0.0326267661332702
+Industrials,INDUSTRIALS,US Manufacturing Production,supplement,united-states/manufacturing-production,"TradingEconomics (Federal Reserve), via Macrodata",%,2025Q2,97.32867448612599,-0.10095986312247396
+Industrials,INDUSTRIALS,US Manufacturing Production,supplement,united-states/manufacturing-production,"TradingEconomics (Federal Reserve), via Macrodata",%,2025Q3,98.14817833337268,0.932773762512995
+Industrials,INDUSTRIALS,US Manufacturing Production,supplement,united-states/manufacturing-production,"TradingEconomics (Federal Reserve), via Macrodata",%,2025Q4,96.66392556500449,0.4963667005463579
+Industrials,INDUSTRIALS,US Manufacturing Production,supplement,united-states/manufacturing-production,"TradingEconomics (Federal Reserve), via Macrodata",%,2026Q1,97.88092038163472,-0.03416016987969339
+Industrials,INDUSTRIALS,US Manufacturing Production,supplement,united-states/manufacturing-production,"TradingEconomics (Federal Reserve), via Macrodata",%,2026Q2,98.23701075173278,0.9332668613875716
+Industrials,INDUSTRIALS,US Manufacturing Production,supplement,united-states/manufacturing-production,"TradingEconomics (Federal Reserve), via Macrodata",%,2026Q3,98.8679004295917,0.733301532886732
+Industrials,INDUSTRIALS,US Durable Goods Orders,supplement,united-states/durable-goods-orders,"TradingEconomics (U.S. Census Bureau), via Macrodata",%,2017Q1,102.27931496999999,
+Industrials,INDUSTRIALS,US Durable Goods Orders,supplement,united-states/durable-goods-orders,"TradingEconomics (U.S. Census Bureau), via Macrodata",%,2017Q2,105.24957287937359,
+Industrials,INDUSTRIALS,US Durable Goods Orders,supplement,united-states/durable-goods-orders,"TradingEconomics (U.S. Census Bureau), via Macrodata",%,2017Q3,102.85591707204993,
+Industrials,INDUSTRIALS,US Durable Goods Orders,supplement,united-states/durable-goods-orders,"TradingEconomics (U.S. Census Bureau), via Macrodata",%,2017Q4,107.8334932853375,
+Industrials,INDUSTRIALS,US Durable Goods Orders,supplement,united-states/durable-goods-orders,"TradingEconomics (U.S. Census Bureau), via Macrodata",%,2018Q1,109.20752780940468,6.773816231988694
+Industrials,INDUSTRIALS,US Durable Goods Orders,supplement,united-states/durable-goods-orders,"TradingEconomics (U.S. Census Bureau), via Macrodata",%,2018Q2,112.46533793559472,6.855861604769742
+Industrials,INDUSTRIALS,US Durable Goods Orders,supplement,united-states/durable-goods-orders,"TradingEconomics (U.S. Census Bureau), via Macrodata",%,2018Q3,112.25063635746271,9.133863712314994
+Industrials,INDUSTRIALS,US Durable Goods Orders,supplement,united-states/durable-goods-orders,"TradingEconomics (U.S. Census Bureau), via Macrodata",%,2018Q4,110.50027989231829,2.473059645693043
+Industrials,INDUSTRIALS,US Durable Goods Orders,supplement,united-states/durable-goods-orders,"TradingEconomics (U.S. Census Bureau), via Macrodata",%,2019Q1,108.98483966675873,-0.2039128136245294
+Industrials,INDUSTRIALS,US Durable Goods Orders,supplement,united-states/durable-goods-orders,"TradingEconomics (U.S. Census Bureau), via Macrodata",%,2019Q2,104.9788275931517,-6.656726845679595
+Industrials,INDUSTRIALS,US Durable Goods Orders,supplement,united-states/durable-goods-orders,"TradingEconomics (U.S. Census Bureau), via Macrodata",%,2019Q3,105.55382012333769,-5.965949460454711
+Industrials,INDUSTRIALS,US Durable Goods Orders,supplement,united-states/durable-goods-orders,"TradingEconomics (U.S. Census Bureau), via Macrodata",%,2019Q4,102.62989909463465,-7.12249851797051
+Industrials,INDUSTRIALS,US Durable Goods Orders,supplement,united-states/durable-goods-orders,"TradingEconomics (U.S. Census Bureau), via Macrodata",%,2020Q1,104.40095981534789,-4.205979350363687
+Industrials,INDUSTRIALS,US Durable Goods Orders,supplement,united-states/durable-goods-orders,"TradingEconomics (U.S. Census Bureau), via Macrodata",%,2020Q2,85.04876721748867,-18.98483802172236
+Industrials,INDUSTRIALS,US Durable Goods Orders,supplement,united-states/durable-goods-orders,"TradingEconomics (U.S. Census Bureau), via Macrodata",%,2020Q3,104.87669738851281,-0.6414952429326326
+Industrials,INDUSTRIALS,US Durable Goods Orders,supplement,united-states/durable-goods-orders,"TradingEconomics (U.S. Census Bureau), via Macrodata",%,2020Q4,110.08685389413017,7.265869756550658
+Industrials,INDUSTRIALS,US Durable Goods Orders,supplement,united-states/durable-goods-orders,"TradingEconomics (U.S. Census Bureau), via Macrodata",%,2021Q1,116.26207165275355,11.36111378514546
+Industrials,INDUSTRIALS,US Durable Goods Orders,supplement,united-states/durable-goods-orders,"TradingEconomics (U.S. Census Bureau), via Macrodata",%,2021Q2,117.57722491724557,38.24683033508806
+Industrials,INDUSTRIALS,US Durable Goods Orders,supplement,united-states/durable-goods-orders,"TradingEconomics (U.S. Census Bureau), via Macrodata",%,2021Q3,120.51196059158356,14.908233756780454
+Industrials,INDUSTRIALS,US Durable Goods Orders,supplement,united-states/durable-goods-orders,"TradingEconomics (U.S. Census Bureau), via Macrodata",%,2021Q4,124.66702449249283,13.244243143131618
+Industrials,INDUSTRIALS,US Durable Goods Orders,supplement,united-states/durable-goods-orders,"TradingEconomics (U.S. Census Bureau), via Macrodata",%,2022Q1,128.58047059779042,10.595371964322919
+Industrials,INDUSTRIALS,US Durable Goods Orders,supplement,united-states/durable-goods-orders,"TradingEconomics (U.S. Census Bureau), via Macrodata",%,2022Q2,129.7730560425614,10.37261351754102
+Industrials,INDUSTRIALS,US Durable Goods Orders,supplement,united-states/durable-goods-orders,"TradingEconomics (U.S. Census Bureau), via Macrodata",%,2022Q3,130.87371436949275,8.598112359175115
+Industrials,INDUSTRIALS,US Durable Goods Orders,supplement,united-states/durable-goods-orders,"TradingEconomics (U.S. Census Bureau), via Macrodata",%,2022Q4,132.37174363932817,6.1802382612407
+Industrials,INDUSTRIALS,US Durable Goods Orders,supplement,united-states/durable-goods-orders,"TradingEconomics (U.S. Census Bureau), via Macrodata",%,2023Q1,132.33387592256534,2.9191099607310145
+Industrials,INDUSTRIALS,US Durable Goods Orders,supplement,united-states/durable-goods-orders,"TradingEconomics (U.S. Census Bureau), via Macrodata",%,2023Q2,136.17894823622814,4.936226662925947
+Industrials,INDUSTRIALS,US Durable Goods Orders,supplement,united-states/durable-goods-orders,"TradingEconomics (U.S. Census Bureau), via Macrodata",%,2023Q3,135.66335761959786,3.659744260472819
+Industrials,INDUSTRIALS,US Durable Goods Orders,supplement,united-states/durable-goods-orders,"TradingEconomics (U.S. Census Bureau), via Macrodata",%,2023Q4,136.89332729753076,3.4158223907078566
+Industrials,INDUSTRIALS,US Durable Goods Orders,supplement,united-states/durable-goods-orders,"TradingEconomics (U.S. Census Bureau), via Macrodata",%,2024Q1,130.95822407638516,-1.0395311378812333
+Industrials,INDUSTRIALS,US Durable Goods Orders,supplement,united-states/durable-goods-orders,"TradingEconomics (U.S. Census Bureau), via Macrodata",%,2024Q2,131.59125200241718,-3.368873304743647
+Industrials,INDUSTRIALS,US Durable Goods Orders,supplement,united-states/durable-goods-orders,"TradingEconomics (U.S. Census Bureau), via Macrodata",%,2024Q3,134.81616447366423,-0.6244819240794341
+Industrials,INDUSTRIALS,US Durable Goods Orders,supplement,united-states/durable-goods-orders,"TradingEconomics (U.S. Census Bureau), via Macrodata",%,2024Q4,134.3478230082762,-1.8594801803027416
+Industrials,INDUSTRIALS,US Durable Goods Orders,supplement,united-states/durable-goods-orders,"TradingEconomics (U.S. Census Bureau), via Macrodata",%,2025Q1,138.89891395445622,6.063528987258882
+Industrials,INDUSTRIALS,US Durable Goods Orders,supplement,united-states/durable-goods-orders,"TradingEconomics (U.S. Census Bureau), via Macrodata",%,2025Q2,146.62018989128958,11.420924765269614
+Industrials,INDUSTRIALS,US Durable Goods Orders,supplement,united-states/durable-goods-orders,"TradingEconomics (U.S. Census Bureau), via Macrodata",%,2025Q3,143.21544512463058,6.230173276148276
+Industrials,INDUSTRIALS,US Durable Goods Orders,supplement,united-states/durable-goods-orders,"TradingEconomics (U.S. Census Bureau), via Macrodata",%,2025Q4,146.81268136613974,9.278050122997271
+Industrials,INDUSTRIALS,US Durable Goods Orders,supplement,united-states/durable-goods-orders,"TradingEconomics (U.S. Census Bureau), via Macrodata",%,2026Q1,147.32856530359538,6.0689109145253495
+Industrials,INDUSTRIALS,US Durable Goods Orders,supplement,united-states/durable-goods-orders,"TradingEconomics (U.S. Census Bureau), via Macrodata",%,2026Q2,156.60965681492848,6.813159177494943
+Industrials,INDUSTRIALS,US Durable Goods Orders,supplement,united-states/durable-goods-orders,"TradingEconomics (U.S. Census Bureau), via Macrodata",%,2026Q3,157.62952033248908,10.064609438817795
+Industrials,INDUSTRIALS,ISM Manufacturing New Orders,supplement,united-states/ism-manufacturing-new-orders,"TradingEconomics (ISM), via Macrodata",points,2017Q1,62.03333333333333,
+Industrials,INDUSTRIALS,ISM Manufacturing New Orders,supplement,united-states/ism-manufacturing-new-orders,"TradingEconomics (ISM), via Macrodata",points,2017Q2,59.76666666666667,
+Industrials,INDUSTRIALS,ISM Manufacturing New Orders,supplement,united-states/ism-manufacturing-new-orders,"TradingEconomics (ISM), via Macrodata",points,2017Q3,62.23333333333333,
+Industrials,INDUSTRIALS,ISM Manufacturing New Orders,supplement,united-states/ism-manufacturing-new-orders,"TradingEconomics (ISM), via Macrodata",points,2017Q4,64.56666666666666,
+Industrials,INDUSTRIALS,ISM Manufacturing New Orders,supplement,united-states/ism-manufacturing-new-orders,"TradingEconomics (ISM), via Macrodata",points,2018Q1,64.0,3.1703385276733
+Industrials,INDUSTRIALS,ISM Manufacturing New Orders,supplement,united-states/ism-manufacturing-new-orders,"TradingEconomics (ISM), via Macrodata",points,2018Q2,63.300000000000004,5.911879531511421
+Industrials,INDUSTRIALS,ISM Manufacturing New Orders,supplement,united-states/ism-manufacturing-new-orders,"TradingEconomics (ISM), via Macrodata",points,2018Q3,61.76666666666667,-0.7498660953401015
+Industrials,INDUSTRIALS,ISM Manufacturing New Orders,supplement,united-states/ism-manufacturing-new-orders,"TradingEconomics (ISM), via Macrodata",points,2018Q4,57.46666666666667,-10.99638616417139
+Industrials,INDUSTRIALS,ISM Manufacturing New Orders,supplement,united-states/ism-manufacturing-new-orders,"TradingEconomics (ISM), via Macrodata",points,2019Q1,56.03333333333333,-12.44791666666667
+Industrials,INDUSTRIALS,ISM Manufacturing New Orders,supplement,united-states/ism-manufacturing-new-orders,"TradingEconomics (ISM), via Macrodata",points,2019Q2,52.23333333333333,-17.482885729331244
+Industrials,INDUSTRIALS,ISM Manufacturing New Orders,supplement,united-states/ism-manufacturing-new-orders,"TradingEconomics (ISM), via Macrodata",points,2019Q3,48.73333333333333,-21.100917431192677
+Industrials,INDUSTRIALS,ISM Manufacturing New Orders,supplement,united-states/ism-manufacturing-new-orders,"TradingEconomics (ISM), via Macrodata",points,2019Q4,47.666666666666664,-17.053364269141536
+Industrials,INDUSTRIALS,ISM Manufacturing New Orders,supplement,united-states/ism-manufacturing-new-orders,"TradingEconomics (ISM), via Macrodata",points,2020Q1,48.166666666666664,-14.039262343842951
+Industrials,INDUSTRIALS,ISM Manufacturing New Orders,supplement,united-states/ism-manufacturing-new-orders,"TradingEconomics (ISM), via Macrodata",points,2020Q2,38.63333333333333,-26.037013401403954
+Industrials,INDUSTRIALS,ISM Manufacturing New Orders,supplement,united-states/ism-manufacturing-new-orders,"TradingEconomics (ISM), via Macrodata",points,2020Q3,62.666666666666664,28.590971272229826
+Industrials,INDUSTRIALS,ISM Manufacturing New Orders,supplement,united-states/ism-manufacturing-new-orders,"TradingEconomics (ISM), via Macrodata",points,2020Q4,66.7,39.93006993006993
+Industrials,INDUSTRIALS,ISM Manufacturing New Orders,supplement,united-states/ism-manufacturing-new-orders,"TradingEconomics (ISM), via Macrodata",points,2021Q1,64.63333333333333,34.18685121107266
+Industrials,INDUSTRIALS,ISM Manufacturing New Orders,supplement,united-states/ism-manufacturing-new-orders,"TradingEconomics (ISM), via Macrodata",points,2021Q2,65.76666666666667,70.23295944779984
+Industrials,INDUSTRIALS,ISM Manufacturing New Orders,supplement,united-states/ism-manufacturing-new-orders,"TradingEconomics (ISM), via Macrodata",points,2021Q3,66.10000000000001,5.478723404255326
+Industrials,INDUSTRIALS,ISM Manufacturing New Orders,supplement,united-states/ism-manufacturing-new-orders,"TradingEconomics (ISM), via Macrodata",points,2021Q4,60.76666666666667,-8.895552223888048
+Industrials,INDUSTRIALS,ISM Manufacturing New Orders,supplement,united-states/ism-manufacturing-new-orders,"TradingEconomics (ISM), via Macrodata",points,2022Q1,57.800000000000004,-10.572460030943764
+Industrials,INDUSTRIALS,ISM Manufacturing New Orders,supplement,united-states/ism-manufacturing-new-orders,"TradingEconomics (ISM), via Macrodata",points,2022Q2,52.6,-20.020273694880885
+Industrials,INDUSTRIALS,ISM Manufacturing New Orders,supplement,united-states/ism-manufacturing-new-orders,"TradingEconomics (ISM), via Macrodata",points,2022Q3,48.800000000000004,-26.172465960665658
+Industrials,INDUSTRIALS,ISM Manufacturing New Orders,supplement,united-states/ism-manufacturing-new-orders,"TradingEconomics (ISM), via Macrodata",points,2022Q4,47.166666666666664,-22.380691168403743
+Industrials,INDUSTRIALS,ISM Manufacturing New Orders,supplement,united-states/ism-manufacturing-new-orders,"TradingEconomics (ISM), via Macrodata",points,2023Q1,44.6,-22.83737024221454
+Industrials,INDUSTRIALS,ISM Manufacturing New Orders,supplement,united-states/ism-manufacturing-new-orders,"TradingEconomics (ISM), via Macrodata",points,2023Q2,44.63333333333333,-15.145754119138156
+Industrials,INDUSTRIALS,ISM Manufacturing New Orders,supplement,united-states/ism-manufacturing-new-orders,"TradingEconomics (ISM), via Macrodata",points,2023Q3,47.76666666666667,-2.117486338797814
+Industrials,INDUSTRIALS,ISM Manufacturing New Orders,supplement,united-states/ism-manufacturing-new-orders,"TradingEconomics (ISM), via Macrodata",points,2023Q4,46.76666666666667,-0.8480565371024595
+Industrials,INDUSTRIALS,ISM Manufacturing New Orders,supplement,united-states/ism-manufacturing-new-orders,"TradingEconomics (ISM), via Macrodata",points,2024Q1,51.03333333333333,14.424514200298955
+Industrials,INDUSTRIALS,ISM Manufacturing New Orders,supplement,united-states/ism-manufacturing-new-orders,"TradingEconomics (ISM), via Macrodata",points,2024Q2,47.93333333333334,7.393577296489928
+Industrials,INDUSTRIALS,ISM Manufacturing New Orders,supplement,united-states/ism-manufacturing-new-orders,"TradingEconomics (ISM), via Macrodata",points,2024Q3,46.03333333333333,-3.628750872295894
+Industrials,INDUSTRIALS,ISM Manufacturing New Orders,supplement,united-states/ism-manufacturing-new-orders,"TradingEconomics (ISM), via Macrodata",points,2024Q4,50.1,7.1275837491090455
+Industrials,INDUSTRIALS,ISM Manufacturing New Orders,supplement,united-states/ism-manufacturing-new-orders,"TradingEconomics (ISM), via Macrodata",points,2025Q1,49.63333333333333,-2.743305029392551
+Industrials,INDUSTRIALS,ISM Manufacturing New Orders,supplement,united-states/ism-manufacturing-new-orders,"TradingEconomics (ISM), via Macrodata",points,2025Q2,47.06666666666666,-1.8080667593880495
+Industrials,INDUSTRIALS,ISM Manufacturing New Orders,supplement,united-states/ism-manufacturing-new-orders,"TradingEconomics (ISM), via Macrodata",points,2025Q3,49.13333333333333,6.734250543084719
+Industrials,INDUSTRIALS,ISM Manufacturing New Orders,supplement,united-states/ism-manufacturing-new-orders,"TradingEconomics (ISM), via Macrodata",points,2025Q4,47.800000000000004,-4.590818363273453
+Industrials,INDUSTRIALS,ISM Manufacturing New Orders,supplement,united-states/ism-manufacturing-new-orders,"TradingEconomics (ISM), via Macrodata",points,2026Q1,55.46666666666667,11.752854264607127
+Industrials,INDUSTRIALS,ISM Manufacturing New Orders,supplement,united-states/ism-manufacturing-new-orders,"TradingEconomics (ISM), via Macrodata",points,2026Q2,55.63333333333333,18.201133144475932
+Industrials,INDUSTRIALS,ISM Manufacturing New Orders,supplement,united-states/ism-manufacturing-new-orders,"TradingEconomics (ISM), via Macrodata",points,2026Q3,55.23333333333333,12.415196743554935
+Industrials,INDUSTRIALS,US Manufacturing PMI,supplement,united-states/manufacturing-pmi,"TradingEconomics, via Macrodata",points,2026Q1,52.1,
+Industrials,INDUSTRIALS,US Manufacturing PMI,supplement,united-states/manufacturing-pmi,"TradingEconomics, via Macrodata",points,2026Q2,54.5,
+Industrials,INDUSTRIALS,US Manufacturing PMI,supplement,united-states/manufacturing-pmi,"TradingEconomics, via Macrodata",points,2026Q3,54.56666666666666,
+Industrials,INDUSTRIALS,US Manufacturing PMI,supplement,united-states/manufacturing-pmi,"TradingEconomics, via Macrodata",points,2026Q4,53.63333333333333,
+Industrials,INDUSTRIALS,US Capacity Utilization,supplement,united-states/capacity-utilization,"TradingEconomics (Federal Reserve), via Macrodata",%,2017Q1,75.06666666666666,
+Industrials,INDUSTRIALS,US Capacity Utilization,supplement,united-states/capacity-utilization,"TradingEconomics (Federal Reserve), via Macrodata",%,2017Q2,76.26666666666667,
+Industrials,INDUSTRIALS,US Capacity Utilization,supplement,united-states/capacity-utilization,"TradingEconomics (Federal Reserve), via Macrodata",%,2017Q3,76.2,
+Industrials,INDUSTRIALS,US Capacity Utilization,supplement,united-states/capacity-utilization,"TradingEconomics (Federal Reserve), via Macrodata",%,2017Q4,77.5,
+Industrials,INDUSTRIALS,US Capacity Utilization,supplement,united-states/capacity-utilization,"TradingEconomics (Federal Reserve), via Macrodata",%,2018Q1,78.10000000000001,4.040852575488474
+Industrials,INDUSTRIALS,US Capacity Utilization,supplement,united-states/capacity-utilization,"TradingEconomics (Federal Reserve), via Macrodata",%,2018Q2,79.03333333333333,3.627622377622375
+Industrials,INDUSTRIALS,US Capacity Utilization,supplement,united-states/capacity-utilization,"TradingEconomics (Federal Reserve), via Macrodata",%,2018Q3,79.63333333333333,4.505686789151353
+Industrials,INDUSTRIALS,US Capacity Utilization,supplement,united-states/capacity-utilization,"TradingEconomics (Federal Reserve), via Macrodata",%,2018Q4,79.56666666666666,2.6666666666666616
+Industrials,INDUSTRIALS,US Capacity Utilization,supplement,united-states/capacity-utilization,"TradingEconomics (Federal Reserve), via Macrodata",%,2019Q1,78.53333333333335,0.5548442168160417
+Industrials,INDUSTRIALS,US Capacity Utilization,supplement,united-states/capacity-utilization,"TradingEconomics (Federal Reserve), via Macrodata",%,2019Q2,77.73333333333333,-1.6448755799240766
+Industrials,INDUSTRIALS,US Capacity Utilization,supplement,united-states/capacity-utilization,"TradingEconomics (Federal Reserve), via Macrodata",%,2019Q3,77.36666666666666,-2.8463792381749675
+Industrials,INDUSTRIALS,US Capacity Utilization,supplement,united-states/capacity-utilization,"TradingEconomics (Federal Reserve), via Macrodata",%,2019Q4,76.76666666666667,-3.5190615835777095
+Industrials,INDUSTRIALS,US Capacity Utilization,supplement,united-states/capacity-utilization,"TradingEconomics (Federal Reserve), via Macrodata",%,2020Q1,75.46666666666665,-3.9049235993209086
+Industrials,INDUSTRIALS,US Capacity Utilization,supplement,united-states/capacity-utilization,"TradingEconomics (Federal Reserve), via Macrodata",%,2020Q2,66.10000000000001,-14.965694682675801
+Industrials,INDUSTRIALS,US Capacity Utilization,supplement,united-states/capacity-utilization,"TradingEconomics (Federal Reserve), via Macrodata",%,2020Q3,72.66666666666667,-6.074967686342081
+Industrials,INDUSTRIALS,US Capacity Utilization,supplement,united-states/capacity-utilization,"TradingEconomics (Federal Reserve), via Macrodata",%,2020Q4,74.43333333333334,-3.039513677811545
+Industrials,INDUSTRIALS,US Capacity Utilization,supplement,united-states/capacity-utilization,"TradingEconomics (Federal Reserve), via Macrodata",%,2021Q1,75.16666666666667,-0.3975265017667651
+Industrials,INDUSTRIALS,US Capacity Utilization,supplement,united-states/capacity-utilization,"TradingEconomics (Federal Reserve), via Macrodata",%,2021Q2,76.8,16.187594553706486
+Industrials,INDUSTRIALS,US Capacity Utilization,supplement,united-states/capacity-utilization,"TradingEconomics (Federal Reserve), via Macrodata",%,2021Q3,77.53333333333335,6.697247706422038
+Industrials,INDUSTRIALS,US Capacity Utilization,supplement,united-states/capacity-utilization,"TradingEconomics (Federal Reserve), via Macrodata",%,2021Q4,78.36666666666666,5.28437080161217
+Industrials,INDUSTRIALS,US Capacity Utilization,supplement,united-states/capacity-utilization,"TradingEconomics (Federal Reserve), via Macrodata",%,2022Q1,78.60000000000001,4.567627494456761
+Industrials,INDUSTRIALS,US Capacity Utilization,supplement,united-states/capacity-utilization,"TradingEconomics (Federal Reserve), via Macrodata",%,2022Q2,78.83333333333333,2.647569444444442
+Industrials,INDUSTRIALS,US Capacity Utilization,supplement,united-states/capacity-utilization,"TradingEconomics (Federal Reserve), via Macrodata",%,2022Q3,78.5,1.2467755803955205
+Industrials,INDUSTRIALS,US Capacity Utilization,supplement,united-states/capacity-utilization,"TradingEconomics (Federal Reserve), via Macrodata",%,2022Q4,77.73333333333333,-0.80816673755848
+Industrials,INDUSTRIALS,US Capacity Utilization,supplement,united-states/capacity-utilization,"TradingEconomics (Federal Reserve), via Macrodata",%,2023Q1,77.56666666666666,-1.3146734520780523
+Industrials,INDUSTRIALS,US Capacity Utilization,supplement,united-states/capacity-utilization,"TradingEconomics (Federal Reserve), via Macrodata",%,2023Q2,77.33333333333333,-1.9027484143763207
+Industrials,INDUSTRIALS,US Capacity Utilization,supplement,united-states/capacity-utilization,"TradingEconomics (Federal Reserve), via Macrodata",%,2023Q3,77.5,-1.273885350318471
+Industrials,INDUSTRIALS,US Capacity Utilization,supplement,united-states/capacity-utilization,"TradingEconomics (Federal Reserve), via Macrodata",%,2023Q4,77.5,-0.3001715265866234
+Industrials,INDUSTRIALS,US Capacity Utilization,supplement,united-states/capacity-utilization,"TradingEconomics (Federal Reserve), via Macrodata",%,2024Q1,77.10000000000001,-0.6016330038676299
+Industrials,INDUSTRIALS,US Capacity Utilization,supplement,united-states/capacity-utilization,"TradingEconomics (Federal Reserve), via Macrodata",%,2024Q2,77.53333333333333,0.2586206896551868
+Industrials,INDUSTRIALS,US Capacity Utilization,supplement,united-states/capacity-utilization,"TradingEconomics (Federal Reserve), via Macrodata",%,2024Q3,76.89999999999999,-0.7741935483871032
+Industrials,INDUSTRIALS,US Capacity Utilization,supplement,united-states/capacity-utilization,"TradingEconomics (Federal Reserve), via Macrodata",%,2024Q4,76.53333333333335,-1.2473118279569761
+Industrials,INDUSTRIALS,US Capacity Utilization,supplement,united-states/capacity-utilization,"TradingEconomics (Federal Reserve), via Macrodata",%,2025Q1,77.13333333333334,0.04323389537397304
+Industrials,INDUSTRIALS,US Capacity Utilization,supplement,united-states/capacity-utilization,"TradingEconomics (Federal Reserve), via Macrodata",%,2025Q2,77.0,-0.6878761822871837
+Industrials,INDUSTRIALS,US Capacity Utilization,supplement,united-states/capacity-utilization,"TradingEconomics (Federal Reserve), via Macrodata",%,2025Q3,77.0,0.13003901170351995
+Industrials,INDUSTRIALS,US Capacity Utilization,supplement,united-states/capacity-utilization,"TradingEconomics (Federal Reserve), via Macrodata",%,2025Q4,76.46666666666667,-0.08710801393729817
+Industrials,INDUSTRIALS,US Capacity Utilization,supplement,united-states/capacity-utilization,"TradingEconomics (Federal Reserve), via Macrodata",%,2026Q1,76.46666666666665,-0.8643042350907737
+Industrials,INDUSTRIALS,US Capacity Utilization,supplement,united-states/capacity-utilization,"TradingEconomics (Federal Reserve), via Macrodata",%,2026Q2,76.93333333333334,-0.08658008658007921
+Industrials,INDUSTRIALS,US Capacity Utilization,supplement,united-states/capacity-utilization,"TradingEconomics (Federal Reserve), via Macrodata",%,2026Q3,77.13333333333333,0.17316017316015841
+Financials,BANKS,US Loans and Leases in Bank Credit,primary,united-states/private-sector-credit,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2017Q1,8800.303333333333,
+Financials,BANKS,US Loans and Leases in Bank Credit,primary,united-states/private-sector-credit,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2017Q2,8864.663333333332,
+Financials,BANKS,US Loans and Leases in Bank Credit,primary,united-states/private-sector-credit,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2017Q3,8960.393333333333,
+Financials,BANKS,US Loans and Leases in Bank Credit,primary,united-states/private-sector-credit,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2017Q4,9084.58,
+Financials,BANKS,US Loans and Leases in Bank Credit,primary,united-states/private-sector-credit,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2018Q1,9170.636666666667,4.208188278358604
+Financials,BANKS,US Loans and Leases in Bank Credit,primary,united-states/private-sector-credit,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2018Q2,9308.276666666667,5.0042885629422384
+Financials,BANKS,US Loans and Leases in Bank Credit,primary,united-states/private-sector-credit,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2018Q3,9400.81,4.91514881415176
+Financials,BANKS,US Loans and Leases in Bank Credit,primary,united-states/private-sector-credit,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2018Q4,9523.843333333332,4.835262976751076
+Financials,BANKS,US Loans and Leases in Bank Credit,primary,united-states/private-sector-credit,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2019Q1,9674.289999999999,5.492021455435103
+Financials,BANKS,US Loans and Leases in Bank Credit,primary,united-states/private-sector-credit,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2019Q2,9764.26,4.898686939186381
+Financials,BANKS,US Loans and Leases in Bank Credit,primary,united-states/private-sector-credit,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2019Q3,9877.41,5.069775902289275
+Financials,BANKS,US Loans and Leases in Bank Credit,primary,united-states/private-sector-credit,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2019Q4,9992.696666666667,4.9229425235540525
+Financials,BANKS,US Loans and Leases in Bank Credit,primary,united-states/private-sector-credit,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2020Q1,10183.176666666666,5.260196527772765
+Financials,BANKS,US Loans and Leases in Bank Credit,primary,united-states/private-sector-credit,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2020Q2,10768.346666666666,10.283284823086092
+Financials,BANKS,US Loans and Leases in Bank Credit,primary,united-states/private-sector-credit,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2020Q3,10555.143333333333,6.861447822185518
+Financials,BANKS,US Loans and Leases in Bank Credit,primary,united-states/private-sector-credit,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2020Q4,10388.933333333332,3.9652626301408755
+Financials,BANKS,US Loans and Leases in Bank Credit,primary,united-states/private-sector-credit,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2021Q1,10357.230000000001,1.7092243317655242
+Financials,BANKS,US Loans and Leases in Bank Credit,primary,united-states/private-sector-credit,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2021Q2,10351.816666666668,-3.868096123700815
+Financials,BANKS,US Loans and Leases in Bank Credit,primary,united-states/private-sector-credit,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2021Q3,10415.266666666668,-1.325199120934073
+Financials,BANKS,US Loans and Leases in Bank Credit,primary,united-states/private-sector-credit,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2021Q4,10601.196666666667,2.0431677297637396
+Financials,BANKS,US Loans and Leases in Bank Credit,primary,united-states/private-sector-credit,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2022Q1,10864.366666666667,4.896450756299364
+Financials,BANKS,US Loans and Leases in Bank Credit,primary,united-states/private-sector-credit,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2022Q2,11224.606666666667,8.431273737781918
+Financials,BANKS,US Loans and Leases in Bank Credit,primary,united-states/private-sector-credit,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2022Q3,11584.486666666666,11.226020777192435
+Financials,BANKS,US Loans and Leases in Bank Credit,primary,united-states/private-sector-credit,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2022Q4,11883.166666666666,12.092691422572099
+Financials,BANKS,US Loans and Leases in Bank Credit,primary,united-states/private-sector-credit,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2023Q1,12083.42,11.220657132951462
+Financials,BANKS,US Loans and Leases in Bank Credit,primary,united-states/private-sector-credit,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2023Q2,12104.006666666668,7.834572970931131
+Financials,BANKS,US Loans and Leases in Bank Credit,primary,united-states/private-sector-credit,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2023Q3,12167.246666666666,5.030520702111385
+Financials,BANKS,US Loans and Leases in Bank Credit,primary,united-states/private-sector-credit,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2023Q4,12261.133333333333,3.1806897712450377
+Financials,BANKS,US Loans and Leases in Bank Credit,primary,united-states/private-sector-credit,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2024Q1,12326.29,2.0099442045381277
+Financials,BANKS,US Loans and Leases in Bank Credit,primary,united-states/private-sector-credit,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2024Q2,12389.976666666667,2.36260610123038
+Financials,BANKS,US Loans and Leases in Bank Credit,primary,united-states/private-sector-credit,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2024Q3,12467.056666666665,2.4640743153613975
+Financials,BANKS,US Loans and Leases in Bank Credit,primary,united-states/private-sector-credit,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2024Q4,12558.073333333334,2.421798963662969
+Financials,BANKS,US Loans and Leases in Bank Credit,primary,united-states/private-sector-credit,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2025Q1,12677.71,2.850979491801664
+Financials,BANKS,US Loans and Leases in Bank Credit,primary,united-states/private-sector-credit,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2025Q2,12858.14,3.778565092804853
+Financials,BANKS,US Loans and Leases in Bank Credit,primary,united-states/private-sector-credit,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2025Q3,13039.586666666664,4.592342966810925
+Financials,BANKS,US Loans and Leases in Bank Credit,primary,united-states/private-sector-credit,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2025Q4,13234.116666666667,5.383336403514116
+Financials,BANKS,US Loans and Leases in Bank Credit,primary,united-states/private-sector-credit,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2026Q1,13524.4,6.678572076502776
+Financials,BANKS,US Loans and Leases in Bank Credit,primary,united-states/private-sector-credit,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2026Q2,13798.699999999999,7.314899355583315
+Financials,BANKS,US Loans and Leases in Bank Credit,primary,united-states/private-sector-credit,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2026Q3,14014.366666666667,7.475543703328036
+Financials,BANKS,US Commercial and Industrial Loans,supplement,united-states/loans-to-private-sector,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2017Q1,2076.57,
+Financials,BANKS,US Commercial and Industrial Loans,supplement,united-states/loans-to-private-sector,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2017Q2,2070.6299999999997,
+Financials,BANKS,US Commercial and Industrial Loans,supplement,united-states/loans-to-private-sector,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2017Q3,2087.6966666666667,
+Financials,BANKS,US Commercial and Industrial Loans,supplement,united-states/loans-to-private-sector,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2017Q4,2108.233333333333,
+Financials,BANKS,US Commercial and Industrial Loans,supplement,united-states/loans-to-private-sector,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2018Q1,2115.023333333333,1.8517715912939492
+Financials,BANKS,US Commercial and Industrial Loans,supplement,united-states/loans-to-private-sector,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2018Q2,2177.14,5.143845109942391
+Financials,BANKS,US Commercial and Industrial Loans,supplement,united-states/loans-to-private-sector,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2018Q3,2213.1566666666668,6.009493716360459
+Financials,BANKS,US Commercial and Industrial Loans,supplement,united-states/loans-to-private-sector,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2018Q4,2276.193333333333,7.966860088225536
+Financials,BANKS,US Commercial and Industrial Loans,supplement,united-states/loans-to-private-sector,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2019Q1,2331.79,10.248901903367514
+Financials,BANKS,US Commercial and Industrial Loans,supplement,united-states/loans-to-private-sector,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2019Q2,2333.7966666666666,7.195525628423849
+Financials,BANKS,US Commercial and Industrial Loans,supplement,united-states/loans-to-private-sector,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2019Q3,2359.92,6.6314028077542275
+Financials,BANKS,US Commercial and Industrial Loans,supplement,united-states/loans-to-private-sector,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2019Q4,2365.8166666666666,3.937421835872179
+Financials,BANKS,US Commercial and Industrial Loans,supplement,united-states/loans-to-private-sector,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2020Q1,2423.1233333333334,3.9168764482793605
+Financials,BANKS,US Commercial and Industrial Loans,supplement,united-states/loans-to-private-sector,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2020Q2,2960.116666666667,26.836956661462953
+Financials,BANKS,US Commercial and Industrial Loans,supplement,united-states/loans-to-private-sector,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2020Q3,2810.34,19.0862402115326
+Financials,BANKS,US Commercial and Industrial Loans,supplement,united-states/loans-to-private-sector,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2020Q4,2642.5166666666664,11.695749881999863
+Financials,BANKS,US Commercial and Industrial Loans,supplement,united-states/loans-to-private-sector,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2021Q1,2578.5466666666666,6.414173442815541
+Financials,BANKS,US Commercial and Industrial Loans,supplement,united-states/loans-to-private-sector,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2021Q2,2525.8433333333337,-14.670818154689835
+Financials,BANKS,US Commercial and Industrial Loans,supplement,united-states/loans-to-private-sector,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2021Q3,2431.66,-13.474526213910066
+Financials,BANKS,US Commercial and Industrial Loans,supplement,united-states/loans-to-private-sector,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2021Q4,2443.9166666666665,-7.5155628157501315
+Financials,BANKS,US Commercial and Industrial Loans,supplement,united-states/loans-to-private-sector,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2022Q1,2508.7033333333334,-2.7086317357064127
+Financials,BANKS,US Commercial and Industrial Loans,supplement,united-states/loans-to-private-sector,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2022Q2,2613.096666666667,3.454423803007045
+Financials,BANKS,US Commercial and Industrial Loans,supplement,united-states/loans-to-private-sector,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2022Q3,2723.06,11.983583231208318
+Financials,BANKS,US Commercial and Industrial Loans,supplement,united-states/loans-to-private-sector,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2022Q4,2788.683333333333,14.10713676816584
+Financials,BANKS,US Commercial and Industrial Loans,supplement,united-states/loans-to-private-sector,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2023Q1,2806.2166666666667,11.859247340259449
+Financials,BANKS,US Commercial and Industrial Loans,supplement,united-states/loans-to-private-sector,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2023Q2,2761.6366666666668,5.684443361579938
+Financials,BANKS,US Commercial and Industrial Loans,supplement,united-states/loans-to-private-sector,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2023Q3,2757.22,1.2544710729840647
+Financials,BANKS,US Commercial and Industrial Loans,supplement,united-states/loans-to-private-sector,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2023Q4,2768.8933333333334,-0.7096538987933165
+Financials,BANKS,US Commercial and Industrial Loans,supplement,united-states/loans-to-private-sector,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2024Q1,2759.17,-1.6765158309230088
+Financials,BANKS,US Commercial and Industrial Loans,supplement,united-states/loans-to-private-sector,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2024Q2,2752.043333333333,-0.34737854726244466
+Financials,BANKS,US Commercial and Industrial Loans,supplement,united-states/loans-to-private-sector,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2024Q3,2765.5099999999998,0.3006651627363688
+Financials,BANKS,US Commercial and Industrial Loans,supplement,united-states/loans-to-private-sector,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2024Q4,2783.7900000000004,0.5380007415718646
+Financials,BANKS,US Commercial and Industrial Loans,supplement,united-states/loans-to-private-sector,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2025Q1,2670.293333333333,-3.2211377576106925
+Financials,BANKS,US Commercial and Industrial Loans,supplement,united-states/loans-to-private-sector,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2025Q2,2668.733333333333,-3.0272052402275595
+Financials,BANKS,US Commercial and Industrial Loans,supplement,united-states/loans-to-private-sector,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2025Q3,2678.8133333333335,-3.1349250831371522
+Financials,BANKS,US Commercial and Industrial Loans,supplement,united-states/loans-to-private-sector,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2025Q4,2700.58,-2.9890904127107487
+Financials,BANKS,US Commercial and Industrial Loans,supplement,united-states/loans-to-private-sector,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2026Q1,2779.383333333333,4.085318966205964
+Financials,BANKS,US Commercial and Industrial Loans,supplement,united-states/loans-to-private-sector,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2026Q2,2879.59,7.901001723664169
+Financials,BANKS,US Commercial and Industrial Loans,supplement,united-states/loans-to-private-sector,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2026Q3,2930.633333333333,9.400431036628154
+Financials,BANKS,US Banks Balance Sheet,supplement,united-states/banks-balance-sheet,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2022Q1,22607.233333333334,
+Financials,BANKS,US Banks Balance Sheet,supplement,united-states/banks-balance-sheet,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2022Q2,22574.8,
+Financials,BANKS,US Banks Balance Sheet,supplement,united-states/banks-balance-sheet,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2022Q3,22797.733333333334,
+Financials,BANKS,US Banks Balance Sheet,supplement,united-states/banks-balance-sheet,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2022Q4,22898.833333333332,
+Financials,BANKS,US Banks Balance Sheet,supplement,united-states/banks-balance-sheet,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2023Q1,23016.100000000002,1.8085656950504125
+Financials,BANKS,US Banks Balance Sheet,supplement,united-states/banks-balance-sheet,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2023Q2,22867.166666666668,1.2951019130476027
+Financials,BANKS,US Banks Balance Sheet,supplement,united-states/banks-balance-sheet,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2023Q3,22804.766666666666,0.03085102027686748
+Financials,BANKS,US Banks Balance Sheet,supplement,united-states/banks-balance-sheet,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2023Q4,23163.2,1.154498409671545
+Financials,BANKS,US Banks Balance Sheet,supplement,united-states/banks-balance-sheet,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2024Q1,23332.066666666666,1.3728071509363504
+Financials,BANKS,US Banks Balance Sheet,supplement,united-states/banks-balance-sheet,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2024Q2,23261.566666666666,1.72474362805477
+Financials,BANKS,US Banks Balance Sheet,supplement,united-states/banks-balance-sheet,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2024Q3,23395.5,2.590394113511363
+Financials,BANKS,US Banks Balance Sheet,supplement,united-states/banks-balance-sheet,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2024Q4,23672.533333333336,2.1988901936405014
+Financials,BANKS,US Banks Balance Sheet,supplement,united-states/banks-balance-sheet,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2025Q1,23887.033333333336,2.378557693131933
+Financials,BANKS,US Banks Balance Sheet,supplement,united-states/banks-balance-sheet,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2025Q2,24184.433333333334,3.9673452776898266
+Financials,BANKS,US Banks Balance Sheet,supplement,united-states/banks-balance-sheet,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2025Q3,24487.766666666666,4.66870409551694
+Financials,BANKS,US Banks Balance Sheet,supplement,united-states/banks-balance-sheet,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2025Q4,24558.566666666666,3.7428750056323956
+Financials,BANKS,US Banks Balance Sheet,supplement,united-states/banks-balance-sheet,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2026Q1,24993.8,4.63333663591543
+Financials,BANKS,US Banks Balance Sheet,supplement,united-states/banks-balance-sheet,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2026Q2,25487.399999999998,5.387625373346205
+Financials,BANKS,US Banks Balance Sheet,supplement,united-states/banks-balance-sheet,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2026Q3,25736.0,5.097375151946615
+Financials,BANKS,US Banks Balance Sheet,supplement,united-states/banks-balance-sheet,"TradingEconomics (Federal Reserve), via Macrodata",USD Billion,2026Q4,26263.36666666667,6.941773203376433
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1959Q1,51312.0,
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1959Q2,52171.0,
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1959Q3,53398.0,
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1959Q4,54512.0,
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1960Q1,55463.0,8.089725600249453
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1960Q2,56191.0,7.705430219853948
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1960Q3,57034.0,6.8092437919023086
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1960Q4,58193.0,6.752641620193711
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1961Q1,58795.0,6.007608676054299
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1961Q2,59975.0,6.7341745119325225
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1961Q3,60641.0,6.324297787284783
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1961Q4,61795.0,6.1897479078239614
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1962Q1,62851.0,6.898545794710431
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1962Q2,63865.0,6.486035848270122
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1962Q3,64945.0,7.097508286472842
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1962Q4,66243.0,7.197993365158983
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1963Q1,67114.0,6.782708310130303
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1963Q2,67435.0,5.589916229546699
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1963Q3,68684.0,5.757179151589797
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1963Q4,69596.0,5.061666893105676
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1964Q1,70616.0,5.217987305182237
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1964Q2,71497.0,6.023578260547202
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1964Q3,72611.0,5.717488789237679
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1964Q4,73871.0,6.142594401977131
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1965Q1,74751.0,5.855613458706244
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1965Q2,76061.0,6.3834846217323715
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1965Q3,77215.0,6.340637093553325
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1965Q4,78446.0,6.1932287365813465
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1966Q1,79458.0,6.296905727013691
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1966Q2,80626.0,6.001761743863487
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1966Q3,81729.0,5.846014375445185
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1966Q4,83089.0,5.918721158503937
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1967Q1,84072.0,5.8068413501472405
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1967Q2,85603.0,6.17294669213404
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1967Q3,86892.0,6.317219102154681
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1967Q4,88808.0,6.882980899998792
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1968Q1,90472.0,7.612522599676463
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1968Q2,91499.0,6.887609079121049
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1968Q3,93456.0,7.5542052202734356
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1968Q4,95566.0,7.609674804071709
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1969Q1,97712.0,8.002475904147133
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1969Q2,99524.0,8.770587656695694
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1969Q3,102198.0,9.354134565998983
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1969Q4,104494.0,9.342234685976191
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1970Q1,106212.0,8.699033895529729
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1970Q2,107939.0,8.45524697560387
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1970Q3,110471.0,8.095070353627264
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1970Q4,113065.0,8.202384825923016
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1971Q1,115841.0,9.065830602945057
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1971Q2,118632.0,9.906521275905833
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1971Q3,121301.0,9.803477835812124
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1971Q4,124148.0,9.802326095608716
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1972Q1,126807.0,9.466423805043123
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1972Q2,129576.0,9.225166902690685
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1972Q3,132238.0,9.016413714643745
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1972Q4,136119.0,9.642523439765437
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1973Q1,138560.0,9.268415781463158
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1973Q2,141794.0,9.429215286781512
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1973Q3,145317.0,9.890500461289498
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1973Q4,148270.0,8.926747919100197
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1974Q1,151489.0,9.330975750577375
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1974Q2,156434.0,10.324837440230183
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1974Q3,160794.0,10.650508887466703
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1974Q4,165599.0,11.687462062453635
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1975Q1,169970.0,12.19956564503033
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1975Q2,174897.0,11.80242146847872
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1975Q3,178720.0,11.14842593629115
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1975Q4,182518.0,10.216849135562423
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1976Q1,186962.0,9.99705830440667
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1976Q2,190901.0,9.150528596831276
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1976Q3,196503.0,9.950201432408235
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1976Q4,204287.0,11.92704281221577
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1977Q1,210162.0,12.408938714819051
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1977Q2,213281.0,11.723353989764318
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1977Q3,221138.0,12.536704274234989
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1977Q4,226642.0,10.942938121368462
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1978Q1,234466.0,11.564412215338638
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1978Q2,241254.0,13.115561161097332
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1978Q3,246731.0,11.573316209787542
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1978Q4,254663.0,12.363551327644483
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1979Q1,262397.0,11.912601400629509
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1979Q2,268138.0,11.143442181269524
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1979Q3,275989.0,11.858258589313863
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1979Q4,287089.0,12.732905840267339
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1980Q1,296449.0,12.977282514662903
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1980Q2,306343.0,14.248260224212906
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1980Q3,317755.0,15.133211830906301
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1980Q4,329267.0,14.691611312171492
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1981Q1,334179.0,12.727315659691897
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1981Q2,347936.0,13.577264700025783
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1981Q3,357638.0,12.551494075624303
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1981Q4,368532.0,11.924972742485584
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1982Q1,378474.0,13.254872388749739
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1982Q2,382215.0,9.852099236641232
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1982Q3,389515.0,8.913202735727177
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1982Q4,399789.0,8.481488717397667
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1983Q1,405991.0,7.270512637592019
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1983Q2,415877.0,8.807085017594819
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1983Q3,426531.0,9.503100008985532
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1983Q4,436508.0,9.184594873795927
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1984Q1,440690.0,8.546741183917872
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1984Q2,453367.0,9.014684630311365
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1984Q3,463056.0,8.563269727171052
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1984Q4,472927.0,8.343260604616631
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1985Q1,487032.0,10.515782069028123
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1985Q2,491708.0,8.45694547684326
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1985Q3,505290.0,9.120711101896962
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1985Q4,518409.0,9.617129070659946
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1986Q1,522927.0,7.3701522692554144
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1986Q2,533161.0,8.43040991808146
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1986Q3,542013.0,7.26770765303093
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1986Q4,549802.0,6.055643324093518
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1987Q1,555620.0,6.251924264763531
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1987Q2,566766.0,6.302974148521745
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1987Q3,576545.0,6.371064900657375
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1987Q4,587306.0,6.821364782230699
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1988Q1,599844.0,7.959396709981648
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1988Q2,607057.0,7.108930316920925
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1988Q3,620142.0,7.561768812495129
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1988Q4,630707.0,7.389844476303664
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1989Q1,639751.0,6.652896419735788
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1989Q2,646722.0,6.5339828055684945
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1989Q3,657841.0,6.0790915629001185
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1989Q4,676358.0,7.238067755709077
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1990Q1,675224.0,5.544813529013637
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1990Q2,692414.0,7.065168650517539
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1990Q3,706359.0,7.375338417641952
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1990Q4,712162.0,5.293646264256502
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1991Q1,719675.0,6.583148703245145
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1991Q2,733638.0,5.953663559662292
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1991Q3,739972.0,4.75862840283765
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1991Q4,747706.0,4.990999238937199
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1992Q1,754676.0,4.863445305172465
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1992Q2,766639.0,4.4982675379410475
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1992Q3,774463.0,4.661122312736166
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1992Q4,788670.0,5.478623951125172
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1993Q1,797979.0,5.737959071177556
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1993Q2,806843.0,5.244189246829345
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1993Q3,822359.0,6.184414232829716
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1993Q4,832576.0,5.56709396832642
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1994Q1,847155.0,6.162568187884654
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1994Q2,860520.0,6.6527193022682285
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1994Q3,868106.0,5.562898928570115
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1994Q4,877590.0,5.406593512183866
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1995Q1,889706.0,5.022811646038794
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1995Q2,907767.0,5.490517361595315
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1995Q3,924107.0,6.450940322955945
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1995Q4,933142.0,6.330063013480092
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1996Q1,950210.0,6.80044868754397
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1996Q2,959068.0,5.651340046509734
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1996Q3,963165.0,4.226566836957191
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1996Q4,977316.0,4.7338990207278275
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1997Q1,988129.0,3.9905915534460767
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1997Q2,1001145.0,4.387280151146733
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1997Q3,1014417.0,5.3212066468362185
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1997Q4,1035598.0,5.96347547773699
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1998Q1,1041346.0,5.385632847533062
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1998Q2,1061775.0,6.056065804653676
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1998Q3,1076617.0,6.131600712527496
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1998Q4,1082150.0,4.49518056234175
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1999Q1,1099544.0,5.588728434161183
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1999Q2,1115976.0,5.104753832026554
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1999Q3,1134672.0,5.392354012615441
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,1999Q4,1142340.0,5.562075497851504
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2000Q1,1158783.0,5.387597040227576
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2000Q2,1184330.0,6.125042115601054
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2000Q3,1208497.0,6.506285516871846
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2000Q4,1242613.0,8.77785948141534
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2001Q1,1271442.0,9.722182669231415
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2001Q2,1281297.0,8.1874984168264
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2001Q3,1295330.0,7.185206086568696
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2001Q4,1301904.0,4.77147752357332
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2002Q1,1305576.0,2.6846682742901473
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2002Q2,1323113.0,3.263568087648694
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2002Q3,1335675.0,3.1146503207676757
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2002Q4,1353772.0,3.984011109882135
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2003Q1,1370047.0,4.938126926352804
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2003Q2,1385048.0,4.681006081869055
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2003Q3,1395071.0,4.44689014917552
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2003Q4,1414172.0,4.46160801080242
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2004Q1,1432895.0,4.587287881364643
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2004Q2,1450356.0,4.715215645955961
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2004Q3,1475907.0,5.794400428365298
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2004Q4,1507373.0,6.590499599765809
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2005Q1,1534053.0,7.05969383660352
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2005Q2,1568970.0,8.178267956281072
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2005Q3,1597127.0,8.21325462918734
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2005Q4,1620269.0,7.4895861873603975
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2006Q1,1628124.0,6.13218708871206
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2006Q2,1656102.0,5.553452264861658
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2006Q3,1685443.0,5.529679230267859
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2006Q4,1693192.0,4.500672419209395
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2007Q1,1726687.0,6.053777230726909
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2007Q2,1747451.0,5.515904213629352
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2007Q3,1770429.0,5.042353849996717
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2007Q4,1793659.0,5.933585795349838
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2008Q1,1835082.0,6.2776287769584105
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2008Q2,1868948.0,6.952812983024992
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2008Q3,1885146.0,6.479615957488272
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2008Q4,1901680.0,6.022382180782415
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2009Q1,1899184.0,3.4931409059649754
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2009Q2,1892094.0,1.2384507220104535
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2009Q3,1894948.0,0.5199597272572021
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2009Q4,1913812.0,0.6379622228766202
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2010Q1,1928174.0,1.5264450416599962
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2010Q2,1939893.0,2.5262486958893104
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2010Q3,1956399.0,3.242885820613539
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2010Q4,1967323.0,2.7960426624976664
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2011Q1,1966651.0,1.9955149275947104
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2011Q2,1975555.0,1.8383488161460404
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2011Q3,1995175.0,1.9820087824620636
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2011Q4,1995728.0,1.4438401828271274
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2012Q1,1984278.0,0.896295275572534
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2012Q2,2010748.0,1.7814234480943325
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2012Q3,2027915.0,1.6409588131366837
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2012Q4,2036016.0,2.0187119687652855
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2013Q1,2068303.0,4.234537700866503
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2013Q2,2080372.0,3.4625920304284685
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2013Q3,2083062.0,2.7193940574432363
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2013Q4,2111041.0,3.684892456640809
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2014Q1,2142313.0,3.5782958299630074
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2014Q2,2138197.0,2.7795509649235717
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2014Q3,2139219.0,2.6958871123375028
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2014Q4,2164319.0,2.5237785528561485
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2015Q1,2189656.0,2.2099011675698277
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2015Q2,2184899.0,2.184176668473481
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2015Q3,2202132.0,2.9409331162447705
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2015Q4,2207860.0,2.0117644395303946
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2016Q1,2228072.0,1.7544308329710212
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2016Q2,2258448.0,3.3662425585805122
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2016Q3,2288595.0,3.926331391578697
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2016Q4,2301067.0,4.221599195601167
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2017Q1,2304159.0,3.4149255499822173
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2017Q2,2342170.0,3.707059006893232
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2017Q3,2358993.0,3.076035733714355
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2017Q4,2395361.0,4.097838089894812
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2018Q1,2420173.0,5.03498239487814
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2018Q2,2447875.0,4.513122446278461
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2018Q3,2467231.0,4.58831374234685
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2018Q4,2501952.0,4.44989293889313
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2019Q1,2521511.0,4.187221326739876
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2019Q2,2540943.0,3.8019915232599732
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2019Q3,2578791.0,4.521668218338704
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2019Q4,2606738.0,4.188169876960068
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2020Q1,2627185.0,4.1908998215752336
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2020Q2,2679343.0,5.446796720745017
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2020Q3,2707282.0,4.9826061902651375
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2020Q4,2736968.0,4.995899089206501
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2021Q1,2778446.0,5.757531350095246
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2021Q2,2814681.0,5.051163662136582
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2021Q3,2864145.0,5.794113801222034
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2021Q4,2913790.0,6.460506662847365
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2022Q1,2996816.0,7.859429335679002
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2022Q2,3074975.0,9.247726474154616
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2022Q3,3150404.0,9.99457080559818
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2022Q4,3235400.0,11.037514714512708
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2023Q1,3291001.0,9.816585335903172
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2023Q2,3336190.0,8.494865811917162
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2023Q3,3408461.0,8.191235155872079
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2023Q4,3457497.0,6.864591704271494
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2024Q1,3516011.0,6.837129493427674
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2024Q2,3577126.0,7.2218908395505155
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2024Q3,3625430.0,6.365600193166365
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2024Q4,3677716.0,6.369318614014707
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2025Q1,3750275.0,6.662777789944352
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2025Q2,3797789.0,6.168723159318401
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2025Q3,3832389.0,5.708536642549977
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2025Q4,3875421.0,5.375754952258416
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2026Q1,3910355.0,4.268486977621633
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2026Q2,3959231.0,4.250947064199728
+Utilities,UTILITIES,"BEA PCE Housing & Utilities (nominal, SAAR)",primary,BEA:T20305-Q:pce_housing_utilities,"BEA NIPA T20305-Q, Linie 15",USD million SAAR,2026Q3,4014798.0,4.7596681860844425
+Utilities,UTILITIES,US GDP from Utilities (BEA via TE),supplement,united-states/gdp-from-utilities,"TradingEconomics (BEA), via Macrodata",USD Billion,2023Q3,358.4,
+Utilities,UTILITIES,US GDP from Utilities (BEA via TE),supplement,united-states/gdp-from-utilities,"TradingEconomics (BEA), via Macrodata",USD Billion,2023Q4,371.9,
+Utilities,UTILITIES,US GDP from Utilities (BEA via TE),supplement,united-states/gdp-from-utilities,"TradingEconomics (BEA), via Macrodata",USD Billion,2024Q1,368.6,
+Utilities,UTILITIES,US GDP from Utilities (BEA via TE),supplement,united-states/gdp-from-utilities,"TradingEconomics (BEA), via Macrodata",USD Billion,2024Q2,376.0,
+Utilities,UTILITIES,US GDP from Utilities (BEA via TE),supplement,united-states/gdp-from-utilities,"TradingEconomics (BEA), via Macrodata",USD Billion,2024Q3,371.2,3.571428571428581
+Utilities,UTILITIES,US GDP from Utilities (BEA via TE),supplement,united-states/gdp-from-utilities,"TradingEconomics (BEA), via Macrodata",USD Billion,2024Q4,382.4,2.82333960742136
+Utilities,UTILITIES,US GDP from Utilities (BEA via TE),supplement,united-states/gdp-from-utilities,"TradingEconomics (BEA), via Macrodata",USD Billion,2025Q1,381.7,3.5539880629408493
+Utilities,UTILITIES,US GDP from Utilities (BEA via TE),supplement,united-states/gdp-from-utilities,"TradingEconomics (BEA), via Macrodata",USD Billion,2025Q2,373.6,-0.6382978723404209
+Utilities,UTILITIES,US GDP from Utilities (BEA via TE),supplement,united-states/gdp-from-utilities,"TradingEconomics (BEA), via Macrodata",USD Billion,2025Q3,387.1,4.283405172413812
+Utilities,UTILITIES,US GDP from Utilities (BEA via TE),supplement,united-states/gdp-from-utilities,"TradingEconomics (BEA), via Macrodata",USD Billion,2025Q4,382.7,0.07845188284518745
+Utilities,UTILITIES,US GDP from Utilities (BEA via TE),supplement,united-states/gdp-from-utilities,"TradingEconomics (BEA), via Macrodata",USD Billion,2026Q1,388.2,1.7029080429656895
+Utilities,UTILITIES,US GDP from Utilities (BEA via TE),supplement,united-states/gdp-from-utilities,"TradingEconomics (BEA), via Macrodata",USD Billion,2026Q2,395.7,5.915417558886493
+Utilities,UTILITIES,US CPI Housing & Utilities,supplement,united-states/cpi-housing-utilities,"TradingEconomics (BLS), via Macrodata",points,2026Q1,353.791,
+Utilities,UTILITIES,US CPI Housing & Utilities,supplement,united-states/cpi-housing-utilities,"TradingEconomics (BLS), via Macrodata",points,2026Q2,358.30733333333336,
+Utilities,UTILITIES,US CPI Housing & Utilities,supplement,united-states/cpi-housing-utilities,"TradingEconomics (BLS), via Macrodata",points,2026Q3,360.391,
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1959Q1,14463.0,
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1959Q2,14727.0,
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1959Q3,14939.0,
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1959Q4,15196.0,
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1960Q1,15547.0,7.494987208739534
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1960Q2,16090.0,9.255109662524607
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1960Q3,15987.0,7.015195126849183
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1960Q4,16498.0,8.568044222163728
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1961Q1,16640.0,7.03029523380716
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1961Q2,17052.0,5.978868862647602
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1961Q3,17222.0,7.72502658409957
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1961Q4,17567.0,6.479573281609885
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1962Q1,18138.0,9.00240384615385
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1962Q2,18816.0,10.344827586206895
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1962Q3,19483.0,13.128556497503197
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1962Q4,20106.0,14.453236181476626
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1963Q1,20469.0,12.851472047634793
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1963Q2,20760.0,10.331632653061229
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1963Q3,21097.0,8.284145152183964
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1963Q4,21584.0,7.351039490699285
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1964Q1,22671.0,10.757731203283004
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1964Q2,23736.0,14.335260115606928
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1964Q3,24727.0,17.206237853723284
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1964Q4,25464.0,17.976278724981466
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1965Q1,26061.0,14.953023686648148
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1965Q2,26194.0,10.355578024941025
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1965Q3,25868.0,4.614389129291863
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1965Q4,26026.0,2.2070373861137194
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1966Q1,26731.0,2.5708913702467306
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1966Q2,28060.0,7.123768802015729
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1966Q3,29306.0,13.290552033400349
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1966Q4,30616.0,17.636209943902248
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1967Q1,31193.0,16.69222999513673
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1967Q2,31665.0,12.847469707769065
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1967Q3,32135.0,9.653313314679579
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1967Q4,32721.0,6.875489939900703
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1968Q1,34128.0,9.409162312057195
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1968Q2,35947.0,13.522816990367925
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1968Q3,37326.0,16.153726466469575
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1968Q4,38903.0,18.893065615354043
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1969Q1,40260.0,17.9676511954993
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1969Q2,41602.0,15.731493587782008
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1969Q3,42541.0,13.971494400685858
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1969Q4,43831.0,12.667403542143285
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1970Q1,45474.0,12.950819672131143
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1970Q2,46653.0,12.141243209461084
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1970Q3,48272.0,13.471709644813235
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1970Q4,50255.0,14.656293490908268
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1971Q1,51256.0,12.71495799797686
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1971Q2,52882.0,13.351767303281669
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1971Q3,54632.0,13.17533974146503
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1971Q4,56130.0,11.690379066759515
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1972Q1,57619.0,12.414156391446852
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1972Q2,59037.0,11.639121061987057
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1972Q3,60636.0,10.989896031629808
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1972Q4,62078.0,10.59682879030821
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1973Q1,64445.0,11.846786650236908
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1973Q2,66479.0,12.605654081338823
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1973Q3,68055.0,12.235305758955084
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1973Q4,69722.0,12.313541029027997
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1974Q1,71857.0,11.501280161377924
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1974Q2,74612.0,12.233938536981604
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1974Q3,77426.0,13.769745059143347
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1974Q4,80436.0,15.366742204756022
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1975Q1,84534.0,17.641983383664783
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1975Q2,87719.0,17.566879322361007
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1975Q3,89523.0,15.62395061090589
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1975Q4,94224.0,17.14157839773236
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1976Q1,97328.0,15.13473868502615
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1976Q2,100338.0,14.385708911410289
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1976Q3,103355.0,15.450778012354371
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1976Q4,106375.0,12.895865172355236
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1977Q1,109720.0,12.732204504356393
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1977Q2,114804.0,14.417269628655148
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1977Q3,117979.0,14.149291277635335
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1977Q4,120260.0,13.052878965922442
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1978Q1,125249.0,14.153299307327739
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1978Q2,129525.0,12.822723946900805
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1978Q3,132784.0,12.548843438239011
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1978Q4,137250.0,14.127723266256442
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1979Q1,141660.0,13.102699422749886
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1979Q2,146077.0,12.779000193012923
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1979Q3,151006.0,13.723038920351849
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1979Q4,156615.0,14.109289617486343
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1980Q1,162440.0,14.66892559649866
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1980Q2,165680.0,13.419634850113304
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1980Q3,174673.0,15.672887170046224
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1980Q4,183849.0,17.389138971362893
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1981Q1,191413.0,17.83612410736273
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1981Q2,199025.0,20.12614678899083
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1981Q3,206166.0,18.029689763157442
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1981Q4,211047.0,14.793662190166934
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1982Q1,215363.0,12.512211814244601
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1982Q2,221097.0,11.090064062303728
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1982Q3,228280.0,10.726307926622237
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1982Q4,235990.0,11.818694414040465
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1983Q1,243577.0,13.100671888857418
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1983Q2,250172.0,13.15033673003252
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1983Q3,256246.0,12.250744699491856
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1983Q4,262504.0,11.235221831433527
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1984Q1,269179.0,10.510844619976446
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1984Q2,273637.0,9.379546871752243
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1984Q3,278738.0,8.77750286833745
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1984Q4,284352.0,8.322920793587919
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1985Q1,290984.0,8.100557621508365
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1985Q2,297708.0,8.796690506035375
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1985Q3,306086.0,9.811364076659812
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1985Q4,314004.0,10.427920324105333
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1986Q1,320588.0,10.173755258021068
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1986Q2,325843.0,9.450535423972472
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1986Q3,332633.0,8.673052671471426
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1986Q4,341573.0,8.779824460834895
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1987Q1,350593.0,9.35936466742362
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1987Q2,360978.0,10.782800305668673
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1987Q3,371927.0,11.813019153240955
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1987Q4,380547.0,11.410152441791354
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1988Q1,392680.0,12.004518059402214
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1988Q2,404419.0,12.034251394821837
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1988Q3,416735.0,12.047525455264063
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1988Q4,426373.0,12.042139341526802
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1989Q1,437111.0,11.314811042069884
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1989Q2,444815.0,9.988650384873111
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1989Q3,454493.0,9.060434088809433
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1989Q4,468414.0,9.8601459285649
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1990Q1,483085.0,10.51769459016132
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1990Q2,499377.0,12.266223036543277
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1990Q3,515239.0,13.365662397440659
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1990Q4,527102.0,12.529087516598558
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1991Q1,536323.0,11.020420836912749
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1991Q2,548092.0,9.755154923034093
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1991Q3,561328.0,8.945169135100418
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1991Q4,577296.0,9.52263508770599
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1992Q1,593101.0,10.586530877847867
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1992Q2,607777.0,10.88959517745196
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1992Q3,620468.0,10.535729555625228
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1992Q4,629795.0,9.093948338460688
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1993Q1,638784.0,7.702398073852512
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1993Q2,644976.0,6.120501433914094
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1993Q3,652806.0,5.211872328629363
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1993Q4,658668.0,4.584507657253556
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1994Q1,667115.0,4.43514552650035
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1994Q2,675466.0,4.7273076827664795
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1994Q3,684684.0,4.883227176220806
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1994Q4,694578.0,5.451912040663887
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1995Q1,707806.0,6.099548053933734
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1995Q2,715579.0,5.938566856066774
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1995Q3,723568.0,5.679116205432
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1995Q4,732589.0,5.472531522737545
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1996Q1,736339.0,4.0311893371912655
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1996Q2,748011.0,4.532273864940128
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1996Q3,754784.0,4.314176414656257
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1996Q4,769130.0,4.987926381641006
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1997Q1,776345.0,5.433095354177908
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1997Q2,785383.0,4.996183211209471
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1997Q3,796490.0,5.525554330775417
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1997Q4,805573.0,4.73821070560243
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1998Q1,820165.0,5.644397787066313
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1998Q2,829312.0,5.593321984305755
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1998Q3,836746.0,5.054175193662203
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1998Q4,841957.0,4.516536676378191
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1999Q1,848878.0,3.500880920302629
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1999Q2,856132.0,3.234006019447455
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1999Q3,867806.0,3.711998623238122
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,1999Q4,881542.0,4.701546516033472
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2000Q1,893835.0,5.296049609013309
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2000Q2,910022.0,6.2945900865754245
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2000Q3,926690.0,6.78538751748663
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2000Q4,943151.0,6.98877648484133
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2001Q1,966199.0,8.095901368820858
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2001Q2,985030.0,8.242438094903193
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2001Q3,1006119.0,8.571258997075603
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2001Q4,1028908.0,9.092605531881958
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2002Q1,1052143.0,8.895061990335318
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2002Q2,1074640.0,9.097184857313989
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2002Q3,1094293.0,8.763774464054453
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2002Q4,1110412.0,7.92140793929097
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2003Q1,1126395.0,7.057215606623823
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2003Q2,1144689.0,6.518368942157382
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2003Q3,1163163.0,6.293561230858646
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2003Q4,1181950.0,6.442473604391874
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2004Q1,1201988.0,6.711056068253152
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2004Q2,1225984.0,7.101928995561235
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2004Q3,1252486.0,7.67931923556715
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2004Q4,1275036.0,7.875629256736749
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2005Q1,1291891.0,7.479525585945956
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2005Q2,1309461.0,6.808979562539141
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2005Q3,1333172.0,6.442068015131497
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2005Q4,1347609.0,5.691839289243594
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2006Q1,1362221.0,5.443957733276261
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2006Q2,1382372.0,5.568016153211119
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2006Q3,1401480.0,5.1237199701163805
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2006Q4,1421494.0,5.482673386716774
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2007Q1,1449312.0,6.393309162022898
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2007Q2,1464526.0,5.942973381984018
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2007Q3,1487965.0,6.170976396380978
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2007Q4,1511033.0,6.298936189670878
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2008Q1,1535344.0,5.9360579364553745
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2008Q2,1548081.0,5.705258902880517
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2008Q3,1562174.0,4.987281286858236
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2008Q4,1575785.0,4.285280334711428
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2009Q1,1600080.0,4.21638408070113
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2009Q2,1627520.0,5.131449840156943
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2009Q3,1647796.0,5.480951545730495
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2009Q4,1655552.0,5.062048439349276
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2010Q1,1663318.0,3.9521773911304514
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2010Q2,1687097.0,3.6606001769563523
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2010Q3,1718993.0,4.320741159706665
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2010Q4,1728828.0,4.426076619761865
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2011Q1,1741477.0,4.6989811930129965
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2011Q2,1753447.0,3.9327910606206995
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2011Q3,1755429.0,2.1196130525255263
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2011Q4,1778232.0,2.857658483087966
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2012Q1,1811171.0,4.002005194441272
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2012Q2,1814154.0,3.4621519783603283
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2012Q3,1823392.0,3.8715892240586136
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2012Q4,1836456.0,3.2742634256947456
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2013Q1,1839496.0,1.5639053407988435
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2013Q2,1854011.0,2.1970020185717365
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2013Q3,1866415.0,2.3595036064653074
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2013Q4,1895163.0,3.1967550543002377
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2014Q1,1885858.0,2.520364273692355
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2014Q2,1926332.0,3.90078591766716
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2014Q3,1967554.0,5.418891296951633
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2014Q4,2002097.0,5.642469803388939
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2015Q1,2024009.0,7.325631092054641
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2015Q2,2045927.0,6.208431360741562
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2015Q3,2082674.0,5.850919466505111
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2015Q4,2086449.0,4.21318247817164
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2016Q1,2127758.0,5.125915942073389
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2016Q2,2165388.0,5.838966883960173
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2016Q3,2165575.0,3.9805077510930653
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2016Q4,2199816.0,5.433490106875372
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2017Q1,2223334.0,4.491864206361806
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2017Q2,2222390.0,2.6324150683388003
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2017Q3,2254809.0,4.120568440252592
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2017Q4,2280690.0,3.6763983896834995
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2018Q1,2309488.0,3.8749913418316906
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2018Q2,2334007.0,5.022385809871355
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2018Q3,2369061.0,5.067036720183404
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2018Q4,2366402.0,3.7581609074446742
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2019Q1,2421242.0,4.83890801770781
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2019Q2,2454358.0,5.156411270403227
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2019Q3,2484698.0,4.881132229182783
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2019Q4,2529264.0,6.882262607959255
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2020Q1,2443287.0,0.9104831322106488
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2020Q2,2057665.0,-16.162801025767227
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2020Q3,2408132.0,-3.081501252868557
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2020Q4,2507575.0,-0.8575221882729522
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2021Q1,2534273.0,3.723917820542577
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2021Q2,2624258.0,27.53572617505764
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2021Q3,2680732.0,11.319977476317744
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2021Q4,2728844.0,8.824023209674682
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2022Q1,2754931.0,8.706954617754281
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2022Q2,2771705.0,5.618616767101403
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2022Q3,2839345.0,5.916779446807818
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2022Q4,2907037.0,6.529981193501722
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2023Q1,2982530.0,8.26151362774603
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2023Q2,3034799.0,9.492135707082827
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2023Q3,3079031.0,8.441594804435537
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2023Q4,3159378.0,8.680350473695375
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2024Q1,3244355.0,8.778620835331076
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2024Q2,3288215.0,8.350338852754335
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2024Q3,3358244.0,9.0682100959685
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2024Q4,3417834.0,8.180597573319815
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2025Q1,3464650.0,6.790101576430452
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2025Q2,3529833.0,7.347998838275482
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2025Q3,3614854.0,7.6411958154321225
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2025Q4,3666986.0,7.2897630487613
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2026Q1,3699899.0,6.789978785735928
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2026Q2,3790292.0,7.378791007959862
+Health Care,HEALTH_CARE,"BEA PCE Health Care (nominal, SAAR)",primary,BEA:T20305-Q:pce_health_care,"BEA NIPA T20305-Q, Linie 16",USD million SAAR,2026Q3,3825918.0,5.83879736221713
+Health Care,HEALTH_CARE,"US Health Care Payrolls (monthly change, Tsd.)",supplement,united-states/health-care-payrolls,"TradingEconomics (BLS), via Macrodata",Thousand,2017Q1,14.833333333333334,
+Health Care,HEALTH_CARE,"US Health Care Payrolls (monthly change, Tsd.)",supplement,united-states/health-care-payrolls,"TradingEconomics (BLS), via Macrodata",Thousand,2017Q2,26.03333333333333,
+Health Care,HEALTH_CARE,"US Health Care Payrolls (monthly change, Tsd.)",supplement,united-states/health-care-payrolls,"TradingEconomics (BLS), via Macrodata",Thousand,2017Q3,25.333333333333332,
+Health Care,HEALTH_CARE,"US Health Care Payrolls (monthly change, Tsd.)",supplement,united-states/health-care-payrolls,"TradingEconomics (BLS), via Macrodata",Thousand,2017Q4,17.666666666666668,
+Health Care,HEALTH_CARE,"US Health Care Payrolls (monthly change, Tsd.)",supplement,united-states/health-care-payrolls,"TradingEconomics (BLS), via Macrodata",Thousand,2018Q1,22.333333333333332,50.56179775280898
+Health Care,HEALTH_CARE,"US Health Care Payrolls (monthly change, Tsd.)",supplement,united-states/health-care-payrolls,"TradingEconomics (BLS), via Macrodata",Thousand,2018Q2,16.96666666666667,-34.827144686299604
+Health Care,HEALTH_CARE,"US Health Care Payrolls (monthly change, Tsd.)",supplement,united-states/health-care-payrolls,"TradingEconomics (BLS), via Macrodata",Thousand,2018Q3,15.200000000000001,-39.99999999999999
+Health Care,HEALTH_CARE,"US Health Care Payrolls (monthly change, Tsd.)",supplement,united-states/health-care-payrolls,"TradingEconomics (BLS), via Macrodata",Thousand,2018Q4,29.766666666666666,68.49056603773582
+Health Care,HEALTH_CARE,"US Health Care Payrolls (monthly change, Tsd.)",supplement,united-states/health-care-payrolls,"TradingEconomics (BLS), via Macrodata",Thousand,2019Q1,29.566666666666666,32.388059701492544
+Health Care,HEALTH_CARE,"US Health Care Payrolls (monthly change, Tsd.)",supplement,united-states/health-care-payrolls,"TradingEconomics (BLS), via Macrodata",Thousand,2019Q2,25.733333333333334,51.669941060903724
+Health Care,HEALTH_CARE,"US Health Care Payrolls (monthly change, Tsd.)",supplement,united-states/health-care-payrolls,"TradingEconomics (BLS), via Macrodata",Thousand,2019Q3,30.399999999999995,99.99999999999996
+Health Care,HEALTH_CARE,"US Health Care Payrolls (monthly change, Tsd.)",supplement,united-states/health-care-payrolls,"TradingEconomics (BLS), via Macrodata",Thousand,2019Q4,25.8,-13.325867861142216
+Health Care,HEALTH_CARE,"US Health Care Payrolls (monthly change, Tsd.)",supplement,united-states/health-care-payrolls,"TradingEconomics (BLS), via Macrodata",Thousand,2020Q1,-8.633333333333331,-129.19954904171362
+Health Care,HEALTH_CARE,"US Health Care Payrolls (monthly change, Tsd.)",supplement,united-states/health-care-payrolls,"TradingEconomics (BLS), via Macrodata",Thousand,2020Q2,-272.63333333333327,-1159.4559585492225
+Health Care,HEALTH_CARE,"US Health Care Payrolls (monthly change, Tsd.)",supplement,united-states/health-care-payrolls,"TradingEconomics (BLS), via Macrodata",Thousand,2020Q3,90.5,197.6973684210527
+Health Care,HEALTH_CARE,"US Health Care Payrolls (monthly change, Tsd.)",supplement,united-states/health-care-payrolls,"TradingEconomics (BLS), via Macrodata",Thousand,2020Q4,49.06666666666666,90.18087855297156
+Health Care,HEALTH_CARE,"US Health Care Payrolls (monthly change, Tsd.)",supplement,united-states/health-care-payrolls,"TradingEconomics (BLS), via Macrodata",Thousand,2021Q1,2.2333333333333343,-125.86872586872589
+Health Care,HEALTH_CARE,"US Health Care Payrolls (monthly change, Tsd.)",supplement,united-states/health-care-payrolls,"TradingEconomics (BLS), via Macrodata",Thousand,2021Q2,0.0,-100.0
+Health Care,HEALTH_CARE,"US Health Care Payrolls (monthly change, Tsd.)",supplement,united-states/health-care-payrolls,"TradingEconomics (BLS), via Macrodata",Thousand,2021Q3,-9.1,-110.05524861878453
+Health Care,HEALTH_CARE,"US Health Care Payrolls (monthly change, Tsd.)",supplement,united-states/health-care-payrolls,"TradingEconomics (BLS), via Macrodata",Thousand,2021Q4,18.966666666666665,-61.34510869565217
+Health Care,HEALTH_CARE,"US Health Care Payrolls (monthly change, Tsd.)",supplement,united-states/health-care-payrolls,"TradingEconomics (BLS), via Macrodata",Thousand,2022Q1,29.266666666666666,1210.4477611940292
+Health Care,HEALTH_CARE,"US Health Care Payrolls (monthly change, Tsd.)",supplement,united-states/health-care-payrolls,"TradingEconomics (BLS), via Macrodata",Thousand,2022Q2,45.800000000000004,
+Health Care,HEALTH_CARE,"US Health Care Payrolls (monthly change, Tsd.)",supplement,united-states/health-care-payrolls,"TradingEconomics (BLS), via Macrodata",Thousand,2022Q3,59.23333333333333,-750.9157509157509
+Health Care,HEALTH_CARE,"US Health Care Payrolls (monthly change, Tsd.)",supplement,united-states/health-care-payrolls,"TradingEconomics (BLS), via Macrodata",Thousand,2022Q4,56.0,195.25483304042183
+Health Care,HEALTH_CARE,"US Health Care Payrolls (monthly change, Tsd.)",supplement,united-states/health-care-payrolls,"TradingEconomics (BLS), via Macrodata",Thousand,2023Q1,46.6,59.225512528473814
+Health Care,HEALTH_CARE,"US Health Care Payrolls (monthly change, Tsd.)",supplement,united-states/health-care-payrolls,"TradingEconomics (BLS), via Macrodata",Thousand,2023Q2,51.199999999999996,11.79039301310041
+Health Care,HEALTH_CARE,"US Health Care Payrolls (monthly change, Tsd.)",supplement,united-states/health-care-payrolls,"TradingEconomics (BLS), via Macrodata",Thousand,2023Q3,67.16666666666667,13.393359594822751
+Health Care,HEALTH_CARE,"US Health Care Payrolls (monthly change, Tsd.)",supplement,united-states/health-care-payrolls,"TradingEconomics (BLS), via Macrodata",Thousand,2023Q4,59.0,5.35714285714286
+Health Care,HEALTH_CARE,"US Health Care Payrolls (monthly change, Tsd.)",supplement,united-states/health-care-payrolls,"TradingEconomics (BLS), via Macrodata",Thousand,2024Q1,65.23333333333333,39.9856938483548
+Health Care,HEALTH_CARE,"US Health Care Payrolls (monthly change, Tsd.)",supplement,united-states/health-care-payrolls,"TradingEconomics (BLS), via Macrodata",Thousand,2024Q2,51.06666666666666,-0.26041666666666297
+Health Care,HEALTH_CARE,"US Health Care Payrolls (monthly change, Tsd.)",supplement,united-states/health-care-payrolls,"TradingEconomics (BLS), via Macrodata",Thousand,2024Q3,40.699999999999996,-39.40446650124071
+Health Care,HEALTH_CARE,"US Health Care Payrolls (monthly change, Tsd.)",supplement,united-states/health-care-payrolls,"TradingEconomics (BLS), via Macrodata",Thousand,2024Q4,53.833333333333336,-8.757062146892647
+Health Care,HEALTH_CARE,"US Health Care Payrolls (monthly change, Tsd.)",supplement,united-states/health-care-payrolls,"TradingEconomics (BLS), via Macrodata",Thousand,2025Q1,40.0,-38.68165559529893
+Health Care,HEALTH_CARE,"US Health Care Payrolls (monthly change, Tsd.)",supplement,united-states/health-care-payrolls,"TradingEconomics (BLS), via Macrodata",Thousand,2025Q2,12.199999999999998,-76.10966057441253
+Health Care,HEALTH_CARE,"US Health Care Payrolls (monthly change, Tsd.)",supplement,united-states/health-care-payrolls,"TradingEconomics (BLS), via Macrodata",Thousand,2025Q3,39.03333333333333,-4.095004095004084
+Health Care,HEALTH_CARE,"US Health Care Payrolls (monthly change, Tsd.)",supplement,united-states/health-care-payrolls,"TradingEconomics (BLS), via Macrodata",Thousand,2025Q4,37.833333333333336,-29.721362229102166
+Health Care,HEALTH_CARE,"US Health Care Payrolls (monthly change, Tsd.)",supplement,united-states/health-care-payrolls,"TradingEconomics (BLS), via Macrodata",Thousand,2026Q1,38.6,-3.499999999999992
+Health Care,HEALTH_CARE,"US Health Care Payrolls (monthly change, Tsd.)",supplement,united-states/health-care-payrolls,"TradingEconomics (BLS), via Macrodata",Thousand,2026Q2,27.833333333333332,128.14207650273227
+Health Care,HEALTH_CARE,"US Health Care Payrolls (monthly change, Tsd.)",supplement,united-states/health-care-payrolls,"TradingEconomics (BLS), via Macrodata",Thousand,2026Q3,15.0,-61.571306575576436

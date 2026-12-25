@@ -1,0 +1,23 @@
+{
+  "n_changed": 52,
+  "weight_changed_pct": 4.139206395456158,
+  "baseline_betas": {
+    "CONSUMER_PCE": 0.717369073739144,
+    "B2B_TECH_IP": 1.3212184357007095,
+    "INDUSTRIALS_GFCF": 0.9505352827039424
+  },
+  "variant_betas": {
+    "CONSUMER_PCE": 0.717369073739144,
+    "B2B_TECH_IP": 1.3716515987137352,
+    "INDUSTRIALS_GFCF": 0.9574044833477148
+  },
+  "baseline_weighted_delta_5y_pp": 22.94848556907197,
+  "variant_weighted_delta_5y_pp": 22.99930197729007,
+  "change_5y_pp": 0.05081640821810174,
+  "baseline_weighted_delta_10y_pp": 8.00328244543832,
+  "variant_weighted_delta_10y_pp": 8.05409885365643,
+  "change_10y_pp": 0.050816408218110065,
+  "variant_weighted_forecast_5y_pct": 9.40571119328296,
+  "variant_weighted_implied_5y_pct": 32.405013170573035,
+  "variant_weighted_implied_10y_pct": 17.45981004693939
+}

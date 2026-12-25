@@ -1,0 +1,58 @@
+{
+  "sp500": {
+    "n_changed": 52,
+    "weight_changed_pct": 4.139206395456158,
+    "baseline_betas": {
+      "CONSUMER_PCE": 0.717369073739144,
+      "B2B_TECH_IP": 1.3212184357007095,
+      "INDUSTRIALS_GFCF": 0.9505352827039424
+    },
+    "variant_betas": {
+      "CONSUMER_PCE": 0.717369073739144,
+      "B2B_TECH_IP": 1.3716515987137352,
+      "INDUSTRIALS_GFCF": 0.9574044833477148
+    },
+    "baseline_weighted_delta_5y_pp": 22.94848556907197,
+    "variant_weighted_delta_5y_pp": 22.99930197729007,
+    "change_5y_pp": 0.05081640821810174,
+    "baseline_weighted_delta_10y_pp": 8.00328244543832,
+    "variant_weighted_delta_10y_pp": 8.05409885365643,
+    "change_10y_pp": 0.050816408218110065,
+    "variant_weighted_forecast_5y_pct": 9.40571119328296,
+    "variant_weighted_implied_5y_pct": 32.405013170573035,
+    "variant_weighted_implied_10y_pct": 17.45981004693939
+  },
+  "russell2000": {
+    "group": "Russell 2000 (TV-expanded + AI fallback)",
+    "n_changed": 129,
+    "weight_changed_pct": 4.1,
+    "n_companies": 1838,
+    "weight_pct": 94.74000000000001,
+    "baseline_weighted_delta_5y_pp": 22.291766395503483,
+    "variant_weighted_delta_5y_pp": 22.28970689523109,
+    "change_5y_pp": -0.002059500272388881,
+    "baseline_weighted_delta_10y_pp": 7.99660697308423,
+    "variant_weighted_delta_10y_pp": 7.9945474881168845,
+    "change_10y_pp": -0.0020594849673455373,
+    "variant_weighted_forecast_5y_pct": 6.4893798586215565,
+    "variant_weighted_implied_5y_pct": 28.779086753852646,
+    "variant_weighted_implied_10y_pct": 14.48392734673844
+  },
+  "msci_world": {
+    "method": "Index-Geändertes Geo-Delta aus vorhandenen Block-/FX-Daten; Business-Gewichte der 24 Legacy-Titel durch KI-Vektoren ersetzt",
+    "validation_max_abs_old_forecast_diff": 2.3592239273284576e-16,
+    "n_solved": 1207,
+    "weight_solved_pct": 99.86301777736405,
+    "baseline_geo_forecast_5y_pct": 7.600503809787627,
+    "variant_geo_forecast_5y_pct": 7.601166082256413,
+    "baseline_geo_delta_5y_pp": 20.420793612407724,
+    "variant_geo_delta_5y_pp": 20.42013133993894,
+    "change_5y_pp": -0.0006622724687821435,
+    "baseline_geo_forecast_10y_pct": 7.049677114846153,
+    "variant_geo_forecast_10y_pct": 7.050005664673028,
+    "baseline_geo_delta_10y_pp": 7.920766585148284,
+    "variant_geo_delta_10y_pp": 7.920438035321414,
+    "change_10y_pp": -0.0003285498268695841,
+    "n_changed_titles": 24
+  }
+}

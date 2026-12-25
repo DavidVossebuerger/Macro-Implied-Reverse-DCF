@@ -1,0 +1,79 @@
+﻿metric,value,unit,note
+n_positions,1213,count,MSCI-World-Aktienpositionen laut XLS (17.12.2026)
+n_solved_5y,1207,count,Titel mit Implied und Prognose (5J)
+n_solved_10y,1207,count,Titel mit Implied und Prognose (10J)
+weight_solved_5y_pct,99.86301777736405,%,Abdeckung nach MSCI-Gewicht (normalisiert auf 100 % Aktien)
+weight_solved_10y_pct,99.86301777736405,%,Abdeckung nach MSCI-Gewicht
+index_implied_5y,0.2802129742219535,%,Gewichteter Implied-CAGR über gelöste Titel
+index_forecast_5y,0.07757766660558753,%,Gewichtete Prognose über gelöste Titel
+index_gap_5y_pp,20.2635307616366,pp,Implied minus Prognose (5J)
+index_implied_10y,0.14970443699994443,%,Gewichteter Implied-CAGR über gelöste Titel
+index_forecast_10y,0.07593681333626852,%,Gewichtete Prognose über gelöste Titel
+index_gap_10y_pp,7.376762366367591,pp,Implied minus Prognose (10J)
+index_forecast_open_5y,0.07990588380896012,%,Open-Economy-Variante (Exportgewicht/Welt-BIP)
+index_forecast_open_10y,0.0778493974094286,%,Open-Economy-Variante
+index_gap_open_5y_pp,20.03070904129934,pp,Implied minus Open-Economy-Prognose (5J)
+index_gap_open_10y_pp,7.185503959051583,pp,Implied minus Open-Economy-Prognose (10J)
+index_forecast_sector_5y,0.07744695170723152,%,"Vergleich: alte GICS-Sektor-Körbe (Nicht-S&P), S&P unverändert"
+index_forecast_sector_10y,0.07594558112694069,%,"Vergleich: alte GICS-Sektor-Körbe (Nicht-S&P), S&P unverändert"
+index_gap_sector_5y_pp,20.276602251472198,pp,Implied minus Sektor-Korb-Prognose (5J)
+index_gap_sector_10y_pp,7.375885587300374,pp,Implied minus Sektor-Korb-Prognose (10J)
+n_nonsp_ai_changed_bridge,156,count,"Nicht-S&P-Titel, deren primärer AI-Brücken-Korb vom alten GICS-Korb abweicht"
+weight_nonsp_ai_changed_bridge_pct,4.796096128242477,%,MSCI-Gewicht der geänderten Nicht-S&P-Titel
+ai_method_company_api_n,777,count,AI-Klassifikationsmethode
+ai_method_sp500_segments_api_reuse_n,389,count,AI-Klassifikationsmethode
+ai_method_sp500_gics_fallback_reuse_n,47,count,AI-Klassifikationsmethode
+sum_contributions_5y_pp,20.235773326814794,pp,Summe Gewicht×Delta (Basis 100 % MSCI-World-Aktien)
+sum_contributions_10y_pp,7.36665751331957,pp,Summe Gewicht×Delta
+n_sp500_titles,436,count,S&P-500-Reuse
+weight_sp500_pct,71.2525550880808,%,MSCI-Gewicht der S&P-500-Titel
+n_nonsp_titles,777,count,Hybridmodell Ex-US/Nicht-S&P
+weight_nonsp_pct,28.747444911919132,%,MSCI-Gewicht der Nicht-S&P-Titel
+region_usa_implied_5y,0.33425977081797786,%,
+region_usa_forecast_5y,0.09283056541958244,%,
+region_usa_gap_5y_pp,24.14292053983954,pp,
+region_usa_gap_10y_pp,8.492134223310554,pp,
+region_exusa_implied_5y,0.1322395466367312,%,
+region_exusa_forecast_5y,0.03581712092537551,%,
+region_exusa_gap_5y_pp,9.64224257113557,pp,
+region_exusa_gap_10y_pp,4.323012521810006,pp,
+region_usa_gap_share_5y_pct,87.26971747382595,%,Anteil an Summe Beitrag
+region_usa_gap_share_10y_pct,84.32181411017451,%,Anteil an Summe Beitrag
+region_exusa_gap_share_5y_pct,12.730282526174058,%,Anteil an Summe Beitrag
+region_exusa_gap_share_10y_pct,15.678185889825464,%,Anteil an Summe Beitrag
+top10_us_megacap_weight_share_pct,25.99592178040606,%,MSCI-Gewicht der 10 größten US-Titel
+top10_us_megacap_contribution_5y_pp,8.260672381976965,pp,Beitrag der 10 größten US-Titel zum Gap (5J)
+top10_us_megacap_contribution_10y_pp,2.669804377479945,pp,Beitrag der 10 größten US-Titel zum Gap (10J)
+top10_us_megacap_gap_share_5y_pct,40.82212351642917,%,Prüfgröße >= 50 %?
+top10_us_megacap_gap_share_10y_pct,36.2417334137321,%,Prüfgröße >= 50 %?
+top10_by_contribution_share_5y_pct,46.53314768823831,%,Top-10 nach absolutem 5J-Beitrag
+top10_by_contribution_share_10y_pct,46.79633955083443,%,Top-10 nach absolutem 10J-Beitrag
+top10_us_megacap_ge_50pct_flag_5y,False,bool,Top-10-US-Mega-Caps erklären >=50% des Gaps (5J)
+top10_us_megacap_ge_50pct_flag_10y,False,bool,Top-10-US-Mega-Caps erklären >=50% des Gaps (10J)
+terminal_growth,0.025,%,"Perpetuity Growth, Mid-Year-Discounting"
+erp,0.06,%,Annahme
+beta,1.0,x,Annahme
+model_FCFF/EV (bestehend)_n,326,count,
+model_FCFF/EV (bestehend)_weight_pct,59.36910175553302,%,
+model_FCFF/EV (bestehend)_implied_10y,0.18337944245833532,%,
+model_FCFF/EV (bestehend)_delta_10y_pp,8.39256876699091,pp,
+model_FCFF/EV_n,549,count,
+model_FCFF/EV_weight_pct,19.00179538333504,%,
+model_FCFF/EV_implied_10y,0.07203613672984123,%,
+model_FCFF/EV_delta_10y_pp,4.12297255797723,pp,
+model_FCFE/Ke (Financials)_n,162,count,
+model_FCFE/Ke (Financials)_weight_pct,10.659203038751224,%,
+model_FCFE/Ke (Financials)_implied_10y,0.051854806690672196,%,
+model_FCFE/Ke (Financials)_delta_10y_pp,-1.1317396122416272,pp,
+model_Shareholder Yield/DDM (Financials)_n,87,count,
+model_Shareholder Yield/DDM (Financials)_weight_pct,6.222971817849271,%,
+model_Shareholder Yield/DDM (Financials)_implied_10y,0.15842433635527556,%,
+model_Shareholder Yield/DDM (Financials)_delta_10y_pp,11.509486527494586,pp,
+model_Target-Margin FCFF/EV_n,88,count,
+model_Target-Margin FCFF/EV_weight_pct,4.746253691420796,%,
+model_Target-Margin FCFF/EV_implied_10y,0.24719367073876264,%,
+model_Target-Margin FCFF/EV_delta_10y_pp,21.451998778882352,pp,
+model_Keine Daten_n,1,count,
+model_Keine Daten_weight_pct,0.0006743131105845,%,
+model_Keine Daten_implied_10y,,%,
+model_Keine Daten_delta_10y_pp,,pp,

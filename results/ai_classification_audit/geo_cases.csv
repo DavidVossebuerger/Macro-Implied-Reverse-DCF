@@ -1,0 +1,5 @@
+source,n_geo_in_sample,geo_correct,geo_borderline,geo_clear_error
+sp500,1,0,0,1
+russell2000,3,1,1,1
+msci_world_tv,2,2,0,0
+all,6,3,1,2

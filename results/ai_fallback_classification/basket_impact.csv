@@ -1,0 +1,13 @@
+source,basket,baseline_pct,ai_pct,diff_pp
+sp500,w_consumer_pce,34.53,34.642,0.112
+sp500,w_b2b_tech,27.965,28.047,0.082
+sp500,w_industrials_gfcf,13.734,13.563,-0.171
+sp500,w_other,23.772,23.749,-0.023
+russell2000,w_consumer_pce,15.103,16.499,1.396
+russell2000,w_b2b_tech,12.482,13.081,0.599
+russell2000,w_industrials_gfcf,23.305,22.265,-1.04
+russell2000,w_other,49.109,48.155,-0.954
+msci_world_legacy,w_consumer_pce,29.863,29.878,0.015
+msci_world_legacy,w_b2b_tech,23.586,23.623,0.036
+msci_world_legacy,w_industrials_gfcf,17.922,17.877,-0.045
+msci_world_legacy,w_other,28.628,28.622,-0.007

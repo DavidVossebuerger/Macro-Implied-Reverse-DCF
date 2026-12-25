@@ -1,0 +1,47 @@
+{
+  "as_of": "2026-12-20",
+  "tv_business_tickers_available": 1858,
+  "tv_business_usable_companies": 1840,
+  "tv_business_usable_weight_pct": 94.4,
+  "before": {
+    "n_positions": 1978,
+    "n_segment_based": 458,
+    "weight_segment_based_pct": 42.99,
+    "weight_segment_based_share_pct": 43.3,
+    "n_gics_fallback": 1520,
+    "weight_gics_fallback_pct": 56.26
+  },
+  "after": {
+    "n_positions": 1978,
+    "n_segment_based": 1849,
+    "weight_segment_based_pct": 95.15,
+    "weight_segment_based_share_pct": 95.9,
+    "n_gics_fallback": 129,
+    "weight_gics_fallback_pct": 4.1
+  },
+  "by_source": [
+    {
+      "source": "gics_fallback",
+      "n": 129,
+      "weight_pct": 4.1,
+      "n_tv_usable_but_unused": 0
+    },
+    {
+      "source": "tradingview_business",
+      "n": 1391,
+      "weight_pct": 52.16,
+      "n_tv_usable_but_unused": 0
+    },
+    {
+      "source": "workbook_segments_api",
+      "n": 458,
+      "weight_pct": 42.99,
+      "n_tv_usable_but_unused": 0
+    }
+  ],
+  "business_label_sector_pairs": 3447,
+  "api_pairs_classified": 3447,
+  "api_calls_this_run": 0,
+  "api_cache_entries_own": 3447,
+  "api_errors": 0
+}

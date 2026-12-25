@@ -1,0 +1,66 @@
+symbol,exchange,ticker,name,price,currency,country,market_cap_basic,sector,type,tradingview_url
+NASDAQ:AAPL,NASDAQ,AAPL,Apple Inc.,341.06,USD,United States,4963321441715,Electronic Technology,stock,https://www.tradingview.com/symbols/NASDAQ-AAPL/
+NASDAQ:GOOGL,NASDAQ,GOOGL,Alphabet Inc.,287.33,USD,United States,3522136889191,Technology Services,stock,https://www.tradingview.com/symbols/NASDAQ-GOOGL/
+NASDAQ:MSFT,NASDAQ,MSFT,Microsoft Corporation,455.865,USD,United States,3407954869901,Technology Services,stock,https://www.tradingview.com/symbols/NASDAQ-MSFT/
+NASDAQ:NVDA,NASDAQ,NVDA,NVIDIA Corporation,135.6,USD,United States,3238319824219,Electronic Technology,stock,https://www.tradingview.com/symbols/NASDAQ-NVDA/
+NASDAQ:AMZN,NASDAQ,AMZN,"Amazon.com, Inc.",270.43,USD,United States,2950148212216,Retail Trade,stock,https://www.tradingview.com/symbols/NASDAQ-AMZN/
+NASDAQ:WMT,NASDAQ,WMT,Walmart Inc.,123.245,USD,United States,973496747545,Retail Trade,stock,https://www.tradingview.com/symbols/NASDAQ-WMT/
+NYSE:JPM,NYSE,JPM,JP Morgan Chase & Co.,307.4125,USD,United States,816599957886,Finance,stock,https://www.tradingview.com/symbols/NYSE-JPM/
+NYSE:V,NYSE,V,Visa Inc.,441.05,USD,United States,812898341777,Finance,stock,https://www.tradingview.com/symbols/NYSE-V/
+NYSE:JNJ,NYSE,JNJ,Johnson & Johnson,255.33,USD,United States,612467882814,Health Technology,stock,https://www.tradingview.com/symbols/NYSE-JNJ/
+NASDAQ:CSCO,NASDAQ,CSCO,"Cisco Systems, Inc.",131.59,USD,United States,514962570144,Electronic Technology,stock,https://www.tradingview.com/symbols/NASDAQ-CSCO/
+NYSE:CVX,NYSE,CVX,Chevron Corporation,208.21,USD,United States,409377658296,Energy Minerals,stock,https://www.tradingview.com/symbols/NYSE-CVX/
+NYSE:PG,NYSE,PG,Procter & Gamble Company (The),175.27,USD,United States,403155216010,Consumer Non-Durables,stock,https://www.tradingview.com/symbols/NYSE-PG/
+NYSE:KO,NYSE,KO,Coca-Cola Company (The),93.73,USD,United States,401281445374,Consumer Non-Durables,stock,https://www.tradingview.com/symbols/NYSE-KO/
+NYSE:MRK,NYSE,MRK,"Merck & Company, Inc.",137.4813,USD,United States,335741838277,Health Technology,stock,https://www.tradingview.com/symbols/NYSE-MRK/
+NYSE:HD,NYSE,HD,"Home Depot, Inc. (The)",330.415,USD,United States,329730294602,Retail Trade,stock,https://www.tradingview.com/symbols/NYSE-HD/
+NYSE:UNH,NYSE,UNH,UnitedHealth Group Incorporated,347.645,USD,United States,308330338916,Health Services,stock,https://www.tradingview.com/symbols/NYSE-UNH/
+NYSE:IBM,NYSE,IBM,International Business Machines Corporation,279.385,USD,United States,265352121830.00003,Technology Services,stock,https://www.tradingview.com/symbols/NYSE-IBM/
+NYSE:CAT,NYSE,CAT,"Caterpillar, Inc.",574.125,USD,United States,262805491227.00003,Producer Manufacturing,stock,https://www.tradingview.com/symbols/NYSE-CAT/
+NASDAQ:AMGN,NASDAQ,AMGN,Amgen Inc.,471.205,USD,United States,252584028962,Health Technology,stock,https://www.tradingview.com/symbols/NASDAQ-AMGN/
+NYSE:GS,NYSE,GS,"Goldman Sachs Group, Inc. (The)",806.01,USD,United States,234058904248,Finance,stock,https://www.tradingview.com/symbols/NYSE-GS/
+NYSE:DIS,NYSE,DIS,Walt Disney Company (The),134.8799,USD,United States,225716109552,Consumer Services,stock,https://www.tradingview.com/symbols/NYSE-DIS/
+NYSE:AXP,NYSE,AXP,American Express Company,300.665,USD,United States,201360066396,Finance,stock,https://www.tradingview.com/symbols/NYSE-AXP/
+NYSE:MCD,NYSE,MCD,McDonald's Corporation,285.16,USD,United States,200379344996,Consumer Services,stock,https://www.tradingview.com/symbols/NYSE-MCD/
+NYSE:NEE,NYSE,NEE,"NextEra Energy, Inc.",83.37,USD,United States,174160284537,Utilities,stock,https://www.tradingview.com/symbols/NYSE-NEE/
+NYSE:UNP,NYSE,UNP,Union Pacific Corporation,288.01,USD,United States,169230635946,Transportation,stock,https://www.tradingview.com/symbols/NYSE-UNP/
+NYSE:BA,NYSE,BA,Boeing Company (The),160.81,USD,United States,127600294523,Electronic Technology,stock,https://www.tradingview.com/symbols/NYSE-BA/
+NYSE:UBER,NYSE,UBER,"Uber Technologies, Inc.",61.005,USD,United States,124392426764,Transportation,stock,https://www.tradingview.com/symbols/NYSE-UBER/
+NYSE:CRM,NYSE,CRM,"Salesforce, Inc.",153.345,USD,United States,123133241943,Technology Services,stock,https://www.tradingview.com/symbols/NYSE-CRM/
+NYSE:SO,NYSE,SO,Southern Company (The),93.13,USD,United States,108055059299,Utilities,stock,https://www.tradingview.com/symbols/NYSE-SO/
+NYSE:DUK,NYSE,DUK,Duke Energy Corporation (Holding Company),127.42,USD,United States,98929388610,Utilities,stock,https://www.tradingview.com/symbols/NYSE-DUK/
+NYSE:UPS,NYSE,UPS,"United Parcel Service, Inc.",113.37,USD,United States,96377814930,Transportation,stock,https://www.tradingview.com/symbols/NYSE-UPS/
+NYSE:MMM,NYSE,MMM,3M Company,184.31,USD,United States,95517461067,Producer Manufacturing,stock,https://www.tradingview.com/symbols/NYSE-MMM/
+NASDAQ:CSX,NASDAQ,CSX,CSX Corporation,48.77,USD,United States,89331074763,Transportation,stock,https://www.tradingview.com/symbols/NASDAQ-CSX/
+NYSE:SHW,NYSE,SHW,Sherwin-Williams Company (The),342.89,USD,United States,82410522531,Process Industries,stock,https://www.tradingview.com/symbols/NYSE-SHW/
+NYSE:TRV,NYSE,TRV,"The Travelers Companies, Inc.",383.75,USD,United States,78646110385,Finance,stock,https://www.tradingview.com/symbols/NYSE-TRV/
+NYSE:NSC,NYSE,NSC,Norfolk Southern Corporation,327.93,USD,United States,72829711414,Transportation,stock,https://www.tradingview.com/symbols/NYSE-NSC/
+NASDAQ:HON,NASDAQ,HON,Honeywell International Inc.,228.865,USD,United States,72710010827,Producer Manufacturing,stock,https://www.tradingview.com/symbols/NASDAQ-HON/
+NYSE:FDX,NYSE,FDX,FedEx Corporation,307.03,USD,United States,71571324647,Transportation,stock,https://www.tradingview.com/symbols/NYSE-FDX/
+NASDAQ:AEP,NASDAQ,AEP,"American Electric Power Company, Inc.",124.73,USD,United States,67962326941.00001,Utilities,stock,https://www.tradingview.com/symbols/NASDAQ-AEP/
+NYSE:D,NYSE,D,"Dominion Energy, Inc.",66.52,USD,United States,58209680798,Utilities,stock,https://www.tradingview.com/symbols/NYSE-D/
+NYSE:DAL,NYSE,DAL,"Delta Air Lines, Inc.",83.07,USD,United States,54139608173,Transportation,stock,https://www.tradingview.com/symbols/NYSE-DAL/
+NYSE:SRE,NYSE,SRE,DBA Sempra,78.99,USD,United States,51481579949,Utilities,stock,https://www.tradingview.com/symbols/NYSE-SRE/
+NASDAQ:XEL,NASDAQ,XEL,Xcel Energy Inc.,79.06,USD,United States,50663150588,Utilities,stock,https://www.tradingview.com/symbols/NASDAQ-XEL/
+NYSE:VST,NYSE,VST,Vistra Corp.,149.855,USD,United States,50305080453,Utilities,stock,https://www.tradingview.com/symbols/NYSE-VST/
+NYSE:NKE,NYSE,NKE,"Nike, Inc.",32.485,USD,United States,48450774555,Consumer Non-Durables,stock,https://www.tradingview.com/symbols/NYSE-NKE/
+NASDAQ:EXC,NASDAQ,EXC,Exelon Corporation,43.75,USD,United States,45142194192,Utilities,stock,https://www.tradingview.com/symbols/NASDAQ-EXC/
+NYSE:ED,NYSE,ED,"Consolidated Edison, Inc.",116.64,USD,United States,42980999671,Utilities,stock,https://www.tradingview.com/symbols/NYSE-ED/
+NYSE:PEG,NYSE,PEG,Public Service Enterprise Group Incorporated,74.735,USD,United States,37029724149,Utilities,stock,https://www.tradingview.com/symbols/NYSE-PEG/
+NASDAQ:ODFL,NASDAQ,ODFL,"Old Dominion Freight Line, Inc.",170.09,USD,United States,34952606216,Transportation,stock,https://www.tradingview.com/symbols/NASDAQ-ODFL/
+NASDAQ:UAL,NASDAQ,UAL,"United Airlines Holdings, Inc.",105.74,USD,United States,34117159397.000004,Transportation,stock,https://www.tradingview.com/symbols/NASDAQ-UAL/
+NYSE:AWK,NYSE,AWK,"American Water Works Company, Inc.",153.08,USD,United States,30510799197,Utilities,stock,https://www.tradingview.com/symbols/NYSE-AWK/
+NYSE:ATO,NYSE,ATO,Atmos Energy Corporation,165.385,USD,United States,28043912903,Utilities,stock,https://www.tradingview.com/symbols/NYSE-ATO/
+NYSE:FE,NYSE,FE,FirstEnergy Corp.,45.29,USD,United States,26107564181,Utilities,stock,https://www.tradingview.com/symbols/NYSE-FE/
+NYSE:EXPD,NYSE,EXPD,"Expeditors International of Washington, Inc.",200.53,USD,United States,25900891988,Transportation,stock,https://www.tradingview.com/symbols/NYSE-EXPD/
+NYSE:EIX,NYSE,EIX,Edison International,64.03,USD,United States,24649469107,Utilities,stock,https://www.tradingview.com/symbols/NYSE-EIX/
+NASDAQ:JBHT,NASDAQ,JBHT,"J.B. Hunt Transport Services, Inc.",222.575,USD,United States,20699216946,Transportation,stock,https://www.tradingview.com/symbols/NASDAQ-JBHT/
+NYSE:LUV,NYSE,LUV,Southwest Airlines Company,42.21,USD,United States,20294019293,Transportation,stock,https://www.tradingview.com/symbols/NYSE-LUV/
+NYSE:FDXF,NYSE,FDXF,"FedEx Freight Holding Company, Inc.",120.78,USD,United States,18005351150,Transportation,stock,https://www.tradingview.com/symbols/NYSE-FDXF/
+NASDAQ:CHRW,NASDAQ,CHRW,"C.H. Robinson Worldwide, Inc.",145.63,USD,United States,16855595482,Transportation,stock,https://www.tradingview.com/symbols/NASDAQ-CHRW/
+NYSE:R,NYSE,R,"Ryder System, Inc.",271.52,USD,United States,10357271946,Transportation,stock,https://www.tradingview.com/symbols/NYSE-R/
+NYSE:KEX,NYSE,KEX,Kirby Corporation,125.9,USD,United States,6557720032,Transportation,stock,https://www.tradingview.com/symbols/NYSE-KEX/
+NYSE:MATX,NYSE,MATX,"Matson, Inc.",197.09,USD,United States,5827676968,Transportation,stock,https://www.tradingview.com/symbols/NYSE-MATX/
+NASDAQ:LSTR,NASDAQ,LSTR,"Landstar System, Inc.",148.565,USD,United States,4957574408,Transportation,stock,https://www.tradingview.com/symbols/NASDAQ-LSTR/
+NASDAQ:CAR,NASDAQ,CAR,"Avis Budget Group, Inc.",140.33,USD,United States,4933867062,Finance,stock,https://www.tradingview.com/symbols/NASDAQ-CAR/
+NYSE:ALK,NYSE,ALK,"Alaska Air Group, Inc.",36.38,USD,United States,4028373336,Transportation,stock,https://www.tradingview.com/symbols/NYSE-ALK/

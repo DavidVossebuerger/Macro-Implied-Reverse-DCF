@@ -1,0 +1,65 @@
+﻿metric,value,unit,note
+n_titles,503.0,count,S&P 500 Universum
+hybrid_weight_coverage_pct,99.99999999999997,%,Hybrid-Abdeckung nach Indexgewicht
+hybrid_solved_5y,503.0,count,Titel mit 5J-Implied
+hybrid_solved_10y,503.0,count,Titel mit 10J-Implied
+hybrid_wavg_5y,0.32599115690196423,%,Marktkapitalisierungsgewichteter Hybrid-Durchschnitt
+hybrid_wavg_10y,0.1756287912482333,%,Marktkapitalisierungsgewichteter Hybrid-Durchschnitt
+hybrid_median_5y,0.13270809849074566,%,Median der Einzel-Implieds
+hybrid_median_10y,0.08430228206509614,%,Median der Einzel-Implieds
+tg_weighted,0.02535780048579167,%,"Gewichtete Terminal Growth (GICS-Level-2-Sektor-TG, Default)"
+tg_min,0.015,%,Minimum Sektor-TG
+tg_max,0.03,%,Maximum Sektor-TG
+hybrid_wavg_5y_fixed_tg,0.3240501317057304,%,"Sensitivität: feste TG 2,5 %"
+hybrid_wavg_10y_fixed_tg,0.17459810046939397,%,"Sensitivität: feste TG 2,5 %"
+hybrid_median_5y_fixed_tg,0.12139101359903783,%,"Sensitivität: feste TG 2,5 %"
+hybrid_median_10y_fixed_tg,0.08008328020096517,%,"Sensitivität: feste TG 2,5 %"
+rf,0.0485900020599365,%,10Y US Treasury
+erp,0.05,%,Annahme
+ke_uniform,0.09859000205993651,%,"rf + 1,0 × ERP"
+terminal_growth,0.025,%,"Perpetuity Growth, Mid-Year-Discounting"
+model_FCFF/EV (bestehend)_n,379.0,count,Bestehende Einzelmodelle; positive FCFF-Marge; Ziel EV.
+model_FCFF/EV (bestehend)_weight_pct,83.12254159682973,%,Bestehende Einzelmodelle; positive FCFF-Marge; Ziel EV.
+model_FCFF/EV (bestehend)_wavg_5y,0.35575002923214133,%,Bestehende Einzelmodelle; positive FCFF-Marge; Ziel EV.
+model_FCFF/EV (bestehend)_wavg_10y,0.18915109142855435,%,Bestehende Einzelmodelle; positive FCFF-Marge; Ziel EV.
+model_FCFE/Ke (Financials)_n,54.0,count,Finanzwerte mit positiver FCFE-Marge; CFO − CapEx; Ziel Marktkapitalisierung; Ke.
+model_FCFE/Ke (Financials)_weight_pct,7.976446447146776,%,Finanzwerte mit positiver FCFE-Marge; CFO − CapEx; Ziel Marktkapitalisierung; Ke.
+model_FCFE/Ke (Financials)_wavg_5y,0.10344549816678046,%,Finanzwerte mit positiver FCFE-Marge; CFO − CapEx; Ziel Marktkapitalisierung; Ke.
+model_FCFE/Ke (Financials)_wavg_10y,0.06425250749770842,%,Finanzwerte mit positiver FCFE-Marge; CFO − CapEx; Ziel Marktkapitalisierung; Ke.
+model_Target-Margin FCFF/EV_n,47.0,count,Negative FCFF-Marge; Marge rampt über H Jahre auf Sektor-Durchschnitt positiver FCFF-Margen; Ziel EV.
+model_Target-Margin FCFF/EV_weight_pct,4.4334136270048,%,Negative FCFF-Marge; Marge rampt über H Jahre auf Sektor-Durchschnitt positiver FCFF-Margen; Ziel EV.
+model_Target-Margin FCFF/EV_wavg_5y,0.38970053196365345,%,Negative FCFF-Marge; Marge rampt über H Jahre auf Sektor-Durchschnitt positiver FCFF-Margen; Ziel EV.
+model_Target-Margin FCFF/EV_wavg_10y,0.23012113586894345,%,Negative FCFF-Marge; Marge rampt über H Jahre auf Sektor-Durchschnitt positiver FCFF-Margen; Ziel EV.
+model_Shareholder Yield/DDM (Financials)_n,23.0,count,Finanzwerte ohne positive FCFE; TTM-Dividenden + Netto-Buybacks; Ziel Marktkapitalisierung; Ke.
+model_Shareholder Yield/DDM (Financials)_weight_pct,4.467598329018661,%,Finanzwerte ohne positive FCFE; TTM-Dividenden + Netto-Buybacks; Ziel Marktkapitalisierung; Ke.
+model_Shareholder Yield/DDM (Financials)_wavg_5y,0.10641913777292526,%,Finanzwerte ohne positive FCFE; TTM-Dividenden + Netto-Buybacks; Ziel Marktkapitalisierung; Ke.
+model_Shareholder Yield/DDM (Financials)_wavg_10y,0.06881343667292834,%,Finanzwerte ohne positive FCFE; TTM-Dividenden + Netto-Buybacks; Ziel Marktkapitalisierung; Ke.
+ext_fcfe_uniform_ke_5y,0.19372565016323012,%,"Alle positiven FCFE-Titel (423, 90.15% Gewicht); einheitliche Ke"
+ext_fcfe_uniform_ke_10y,0.11785679820221803,%,"Alle positiven FCFE-Titel (423, 90.15% Gewicht); einheitliche Ke"
+ext_fcfe_n,423.0,count,Positive FCFE-Marge
+ext_fcfe_weight_pct,90.15144737839424,%,Gewicht
+old_fcff_ok_n,427.0,count,Baseline
+old_fcff_ok_weight_pct,90.8025183803755,%,Baseline
+old_fcfe_n,399.0,count,Baseline (nur OK + positive FCFE)
+old_fcfe_weight_pct,88.51766334297592,%,Baseline
+new_missing_resolved_n,76.0,count,Zuvor 76 Titel ohne FCFF-Lösung
+new_missing_resolved_weight_pct,9.197481619624487,%,"Zuvor 9,20% Indexgewicht"
+new_missing_resolved_solved_10y,76.0,count,Gelöste Titel der alten Lücke
+macro_consumer_fcf_low_5y,0.07795641157009768,%,"Makro-Brücke 60/40 +1,5%"
+macro_consumer_fcf_base_5y,0.08295641157009769,%,"Makro-Brücke 60/40 +2,0%"
+macro_consumer_fcf_high_5y,0.08795641157009768,%,"Makro-Brücke 60/40 +2,5%"
+gap_hybrid_vs_macro_low_5y,24.80347453318665,pp,Hybrid minus Makro unten
+gap_hybrid_vs_macro_base_5y,24.30347453318665,pp,Hybrid minus Makro Basis
+gap_hybrid_vs_macro_high_5y,23.803474533186655,pp,Hybrid minus Makro oben
+macro_consumer_fcf_low_10y,0.058226019253761516,%,"Makro-Brücke 60/40 +1,5%"
+macro_consumer_fcf_base_10y,0.06322601925376152,%,"Makro-Brücke 60/40 +2,0%"
+macro_consumer_fcf_high_10y,0.06822601925376151,%,"Makro-Brücke 60/40 +2,5%"
+gap_hybrid_vs_macro_low_10y,11.740277199447178,pp,Hybrid minus Makro unten
+gap_hybrid_vs_macro_base_10y,11.240277199447178,pp,Hybrid minus Makro Basis
+gap_hybrid_vs_macro_high_10y,10.74027719944718,pp,Hybrid minus Makro oben
+tm_sens_target_10y_Sektor-Durchschnitt (Basis),0.23012113586894345,%,Target-Margin-Sleeve
+tm_sens_hybrid_10y_Sektor-Durchschnitt (Basis),0.1756287912482333,%,Gesamter Hybrid-Index
+tm_sens_target_10y_Sektor-Median,0.26161821978119426,%,Target-Margin-Sleeve
+tm_sens_hybrid_10y_Sektor-Median,0.17702518725850816,%,Gesamter Hybrid-Index
+tm_sens_target_10y_Sektor-75%-Quantil,0.1881049942270639,%,Target-Margin-Sleeve
+tm_sens_hybrid_10y_Sektor-75%-Quantil,0.17376604189914055,%,Gesamter Hybrid-Index

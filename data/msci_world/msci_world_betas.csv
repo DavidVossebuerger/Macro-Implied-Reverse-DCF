@@ -1,0 +1,1214 @@
+xls_ticker,symbol,name,is_sp500,market_ccy,beta_raw,beta_adj,beta_obs,beta_se,beta_method,source
+AAPL,AAPL,APPLE,True,USD,1.1384120573543135,1.1384120573543135,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+NVDA,NVDA,NVIDIA,True,USD,2.228300365522113,2.228300365522113,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+MSFT,MSFT,MICROSOFT,True,USD,1.1289034998064054,1.1289034998064054,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+AMZN,AMZN,AMAZON.COM INC,True,USD,1.4937397400564945,1.4937397400564945,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+AVGO,AVGO,BROADCOM INC,True,USD,1.6952039071726412,1.6952039071726412,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+GOOGL,GOOGL,ALPHABET CLASS A,True,USD,1.2586436151966018,1.2586436151966018,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+META,META,META PLATFORMS CLASS A,True,USD,1.5974126363819343,1.5974126363819343,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+GOOG,GOOG,ALPHABET CLASS C,True,USD,1.251448465203397,1.251448465203397,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+TSLA,TSLA,TESLA INC,True,USD,2.0713188709311234,2.0713188709311234,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+LLY,LLY,ELI LILLY,True,USD,0.5531848591062118,0.5531848591062118,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+MU,MU,MICRON TECHNOLOGY,True,USD,2.032821793537338,2.032821793537338,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+AMD,AMD,ADVANCED MICRO DEVICES,True,USD,2.2772695987201383,2.2772695987201383,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+BRK B,BRK-B,BERKSHIRE HATHAWAY INC CLASS B,True,USD,0.5597277318126885,0.5597277318126885,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+JPM,JPM,JPMORGAN CHASE & CO,True,USD,0.8796293242941791,0.8796293242941791,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+V,V,VISA CLASS A,True,USD,0.7646268588086125,0.7646268588086125,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+XOM,XOM,EXXONMOBIL HOLDINGS CORP,True,USD,0.3381312644337182,0.3381312644337182,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+JNJ,JNJ,JOHNSON & JOHNSON,True,USD,0.1603408983777472,0.1603408983777472,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+ASML,ASML.AS,ASML HOLDING,False,EUR,1.418324939360454,1.2802777093715043,260,0.13075626998183423,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+WMT,WMT,WALMART,True,USD,0.3870908442650046,0.3870908442650046,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+MA,MA,MASTERCARD CLASS A,True,USD,0.8275085584576299,0.8275085584576299,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+ABBV,ABBV,ABBVIE,True,USD,0.2759717123182276,0.2759717123182276,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+CSCO,CSCO,CISCO SYSTEMS INC,True,USD,0.8947578379865079,0.8947578379865079,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+COST,COST,COSTCO WHOLESALE CORP,True,USD,0.6282885800500309,0.6282885800500309,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+PLTR,PLTR,PALANTIR TECHNOLOGIES CLASS A,True,USD,2.131182786326081,2.131182786326081,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+PG,PG,PROCTER & GAMBLE,True,USD,0.2629037612184368,0.2629037612184368,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+PANW,PANW,PALO ALTO NETWORKS,True,USD,1.228781041759561,1.228781041759561,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+KO,KO,COCA-COLA,True,USD,0.2191827438362846,0.2191827438362846,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+CVX,CVX,CHEVRON,True,USD,0.4059275418091352,0.4059275418091352,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+GE,GE,GE AEROSPACE,True,USD,1.074150847449096,1.074150847449096,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+MRK,MRK,MERCK & CO,True,USD,0.2820240572366588,0.2820240572366588,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+HD,HD,HOME DEPOT,True,USD,0.7995755635784498,0.7995755635784498,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+ROP,ROP.SW,ROCHE PS PAR AG,False,CHF,0.3212648108413725,0.5452474232637196,260,0.0845555055837644,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+UNH,UNH,UNITEDHEALTH GROUP,True,USD,0.3930503612993056,0.3930503612993056,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+BAC,BAC,BANK OF AMERICA,True,USD,0.9481668694071694,0.9481668694071694,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+PM,PM,PHILIP MORRIS INTERNATIONAL,True,USD,0.2654008327663809,0.2654008327663809,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+NOVN,NOVN.SW,NOVARTIS AG,False,CHF,0.3184068360341953,0.5433325801429109,260,0.07418111823121817,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+INTC,INTC,INTEL CORPORATION,True,USD,1.7187033909815876,1.7187033909815876,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+TXN,TXN,TEXAS INSTRUMENT,True,USD,1.303179976466232,1.303179976466232,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+RTX,RTX,RTX,True,USD,0.5308660452729145,0.5308660452729145,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+TMO,TMO,THERMO FISHER SCIENTIFIC,True,USD,0.8556845569583705,0.8556845569583705,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+SHEL,SHEL.L,SHELL,False,GBP,0.32111210048422867,0.5451451073244332,260,0.0946557678826253,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+CAT,CAT,CATERPILLAR INC,True,USD,1.1118514167464444,1.1118514167464444,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+AZN,AZN.L,ASTRAZENECA PLC,False,GBP,0.2497482475408944,0.49733132585239925,260,0.09892483235587013,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+AMAT,AMAT,APPLIED MATERIAL,True,USD,1.948016174148132,1.948016174148132,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+HSBA,HSBA.L,HSBC HOLDINGS PLC,False,GBP,0.7150862620287942,0.8091077955592922,260,0.09446380473872752,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+NFLX,NFLX,NETFLIX,True,USD,1.1841454601480668,1.1841454601480668,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+AMGN,AMGN,AMGEN,True,USD,0.4370932099259375,0.4370932099259375,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+IBM,IBM,INTERNATIONAL BUSINESS MACHINES CO,True,USD,0.6454648594406502,0.6454648594406502,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+LRCX,LRCX,LAM RESEARCH,True,USD,2.09367274964164,2.09367274964164,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+NESN,NESN.SW,NESTLE SA,False,CHF,0.24618235390653145,0.4949421771173761,260,0.06967544010677808,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+RY,RY.TO,ROYAL BANK OF CANADA,False,CAD,0.5243694696513449,0.6813275446664011,260,0.05609108084464592,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+CRWD,CRWD,CROWDSTRIKE HOLDINGS CLASS A,True,USD,1.6019071547505803,1.6019071547505803,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+GS,GS,GOLDMAN SACHS GROUP,True,USD,1.186063132585596,1.186063132585596,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+ANET,ANET,ARISTA NETWORKS,True,USD,1.6939090729282635,1.6939090729282635,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+WFC,WFC,WELLS FARGO,True,USD,0.942215731508745,0.942215731508745,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+LIN,LIN,LINDE PLC,True,USD,0.6631846857589241,0.6631846857589241,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+DIS,DIS,WALT DISNEY,True,USD,0.9640338324662032,0.9640338324662032,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+ORCL,ORCL,ORACLE,True,USD,1.3132886023826804,1.3132886023826804,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+GEV,GEV,GE VERNOVA,True,USD,1.8915064207476209,1.8915064207476209,682,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+SHOP,SHOP.TO,SHOPIFY SUBORDINATE VOTING CLASS A,False,CAD,2.4640018312005916,1.9808812269043965,260,0.22629728795343204,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+VZ,VZ,VERIZON COMMUNICATIONS INC,True,USD,0.1738958741116544,0.1738958741116544,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+KLAC,KLAC,KLA,True,USD,1.9360218944740024,1.9360218944740024,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+SIE,SIE.DE,SIEMENS N AG,False,EUR,0.885425763707719,0.9232352616841717,260,0.10704336196459113,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+MCD,MCD,MCDONALDS CORP,True,USD,0.3294358249952123,0.3294358249952123,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+8306,8306.T,MITSUBISHI UFJ FINANCIAL GROUP,False,JPY,0.7809339988992524,0.8532257792624991,260,0.09551892210951002,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+MS,MS,MORGAN STANLEY,True,USD,1.1908996896912805,1.1908996896912805,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+7203,7203.T,TOYOTA MOTOR,False,JPY,0.7648322674170938,0.8424376191694529,260,0.09297418628379063,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+GILD,GILD,GILEAD SCIENCES,True,USD,0.4145775518781298,0.4145775518781298,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+APH,APH,AMPHENOL CORP CLASS A,True,USD,1.3166929878467566,1.3166929878467566,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+SAP,SAP.DE,SAP,False,EUR,0.8237285721598111,0.8818981433470734,260,0.10367317263935183,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+PEP,PEP,PEPSICO,True,USD,0.2442168077908123,0.2442168077908123,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+WELL,WELL,WELLTOWER,True,USD,0.4634582311886632,0.4634582311886632,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+BHP,BHP.AX,BHP GROUP LTD,False,AUD,0.30846787670512155,0.5366734773924314,260,0.10626879342708753,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+C,C,CITIGROUP,True,USD,1.1103822775009464,1.1103822775009464,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+ALV,ALV.DE,ALLIANZ,False,EUR,0.4435465736686702,0.627176204358009,260,0.07626496856682452,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+ABT,ABT,ABBOTT LABORATORIES,True,USD,0.4789555822532425,0.4789555822532425,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+QCOM,QCOM,QUALCOMM,True,USD,1.6541581273427364,1.6541581273427364,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+ADI,ADI,ANALOG DEVICES,True,USD,1.493959823284415,1.493959823284415,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+TD,TD.TO,TORONTO DOMINION,False,CAD,0.5587850911707419,0.7043860110843971,260,0.06834190948028651,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+NEE,NEE,NEXTERA ENERGY,True,USD,0.501319559552455,0.501319559552455,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+UNP,UNP,UNION PACIFIC,True,USD,0.627393305501829,0.627393305501829,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+BLK,BLK,BLACKROCK,True,USD,1.178141184128763,1.178141184128763,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+CBA,CBA.AX,COMMONWEALTH BANK OF AUSTRALIA,False,AUD,0.2890347694349222,0.5236532955213979,260,0.08448006603009224,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+TTE,TTE.PA,TOTALENERGIES,False,EUR,0.2593587748501,0.503770379149567,260,0.09396110205083134,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+T,T,AT&T,True,USD,0.2168593573902244,0.2168593573902244,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+AXP,AXP,AMERICAN EXPRESS,True,USD,1.1240697263581978,1.1240697263581978,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+TJX,TJX,TJX,True,USD,0.615397051178605,0.615397051178605,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+IBE,IBE.MC,IBERDROLA,False,EUR,0.28929844619982087,0.52382995895388,260,0.07276889164637344,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+COP,COP,CONOCOPHILLIPS,True,USD,0.5086419343641915,0.5086419343641915,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+6501,6501.T,HITACHI,False,JPY,1.003506705611252,1.0023494927595389,260,0.10558108455904182,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+SAN,SAN.MC,BANCO SANTANDER,False,EUR,0.828930479264134,0.8853834211069698,260,0.11435512557498236,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+SCHW,SCHW,CHARLES SCHWAB,True,USD,0.8611297718261188,0.8611297718261188,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+MRVL,MRVL,MARVELL TECHNOLOGY,True,USD,2.493919645604547,2.493919645604547,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+6758,6758.T,SONY GROUP,False,JPY,0.6343911140824892,0.7550420464352678,260,0.09947405365475512,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+DHR,DHR,DANAHER,True,USD,0.8927178301389629,0.8927178301389629,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+DE,DE,DEERE,True,USD,0.7423827758087791,0.7423827758087791,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+PFE,PFE,PFIZER,True,USD,0.4088691030093807,0.4088691030093807,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+RR.,RR.L,ROLLS-ROYCE HOLDINGS PLC,False,GBP,0.885432143321538,0.9232395360254304,260,0.14187427171384479,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+ISRG,ISRG,INTUITIVE SURGICAL,True,USD,1.2281045916857949,1.2281045916857949,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+WDC,WDC,WESTERN DIGITAL,True,USD,1.772426396674166,1.772426396674166,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+6098,6098.T,RECRUIT HOLDINGS,False,JPY,1.0037040888077937,1.0024817395012218,260,0.13309360303506357,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+SPGI,SPGI,S&P GLOBAL,True,USD,0.8235474257056019,0.8235474257056019,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+STX,STX,SEAGATE TECHNOLOGY HOLDINGS PLC,True,USD,1.5302194225459411,1.5302194225459411,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+ULVR,ULVR.L,UNILEVER PLC,False,GBP,0.12377512614430605,0.41292933451668506,260,0.0725731982294913,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+ANT,ANT,ANTHROPIC CLASS A,False,USD,,,0,,no_data,yfinance 5y daily vs URTH (FX-adjustiert)
+VRTX,VRTX,VERTEX PHARMACEUTICALS,True,USD,0.5570923665060605,0.5570923665060605,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+SU,SU.PA,SCHNEIDER ELECTRIC,False,EUR,1.032346344658357,1.0216720509210993,260,0.10009610959351438,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+PGR,PGR,PROGRESSIVE,True,USD,0.2953371322021891,0.2953371322021891,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+UBSG,UBSG.SW,UBS GROUP AG,False,CHF,1.05903012160779,1.0395501814772194,260,0.0925248243942031,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+8316,8316.T,SUMITOMO MITSUI FINANCIAL GROUP,False,JPY,0.6634131572990517,0.7744868153903647,260,0.0912723337594198,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+ETN,ETN,EATON PLC,True,USD,1.2639951872940598,1.2639951872940598,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+UCG,UCG.MI,UNICREDIT,False,EUR,0.79231077158419,0.8608482169614073,260,0.1359442094982599,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+NOVO B,NOVO-B.CO,NOVO NORDISK CLASS B,False,DKK,0.494918592148743,0.6615954567396578,260,0.16187456319453483,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+ACN,ACN,ACCENTURE PLC CLASS A,True,USD,0.857324715446601,0.857324715446601,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+CRM,CRM,SALESFORCE,True,USD,1.1915144956018993,1.1915144956018993,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+6857,6857.T,ADVANTEST,False,JPY,1.2989092815699401,1.20026921865186,260,0.1835374852504705,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+MO,MO,ALTRIA GROUP,True,USD,0.1260774735009969,0.1260774735009969,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+AIR,AIR.DE,AIRBUS GROUP,False,EUR,0.7578905349382612,0.8377866584086351,260,0.09856865966856028,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+PLD,PLD,PROLOGIS REIT,True,USD,0.8915138277343875,0.8915138277343875,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+CB,CB,CHUBB,True,USD,0.3321064435412051,0.3321064435412051,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+LMT,LMT,LOCKHEED MARTIN,True,USD,0.2064071964601334,0.2064071964601334,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+ABBN,ABBN.SW,ABB LTD,False,CHF,0.8940035353474104,0.928982368682765,260,0.0788225512845397,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+BBVA,BBVA.DE,BANCO BILBAO VIZCAYA ARGENTARIA,False,EUR,,,0,,no_data,yfinance 5y daily vs URTH (FX-adjustiert)
+ADP,ADP,AUTOMATIC DATA PROCESSING,True,USD,0.6217484360786292,0.6217484360786292,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+LOW,LOW,LOWES COMPANIES INC,True,USD,0.8207329150104978,0.8207329150104978,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+MCK,MCK,MCKESSON CORP,True,USD,0.17560079577339,0.17560079577339,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+MDT,MDT,MEDTRONIC PLC,True,USD,0.4920846914956028,0.4920846914956028,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+AI,AI.PA,LAIR LIQUIDE SOCIETE ANONYME POUR,False,EUR,0.5018664461488213,0.6662505189197103,260,0.0731302275573611,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+SBUX,SBUX,STARBUCKS,True,USD,0.9409244385928532,0.9409244385928532,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+PH,PH,PARKER-HANNIFIN,True,USD,1.1538899260560076,1.1538899260560076,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+8035,8035.T,TOKYO ELECTRON,False,JPY,1.243447360718535,1.1631097316814185,260,0.1406320489240445,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+OR,OR.PA,LOREAL SA,False,EUR,0.46362931802647606,0.640631643077739,260,0.08941664117516737,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+SAF,SAF.PA,SAFRAN SA,False,EUR,0.7595598892793315,0.838905125817152,260,0.09741389383507651,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+BKNG,BKNG,BOOKING HOLDINGS,True,USD,1.03876658441275,1.03876658441275,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+SNDK,SNDK,SANDISK,True,USD,3.050064208927032,3.050064208927032,461,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+FTNT,FTNT,FORTINET,True,USD,1.2903185060473048,1.2903185060473048,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+BATS,BATS.L,BRITISH AMERICAN TOBACCO,False,GBP,0.15884607390593022,0.4364268695169733,260,0.09352759917842232,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+NET,NET,CLOUDFLARE CLASS A,False,USD,2.306891747461679,1.8756174707993252,260,0.23040969684844828,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+BA,BA,BOEING,True,USD,1.118165639594725,1.118165639594725,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+CME,CME,CME GROUP CLASS A,True,USD,0.1817432767439206,0.1817432767439206,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+SAN,SAN.PA,SANOFI SA,False,EUR,0.28567905942278904,0.5214049698132687,260,0.09675308259882762,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+NEM,NEM,NEWMONT,True,USD,0.6792283024379697,0.6792283024379697,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+BMY,BMY,BRISTOL MYERS SQUIBB,True,USD,0.2796211671830924,0.2796211671830924,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+ZURN,ZURN.SW,ZURICH INSURANCE GROUP AG,False,CHF,0.4543974453248296,0.6344462883676358,260,0.06001620566268501,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+SPCX,SPCX,SPACE EXPLORATION TECHNOLOGIES COR,False,USD,,,0,,no_data,yfinance 5y daily vs URTH (FX-adjustiert)
+SO,SO,SOUTHERN,True,USD,0.2087114310057055,0.2087114310057055,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+DELL,DELL,DELL TECHNOLOGIES INC CLASS C,True,USD,1.6877210568161618,1.6877210568161618,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+ENR,ENR.DE,SIEMENS ENERGY N AG,False,EUR,1.5831946256360554,1.3907403991761573,260,0.18232300121871411,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+BP.,BP.L,BP PLC,False,GBP,0.30060544230096015,0.5314056463416433,260,0.11817130152530522,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+8411,8411.T,MIZUHO FINANCIAL GROUP,False,JPY,0.6817097050508613,0.786745502384077,260,0.09594890392042822,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+REGN,REGN,REGENERON PHARMACEUTICALS,True,USD,0.5556191685075911,0.5556191685075911,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+UBER,UBER,UBER TECHNOLOGIES,True,USD,1.3007515515630468,1.3007515515630468,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+ENB,ENB.TO,ENBRIDGE,False,CAD,0.24434664100603348,0.49371224947404246,260,0.07109506239179582,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+EQIX,EQIX,EQUINIX REIT,True,USD,0.8893700381400564,0.8893700381400564,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+CFR,CFR.SW,COMPAGNIE FINANCIERE RICHEMONT SA,False,CHF,1.0405669631209653,1.0271798652910469,260,0.11479503104810185,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+VLO,VLO,VALERO ENERGY CORP,True,USD,0.5861896151332021,0.5861896151332021,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+SYK,SYK,STRYKER,True,USD,0.7555769852033555,0.7555769852033555,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+APP,APP,APPLOVIN CLASS A,True,USD,2.117334206735083,2.117334206735083,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+BMO,BMO.TO,BANK OF MONTREAL,False,CAD,0.7329469659888954,0.82107446721256,260,0.06907035007268361,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+DTE,DTE.DE,DEUTSCHE TELEKOM N AG,False,EUR,0.34077865165446547,0.5583216966084918,260,0.081065291462944,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+MPC,MPC,MARATHON PETROLEUM,True,USD,0.6328418986424376,0.6328418986424376,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+CVS,CVS,CVS HEALTH,True,USD,0.3951031479481535,0.3951031479481535,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+COF,COF,CAPITAL ONE FINANCIAL CORP,True,USD,1.2836939918885475,1.2836939918885475,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+GSK,GSK.L,GLAXOSMITHKLINE,False,GBP,0.1990032176277062,0.4633321558105632,260,0.09455759122614237,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+PWR,PWR,QUANTA SERVICES INC,True,USD,1.2662579844575568,1.2662579844575568,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+MRSH,MRSH,MARSH,True,USD,0.4908923302287978,0.4908923302287978,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+DUK,DUK,DUKE ENERGY CORP,True,USD,0.1674712516978942,0.1674712516978942,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+BNP,BNP.DE,BNP PARIBAS SA,False,EUR,0.6653410847915784,0.7757785268103576,260,0.11225942191255768,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+MMM,MMM,3M,True,USD,0.8414702715002056,0.8414702715002056,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+HWM,HWM,HOWMET AEROSPACE,True,USD,1.1261357920940078,1.1261357920940078,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+BNS,BNS.TO,BANK OF NOVA SCOTIA,False,CAD,0.5864987725784966,0.7229541776275927,260,0.06311668237047308,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+ICE,ICE,INTERCONTINENTAL EXCHANGE INC,True,USD,0.5952383604051997,0.5952383604051997,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+D05,D05.SI,DBS GROUP HOLDINGS LTD,False,SGD,0.37987713909960785,0.5845176831967374,260,0.07314501033313071,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+WM,WM,WASTE MANAGEMENT,True,USD,0.2621669382371455,0.2621669382371455,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+SNOW,SNOW,SNOWFLAKE,False,USD,1.668833899231263,1.4481187124849464,260,0.20406849871009858,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+9984,9984.T,SOFTBANK GROUP CORP,False,JPY,1.2935908186524148,1.196705848497118,260,0.17194094487183473,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+PSX,PSX,PHILLIPS 66,True,USD,0.6168683816185792,0.6168683816185792,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+CM,CM.TO,CANADIAN IMPERIAL BANK OF COMMERCE,False,CAD,0.5852366979074757,0.7221085875980087,260,0.07336807906485493,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+MC,MC.PA,LVMH,False,EUR,0.8688356883482734,0.9121199111933431,260,0.1102869219232548,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+BNY,BNY,BANK OF NEW YORK MELLON CORP,True,USD,0.8950590384675101,0.8950590384675101,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+MSI,MSI,MOTOROLA SOLUTIONS,True,USD,0.6582067492462554,0.6582067492462554,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+AMT,AMT,AMERICAN TOWER REIT,True,USD,0.4194849067179176,0.4194849067179176,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+8766,8766.T,TOKIO MARINE HOLDINGS,False,JPY,0.5914535529255827,0.7262738804601404,260,0.09779093777519537,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+8058,8058.T,MITSUBISHI,False,JPY,0.4615813831518472,0.6392595267117377,260,0.09619969019884772,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+1299,1299.HK,AIA GROUP,False,HKD,0.3414849436361901,0.5587949122362474,260,0.12506580301297318,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+EMR,EMR,EMERSON ELECTRIC,True,USD,1.0936408863595528,1.0936408863595528,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+CMCSA,CMCSA,COMCAST CLASS A,True,USD,0.6133329623092199,0.6133329623092199,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+SNPS,SNPS,SYNOPSYS,True,USD,1.4732559997897186,1.4732559997897186,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+CSX,CSX,CSX,True,USD,0.7333822658862945,0.7333822658862945,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+GLW,GLW,CORNING,True,USD,1.3540451453313274,1.3540451453313274,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+CDNS,CDNS,CADENCE DESIGN SYSTEMS,True,USD,1.448702584916195,1.448702584916195,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+SPOT,SPOT,SPOTIFY TECHNOLOGY,False,USD,1.3352412480362144,1.2246116361842636,260,0.14451413756276776,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+AEM,AEM.TO,AGNICO EAGLE MINES,False,CAD,0.6631471636604452,0.7743085996524983,260,0.15857817346253844,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+9983,9983.T,FAST RETAILING,False,JPY,0.6097972510058829,0.7385641581739415,260,0.09971628920342607,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+CNQ,CNQ.TO,CANADIAN NATURAL RESOURCES LTD,False,CAD,0.3321457034986754,0.5525376213441126,260,0.132556897654467,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+TT,TT,TRANE TECHNOLOGIES PLC,True,USD,1.0325154890500554,1.0325154890500554,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+6861,6861.T,KEYENCE,False,JPY,0.9193369108684333,0.9459557302818504,260,0.10117093390238527,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+MAR,MAR,MARRIOTT INTERNATIONAL CLASS A,True,USD,0.9990914990740052,0.9990914990740052,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+WMB,WMB,WILLIAMS,True,USD,0.5618273966767373,0.5618273966767373,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+GD,GD,GENERAL DYNAMICS,True,USD,0.5189758919427179,0.5189758919427179,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+JCI,JCI,JOHNSON CONTROLS INTERNATIONAL PLC,True,USD,1.0944956124194123,1.0944956124194123,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+BX,BX,BLACKSTONE,True,USD,1.6150004935533853,1.6150004935533853,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+MRNA,MRNA,MODERNA,True,USD,1.4862223300014994,1.4862223300014994,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+CEG,CEG,CONSTELLATION ENERGY CORP,True,USD,1.232448220619217,1.232448220619217,1231,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+ISP,ISP.MI,INTESA SANPAOLO,False,EUR,0.7605052326879287,0.8395385059009122,260,0.10306439916223961,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+BN,BN.TO,BROOKFIELD CLASS A,False,CAD,1.360816218712993,1.2417468665377054,260,0.08591811908987479,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+INGA,INGA.AS,ING GROEP,False,EUR,0.7823408054282237,0.85416833963691,260,0.10697987247755332,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+USB,USB,US BANCORP,True,USD,0.9444880173720616,0.9444880173720616,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+CS,CS.PA,AXA SA,False,EUR,0.509329704521632,0.6712509020294934,260,0.08662144278970443,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+ELV,ELV,ELEVANCE HEALTH,True,USD,0.3726656694634647,0.3726656694634647,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+TRV,TRV,TRAVELERS COMPANIES,True,USD,0.3846986711918259,0.3846986711918259,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+NOW,NOW,SERVICENOW,True,USD,1.424000608661576,1.424000608661576,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+MDLZ,MDLZ,MONDELEZ INTERNATIONAL CLASS A,True,USD,0.268576071681753,0.268576071681753,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+RIO,RIO.L,RIO TINTO,False,GBP,0.6517215613189261,0.7666534460836805,260,0.10217304205562001,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+ENEL,ENEL.MI,ENEL,False,EUR,0.4393545010247402,0.624367515686576,260,0.08279983132539985,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+PNC,PNC,PNC FINANCIAL SERVICES GROUP,True,USD,0.9215149553335834,0.9215149553335834,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+CP,CP.TO,CANADIAN PACIFIC KANSAS CITY,False,CAD,0.45226471000137497,0.6330173557009213,260,0.08027570079663864,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+HLT,HLT,HILTON WORLDWIDE HOLDINGS,True,USD,0.9561352224353764,0.9561352224353764,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+ADBE,ADBE,ADOBE INC,True,USD,1.1287050299346444,1.1287050299346444,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+UPS,UPS,UNITED PARCEL SERVICE INC CLASS B,True,USD,0.8341296084613778,0.8341296084613778,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+CTAS,CTAS,CINTAS,True,USD,0.7276112149576377,0.7276112149576377,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+MUV2,MUV2.DE,MUENCHENER RUECKVERSICHERUNGS-GESE,False,EUR,0.36701213294056195,0.5758981290701766,260,0.08414807746716889,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+TMUS,TMUS,T MOBILE US INC,True,USD,0.3619448214782476,0.3619448214782476,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+BA.,BA.L,BAE SYSTEMS PLC,False,GBP,0.32488696778411097,0.5476742684153544,260,0.1204381472483891,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+RCL,RCL,ROYAL CARIBBEAN GROUP,True,USD,1.6081618947195158,1.6081618947195158,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+ABNB,ABNB,AIRBNB CLASS A,True,USD,1.475702292916947,1.475702292916947,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+SHW,SHW,SHERWIN WILLIAMS,True,USD,0.8310931932247546,0.8310931932247546,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+NG.,NG.L,NATIONAL GRID PLC,False,GBP,0.22128443055747454,0.47826056847350795,260,0.08659870235310503,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+8001,8001.T,ITOCHU,False,JPY,0.4911396950400461,0.6590635956768309,260,0.08308107442411689,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+SU,SU.TO,SUNCOR ENERGY,False,CAD,0.2868084035582855,0.5221616303840513,260,0.13191351874491092,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+INTU,INTU,INTUIT,True,USD,1.2308563448197931,1.2308563448197931,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+NOC,NOC,NORTHROP GRUMMAN CORP,True,USD,0.1894382718023225,0.1894382718023225,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+ORLY,ORLY,OREILLY AUTOMOTIVE INC,True,USD,0.3713645620002917,0.3713645620002917,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+ECL,ECL,ECOLAB,True,USD,0.8111722327329078,0.8111722327329078,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+ITW,ITW,ILLINOIS TOOL INC,True,USD,0.7688701401764877,0.7688701401764877,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+REL,REL.L,RELX PLC,False,GBP,0.42045961633951906,0.6117079429474779,260,0.0910242275723367,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+EOG,EOG,EOG RESOURCES,True,USD,0.4851657908353691,0.4851657908353691,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+FCX,FCX,FREEPORT MCMORAN INC,True,USD,1.543884209021068,1.543884209021068,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+ANZ,ANZ.AX,ANZ GROUP HOLDINGS,False,AUD,0.3659116841090042,0.5751608283530328,260,0.0803086067458234,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+TGT,TGT,TARGET CORP,True,USD,0.8919614463006236,0.8919614463006236,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+CL,CL,COLGATE-PALMOLIVE,True,USD,0.1838689359046948,0.1838689359046948,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+HCA,HCA,HCA HEALTHCARE,True,USD,0.6057637447823055,0.6057637447823055,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+WBC,WBC.AX,WESTPAC BANKING CORPORATION,False,AUD,0.3613470951417157,0.5721025537449496,260,0.08260952687104244,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+GM,GM,GENERAL MOTORS,True,USD,1.1402574252114763,1.1402574252114763,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+HON,HON,HONEYWELL INTERNATIONAL INC,True,USD,0.7857615115536676,0.7857615115536676,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+MPWR,MPWR,MONOLITHIC POWER SYSTEMS,True,USD,2.280091675088032,2.280091675088032,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+VRT,VRT,VERTIV HOLDINGS CLASS A,True,USD,2.241940541290885,2.241940541290885,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+ARGX,ARGX.BR,ARGENX,False,EUR,0.298001013460893,0.5296606790187983,260,0.16330532966274164,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+SPG,SPG,SIMON PROPERTY GROUP REIT INC,True,USD,0.8518120498888256,0.8518120498888256,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+NAB,NAB.AX,NATIONAL AUSTRALIA BANK,False,AUD,0.33431021171327935,0.5539878418478972,260,0.08556998011978453,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+285A,285A.T,KIOXIA HOLDINGS,False,JPY,1.7294053939597007,1.4887016139529996,104,0.5609441058394736,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+MCO,MCO,MOODYS CORP,True,USD,1.010080935244914,1.010080935244914,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+INVE B,INVE-B.ST,INVESTOR CLASS B,False,SEK,0.6923805077096957,0.7938949401654962,260,0.0681004850468336,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+AEP,AEP,AMERICAN ELECTRIC POWER INC,True,USD,0.2845212275625414,0.2845212275625414,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+ITX,ITX.MC,INDUSTRIA DE DISENO TEXTIL SA,False,EUR,0.6333073528452363,0.7543159264063084,260,0.09715411301352898,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+BARC,BARC.L,BARCLAYS PLC,False,GBP,1.044546524027056,1.0298461710981275,260,0.10908669162484359,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+FDX,FDX,FEDEX CORP,True,USD,0.9505390648006884,0.9505390648006884,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+AJG,AJG,ARTHUR J GALLAGHER,True,USD,0.4621655239004763,0.4621655239004763,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+URI,URI,UNITED RENTALS,True,USD,1.3803121807771757,1.3803121807771757,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+MFC,MFC.TO,MANULIFE FINANCIAL,False,CAD,0.8235710702021207,0.8817926170354209,260,0.06923969563418066,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+CI,CI,CIGNA,True,USD,0.3514633686468903,0.3514633686468903,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+NSC,NSC,NORFOLK SOUTHERN CORP,True,USD,0.7402437823611075,0.7402437823611075,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+4502,4502.T,TAKEDA PHARMACEUTICAL,False,JPY,0.1860263358550255,0.45463764502286713,260,0.06423375672983092,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+8031,8031.T,MITSUI LTD,False,JPY,0.6442008175056592,0.7616145477287917,260,0.1014403008589872,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+TDG,TDG,TRANSDIGM GROUP,True,USD,0.946144352530982,0.946144352530982,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+NXPI,NXPI,NXP SEMICONDUCTORS NV,True,USD,1.6705205725270649,1.6705205725270649,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+ABI,ABI.BR,ANHEUSER-BUSCH INBEV SA,False,EUR,0.343233851903352,0.5599666807752459,260,0.09700513983200952,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+BSX,BSX,BOSTON SCIENTIFIC CORP,True,USD,0.6267190770798265,0.6267190770798265,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+COR,COR,CENCORA,True,USD,0.2217997848528408,0.2217997848528408,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+TRP,TRP.TO,TC ENERGY,False,CAD,0.21325541301253992,0.47288112671840177,260,0.09171530332834209,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+IFX,IFX.DE,INFINEON TECHNOLOGIES AG,False,EUR,1.4021420455243354,1.2694351705013047,260,0.1462708995643201,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+AON,AON,AON PLC CLASS A,True,USD,0.4927475218130459,0.4927475218130459,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+LLOY,LLOY.L,LLOYDS BANKING GROUP PLC,False,GBP,0.7472113147147211,0.8306315808588631,260,0.09882868124752331,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+SLB,SLB,SLB,True,USD,0.8032600694933358,0.8032600694933358,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+MELI,MELI,MERCADOLIBRE,False,USD,1.6002756265880853,1.4021846698140172,260,0.1541720409579794,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+APD,APD,AIR PRODUCTS AND CHEMICALS,True,USD,0.6806318374004909,0.6806318374004909,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+ALL,ALL,ALLSTATE,True,USD,0.397809166543189,0.397809166543189,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+LITE,LITE,LUMENTUM HOLDINGS,True,USD,1.9616498077882023,1.9616498077882023,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+KMB,KMB,KIMBERLY CLARK,True,USD,0.2064017186390701,0.2064017186390701,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+DLR,DLR,DIGITAL REALTY TRUST REIT,True,USD,0.9395057113302228,0.9395057113302228,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+DASH,DASH,DOORDASH CLASS A,True,USD,1.7411255480312893,1.7411255480312893,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+ROST,ROST,ROSS STORES,True,USD,0.8720722039142156,0.8720722039142156,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+TEL,TEL,TE CONNECTIVITY PLC,True,USD,1.2194863037428756,1.2194863037428756,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+DDOG,DDOG,DATADOG INC CLASS A,True,USD,1.7205030489452604,1.7205030489452604,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+HPE,HPE,HEWLETT PACKARD ENTERPRISE,True,USD,1.4493360080635442,1.4493360080635442,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+GWW,GWW,WW GRAINGER INC,True,USD,0.7394033189575396,0.7394033189575396,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+CNR,CNR.TO,CANADIAN NATIONAL RAILWAY,False,CAD,0.47133416885394797,0.6457938931321452,260,0.06742008651394858,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+LNG,LNG,CHENIERE ENERGY,False,USD,0.416978720387454,0.6093757426595943,260,0.12000691422893775,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+CSL,CSL.AX,CSL,False,AUD,0.2981936828680122,0.5297897675215681,260,0.11553973683374627,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+DG,DG.PA,VINCI SA,False,EUR,0.4928730214828527,0.6602249243935114,260,0.08325865129592311,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+CAH,CAH,CARDINAL HEALTH,True,USD,0.3352103476987731,0.3352103476987731,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+KMI,KMI,KINDER MORGAN,True,USD,0.5185510660452589,0.5185510660452589,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+LSEG,LSEG.L,LONDON STOCK EXCHANGE GROUP PLC,False,GBP,0.44723471090077677,0.6296472563035205,260,0.09783925959274127,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+DB1,DB1.DE,DEUTSCHE BOERSE AG,False,EUR,0.34417852000682775,0.5605996084045746,260,0.07628759728869876,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+MNST,MNST,MONSTER BEVERAGE,True,USD,0.5351832258171054,0.5351832258171054,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+7011,7011.T,MITSUBISHI HEAVY INDUSTRIES,False,JPY,0.6644236783421031,0.7751638644892092,260,0.13979070149897008,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+6503,6503.T,MITSUBISHI ELECTRIC,False,JPY,0.7583213409235313,0.838075298418766,260,0.10398465069648985,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+O39,O39.SI,OVERSEA-CHINESE BANKING,False,SGD,0.33184521578496035,0.5523362945759235,260,0.0696562098147448,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+CMI,CMI,CUMMINS INC,True,USD,1.0216480583962475,1.0216480583962475,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+BDX,BDX,BECTON DICKINSON,True,USD,0.4577049716132734,0.4577049716132734,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+TRGP,TRGP,TARGA RESOURCES,True,USD,0.7829662904474357,0.7829662904474357,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+WPM,WPM.TO,WHEATON PRECIOUS METALS,False,CAD,0.7634718023045692,0.8415261075440614,260,0.1528613181420417,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+LONN,LONN.SW,LONZA GROUP AG,False,CHF,0.885416645622804,0.9232291525672787,260,0.10621084000308605,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+EW,EW,EDWARDS LIFESCIENCES,True,USD,0.7863140251963222,0.7863140251963222,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+NWG,NWG.L,NATWEST GROUP PLC,False,GBP,0.8942118397882753,0.9291219326581446,260,0.11140883312398701,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+CPG,CPG.L,COMPASS GROUP PLC,False,USD,0.3948956727820911,0.594580100764001,260,0.07646432952098625,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+4063,4063.T,SHIN ETSU CHEMICAL,False,JPY,0.9481477636395119,0.965259001638473,260,0.09250647963809273,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+FAST,FAST,FASTENAL,True,USD,0.7675905999418607,0.7675905999418607,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+BE,BE,BLOOM ENERGY CLASS A,True,USD,2.336100005140283,2.336100005140283,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+O,O,REALTY INCOME REIT,True,USD,0.3609759437690567,0.3609759437690567,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+BAYN,BAYN.DE,BAYER AG,False,EUR,0.33886899926011244,0.5570422295042754,260,0.14327025152517137,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+D,D,DOMINION ENERGY,True,USD,0.3078067570501886,0.3078067570501886,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+KEYS,KEYS,KEYSIGHT TECHNOLOGIES,True,USD,1.35793283658282,1.35793283658282,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+CRH,CRH,CRH PUBLIC LIMITED PLC,True,USD,1.1724231974919403,1.1724231974919403,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+NUE,NUE,NUCOR,True,USD,1.1377293988852553,1.1377293988852553,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+IDXX,IDXX,IDEXX LABORATORIES,True,USD,1.112977803746559,1.112977803746559,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+ABX,ABX.TO,BARRICK MINING,False,CAD,0.7466233302711017,0.8302376312816382,260,0.15477396651466077,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+PCAR,PCAR,PACCAR INC,True,USD,0.815045562494017,0.815045562494017,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+DBK,DBK.DE,DEUTSCHE BANK AG,False,EUR,0.9618230554423807,0.974421447146395,260,0.13738770498216743,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+6981,6981.T,MURATA MANUFACTURING,False,JPY,1.0598250965229243,1.0400828146703593,260,0.1435587709164963,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+7974,7974.T,NINTENDO,False,JPY,0.3944788913733803,0.5943008572201649,260,0.1010661071194844,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+KKR,KKR,KKR AND CO INC,True,USD,1.64433805212285,1.64433805212285,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+GLEN,GLEN.L,GLENCORE PLC,False,GBP,0.7429733606319359,0.827792151623397,260,0.1256833434382449,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+HOOD,HOOD,ROBINHOOD MARKETS CLASS A,True,USD,2.266933849895983,2.266933849895983,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+WES,WES.AX,WESFARMERS,False,AUD,0.5024237351778864,0.6666239025691839,260,0.08233440319812656,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+PSA,PSA,PUBLIC STORAGE REIT,True,USD,0.5669208816565481,0.5669208816565481,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+DHL,DHL.DE,DHL AG,False,EUR,0.6522422272144951,0.7670022922337117,260,0.0986174782399591,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+7741,7741.T,HOYA,False,JPY,0.7668524709401925,0.8437911555299291,260,0.09686933003953074,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+,NA.TO,NATIONAL BANK OF CANADA,False,CAD,0.622781122480173,0.747263352061716,260,0.06509327679617688,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+HONA,HONA,HONEYWELL AEROSPACE INC,True,USD,1.1229262781977172,1.1229262781977172,127,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+COHR,COHR,COHERENT,True,USD,2.2176113179614068,2.2176113179614068,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+A,A,AGILENT TECHNOLOGIES,True,USD,1.0038131219461424,1.0038131219461424,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+OKE,OKE,ONEOK,True,USD,0.6969633826515614,0.6969633826515614,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+SRE,SRE,SEMPRA,True,USD,0.5035967202406877,0.5035967202406877,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+AME,AME,AMETEK,True,USD,0.8685131536001176,0.8685131536001176,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+MQG,MQG.AX,MACQUARIE GROUP LTD DEF,False,AUD,0.7285298655011202,0.8181150098857506,260,0.08318426647030175,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+AFL,AFL,AFLAC INC,True,USD,0.4774742222783358,0.4774742222783358,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+9433,9433.T,KDDI,False,JPY,0.1930774638969639,0.45936190081096584,260,0.058971586148516004,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+NDA FI,NDA-FI.HE,NORDEA BANK,False,EUR,0.6624457901409979,0.7738386793944687,260,0.0829169115431846,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+DGE,DGE.L,DIAGEO PLC,False,GBP,0.4799367573893353,0.6515576274508547,260,0.09182310179459535,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+NDAQ,NDAQ,NASDAQ INC,True,USD,0.8052840315026043,0.8052840315026043,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+CVNA,CVNA,CARVANA CLASS A,True,USD,2.8608084699261487,2.8608084699261487,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+EL,EL.PA,ESSILORLUXOTTICA SA,False,EUR,0.6123971554733253,0.740306094167128,260,0.10297279044123163,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+TFC,TFC,TRUIST FINANCIAL,True,USD,1.03675637303979,1.03675637303979,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+AZO,AZO,AUTOZONE,True,USD,0.3947087689897182,0.3947087689897182,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+RSG,RSG,REPUBLIC SERVICES,True,USD,0.3067227090826914,0.3067227090826914,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+ETR,ETR,ENTERGY CORP,True,USD,0.4261768657171224,0.4261768657171224,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+MET,MET,METLIFE,True,USD,0.8809205727530852,0.8809205727530852,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+ENGI,ENGI.PA,ENGIE SA,False,EUR,0.23105808821133514,0.48480891910159457,260,0.09984897663729911,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+XEL,XEL,XCEL ENERGY,True,USD,0.3061442021843438,0.3061442021843438,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+HUM,HUM,HUMANA,True,USD,0.3867521952805264,0.3867521952805264,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+FNV,FNV.TO,FRANCO NEVADA,False,CAD,0.5240764279535098,0.6811312067288516,260,0.12474903561652163,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+APO,APO,APOLLO GLOBAL MANAGEMENT,True,USD,1.458730789748027,1.458730789748027,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+LHX,LHX,L3HARRIS TECHNOLOGIES,True,USD,0.3821022074274009,0.3821022074274009,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+SREN,SREN.SW,SWISS RE AG,False,CHF,0.48857940533510125,0.6573482015745178,260,0.07913076322544861,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+VOLV B,VOLV-B.ST,VOLVO CLASS B,False,SEK,0.5692279479634431,0.7113827251355069,260,0.09433530133095437,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+VMRK,VMRK,VIVMARK RESIDENTIAL,True,USD,0.6121117936692126,0.6121117936692126,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+WAB,WAB,WESTINGHOUSE AIR BRAKE TECHNOLOGIE,True,USD,1.024096287811726,1.024096287811726,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+RACE,RACE.MI,FERRARI,False,EUR,0.7443614736054961,0.8287221873156825,260,0.10413583686748187,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+GLE,GLE.PA,SOCIETE GENERALE SA,False,EUR,0.8836065438425761,0.9220163843745259,260,0.14257583891058323,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+FERG,FERG,FERGUSON ENTERPRISES,True,USD,1.0203541433211838,1.0203541433211838,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+ATCO A,ATCO-A.ST,ATLAS COPCO CLASS A,False,SEK,0.8330070705258655,0.8881147372523299,260,0.10310554053423114,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+IQV,IQV,IQVIA HOLDINGS INC,True,USD,1.0687437615518338,1.0687437615518338,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+VST,VST,VISTRA,True,USD,1.308746906990644,1.308746906990644,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+BAS,BAS.DE,BASF N,False,EUR,0.6150685269619012,0.7420959130644738,260,0.10819111928430807,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+VYLR,VYLR,VYLOR,True,USD,1.0,1.0,52,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+VTR,VTR,VENTAS REIT,True,USD,0.475428748400344,0.475428748400344,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+TEVA,TEVA,TEVA PHARMACEUTICAL INDUSTRIES,False,USD,1.1249459013909353,1.0837137539319268,260,0.15743149206589555,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+388,0388.HK,HONG KONG EXCHANGES AND CLEARING,False,HKD,0.5462839899496735,0.6960102732662813,260,0.12975640405111924,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+ROP,ROP,ROPER TECHNOLOGIES,True,USD,0.6230718111911598,0.6230718111911598,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+CMG,CMG,CHIPOTLE MEXICAN GRILL,True,USD,0.9543986401890344,0.9543986401890344,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+EXC,EXC,EXELON CORP,True,USD,0.2600643659150606,0.2600643659150606,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+WAT,WAT,WATERS CORP,True,USD,0.974820653467177,0.974820653467177,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+ADSK,ADSK,AUTODESK,True,USD,1.236545055987002,1.236545055987002,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+ENI,ENI.DE,ENI,False,EUR,0.36189568141670303,0.5724701065491911,260,0.09895994739953513,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+BN,BN.PA,DANONE SA,False,EUR,0.056840857817855264,0.36808337473796304,260,0.07538734287695958,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+EOAN,EOAN.DE,E.ON N,False,EUR,0.23857152102094295,0.48984291908403177,260,0.08432091921510752,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+F,F,FORD MOTOR CO,True,USD,1.1746477055162394,1.1746477055162394,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+BIIB,BIIB,BIOGEN,True,USD,0.6988455481321361,0.6988455481321361,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+TSCO,TSCO.L,TESCO PLC,False,GBP,0.19275090203289458,0.4591431043620394,260,0.08377255252675911,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+PYPL,PYPL,PAYPAL HOLDINGS,True,USD,1.3686381354488777,1.3686381354488777,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+GRMN,GRMN,GARMIN,True,USD,0.968193297062964,0.968193297062964,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+DVN,DVN,DEVON ENERGY,True,USD,0.7758887675621254,0.7758887675621254,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+NTRA,NTRA,NATERA,False,USD,1.4798132165358504,1.3214748550790199,260,0.18482459235392037,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+AAL,AAL.L,ANGLO AMERICAN PLC,False,GBP,1.1349105094739467,1.0903900413475442,260,0.14800960841514776,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+YUM,YUM,YUM BRANDS,True,USD,0.4886439037170893,0.4886439037170893,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+GIVN,GIVN.SW,GIVAUDAN SA,False,CHF,0.4661492013876279,0.6423199649297107,260,0.09028668468611799,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+BKR,BKR,BAKER HUGHES CLASS A,True,USD,0.836909002302031,0.836909002302031,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+ED,ED,CONSOLIDATED EDISON,True,USD,0.1050630884343606,0.1050630884343606,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+MSCI,MSCI,MSCI,True,USD,1.020679847161355,1.020679847161355,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+ROK,ROK,ROCKWELL AUTOMATION,True,USD,1.2277070301058493,1.2277070301058493,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+8053,8053.T,SUMITOMO,False,JPY,0.6356350656692277,0.7558754939983826,260,0.09065727925690042,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+KDP,KDP,KEURIG DR PEPPER INC,True,USD,0.2944322786332425,0.2944322786332425,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+RMS,RMS.PA,HERMES INTERNATIONAL,False,EUR,0.9947185958134764,0.9964614591950294,260,0.10834960291441406,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+ATD,ATD.TO,ALIMENTATION COUCHE TARD INC,False,CAD,0.5079447196911294,0.6703229621930568,260,0.09570588785631479,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+STT,STT,STATE STREET,True,USD,1.12800558271122,1.12800558271122,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+NOKIA,NOKIA.PA,NOKIA,False,EUR,,,0,,no_data,yfinance 5y daily vs URTH (FX-adjustiert)
+7267,7267.T,HONDA MOTOR,False,JPY,0.6086999694262121,0.7378289795155621,260,0.09180719117093741,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+WCN,WCN,WASTE CONNECTIONS,False,USD,0.41214903356076016,0.6061398524857093,260,0.07429004293685369,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+SSE,SSE.L,SSE PLC,False,GBP,0.25325599239496954,0.49968151490462964,260,0.10000775800116488,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+AIG,AIG,AMERICAN INTERNATIONAL GROUP,True,USD,0.7068930485628062,0.7068930485628062,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+RKT,RKT.L,RECKITT BENCKISER GROUP PLC,False,GBP,0.18189584846123094,0.45187021846902475,260,0.0929276721729328,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+STAN,STAN.L,STANDARD CHARTERED PLC,False,GBP,0.8912049461502546,0.9271073139206707,260,0.115208779660498,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+6752,6752.T,PANASONIC HOLDINGS,False,JPY,0.8056318565313834,0.8697733438760269,260,0.11732880262486954,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+FIX,FIX,COMFORT SYSTEMS USA,True,USD,1.5472191081536697,1.5472191081536697,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+PRX,PRX.AS,PROSUS NV CLASS N,False,EUR,0.6835144556928298,0.787954685314196,260,0.15810647221225702,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+9434,9434.T,SOFTBANK,False,JPY,0.169440975057575,0.4435254532885753,260,0.04679579249140218,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+6701,6701.T,NEC,False,JPY,0.5173686012747267,0.6766369628540669,260,0.11839404275601224,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+RWE,RWE.DE,RWE AG,False,EUR,0.230033674325352,0.48412256179798585,260,0.10185650394140129,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+UCB,UCB.BR,UCB SA,False,EUR,0.46157928789041297,0.6392581228865768,260,0.1417873805151871,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+CIEN,CIEN,CIENA,True,USD,1.6855019746284303,1.6855019746284303,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+6702,6702.T,FUJITSU,False,JPY,0.5485383133717208,0.6975206699590529,260,0.10837730146002392,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+AMP,AMP,AMERIPRISE FINANCE INC,True,USD,1.1149493176578984,1.1149493176578984,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+TER,TER,TERADYNE,True,USD,2.0437359453895323,2.0437359453895323,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+2914,2914.T,JAPAN TOBACCO,False,JPY,0.3017106452275336,0.5321461323024476,260,0.0697695061949068,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+FITB,FITB,FIFTH THIRD BANCORP,True,USD,1.0504969763781569,1.0504969763781569,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+SDZ,SDZ.SW,SANDOZ GROUP AG,False,CHF,0.5053636159584379,0.6685936226921534,167,0.12887789020265303,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+HLN,HLN.L,HALEON PLC,False,GBP,-0.05574523816217705,0.2926506904313414,230,0.09962244493925246,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+VEEV,VEEV,VEEVA SYSTEMS CLASS A,True,USD,0.9483185978040922,0.9483185978040922,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+GALD,GALD.SW,GALDERMA GROUP N AG,False,CHF,0.7682508081873403,0.844728041485518,143,0.15353675123918611,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+CBRE,CBRE,CBRE GROUP CLASS A,True,USD,1.0584234697476649,1.0584234697476649,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+HOLN,HOLN.SW,HOLCIM LTD AG,False,CHF,0.7114272824734157,0.8066562792571885,260,0.12394632330339712,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+NKE,NKE,NIKE CLASS B,True,USD,1.056646554054887,1.056646554054887,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+RBLX,RBLX,ROBLOX CLASS A,False,USD,1.718324785213364,1.481277606092954,260,0.22353047411973956,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+XYZ,XYZ,BLOCK CLASS A,True,USD,2.2170272634438986,2.2170272634438986,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+CABK,CABK.MC,CAIXABANK SA,False,EUR,0.3464968387129002,0.5621528819376431,260,0.11990926284854891,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+DSV,DSV.CO,DSV,False,DKK,0.8545705587696406,0.9025622743756592,260,0.12007830598519313,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+8750,8750.T,DAIICHI LIFE GROUP,False,JPY,0.6166273290618143,0.7431403104714156,260,0.09864986862757663,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+DOL,DOL.TO,DOLLARAMA,False,CAD,0.3333715104224665,0.5533589119830525,260,0.08357749436987819,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+RHM,RHM.DE,RHEINMETALL AG,False,EUR,0.4551120625166521,0.6349250818861569,260,0.19548226020341364,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+WEC,WEC,WEC ENERGY GROUP,True,USD,0.2392081310045572,0.2392081310045572,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+P,P,EVERPURE INC CLASS A,True,USD,1.708684547884,1.708684547884,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+CARR,CARR,CARRIER GLOBAL,True,USD,1.1440381476490251,1.1440381476490251,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+FFH,FFH.TO,FAIRFAX FINANCIAL HOLDINGS SUB VOT,False,CAD,0.43481094776559603,0.6213233350029495,260,0.090117316029738,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+EBAY,EBAY,EBAY,True,USD,0.8706334329056443,0.8706334329056443,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+ALC,ALC.SW,ALCON AG,False,CHF,0.6155844179069409,0.7424415599976504,260,0.08712879843259028,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+8630,8630.T,SOMPO HOLDINGS,False,JPY,0.5097630326850238,0.671541231898966,260,0.0861738406259058,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+SYY,SYY,SYSCO HOLDINGS CORP,True,USD,0.5258495076791644,0.5258495076791644,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+CCI,CCI,CROWN CASTLE,True,USD,0.48111455237365,0.48111455237365,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+CCL,CCL,CARNIVAL CORP LTD,True,USD,1.9116788783375485,1.9116788783375485,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+TTWO,TTWO,TAKE TWO INTERACTIVE SOFTWARE,True,USD,0.7960313313299601,0.7960313313299601,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+CSU,CSU.TO,CONSTELLATION SOFTWARE,False,CAD,0.840569013506445,0.8931812390493181,260,0.1140629210257687,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+MCHP,MCHP,MICROCHIP TECHNOLOGY INC,True,USD,1.8740671448078563,1.8740671448078563,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+KR,KR,KROGER,True,USD,0.042409917226469,0.042409917226469,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+8002,8002.T,MARUBENI,False,JPY,0.7083398569736934,0.8045877041723746,260,0.10200596200336717,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+8591,8591.T,ORIX,False,JPY,0.6293185711601761,0.751643442677318,260,0.07413186059857765,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+HIG,HIG,HARTFORD INSURANCE GROUP,True,USD,0.5365151145529594,0.5365151145529594,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+WDS,WDS.AX,WOODSIDE ENERGY GROUP LTD,False,AUD,0.0974470305294565,0.39528951045473587,260,0.11776060995177634,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+LR,LR.PA,LEGRAND SA,False,EUR,0.8415464636539176,0.8938361306481248,260,0.0952171567768974,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+8725,8725.T,MS&AD INSURANCE GROUP HOLDINGS,False,JPY,0.638404241569151,0.7577308418513312,260,0.09608402449995367,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+ILMN,ILMN,ILLUMINA,True,USD,1.2931153966824076,1.2931153966824076,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+CBOE,CBOE,CBOE GLOBAL MARKETS,True,USD,0.1029093615756563,0.1029093615756563,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+6367,6367.T,DAIKIN INDUSTRIES LTD,False,JPY,0.6355190169822118,0.7557977413780819,260,0.09511703377509832,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+AD,AD.AS,KONINKLIJKE AHOLD DELHAIZE,False,EUR,0.2552491854823077,0.5010169542731462,260,0.07651053229857968,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+SLF,SLF.TO,SUN LIFE FINANCIAL INC,False,CAD,0.6161706065141975,0.7428343063645124,260,0.0645514746980136,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+PRU,PRU,PRUDENTIAL FINANCIAL INC,True,USD,0.9321693549264364,0.9321693549264364,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+RIO,RIO.AX,RIO TINTO,False,AUD,0.2332215917794265,0.48625846649221577,260,0.1038326356208848,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+GMG,GMG.AX,GOODMAN GROUP UNITS,False,AUD,0.6264388124284292,0.7497140043270476,260,0.10388315929173765,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+NTAP,NTAP,NETAPP INC,True,USD,1.1895466973182278,1.1895466973182278,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+INSM,INSM,INSMED,False,USD,0.7345244337678043,0.8221313706244289,260,0.3181092561502936,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+PEG,PEG,PUBLIC SERVICE ENTERPRISE GROUP,True,USD,0.4603569051310542,0.4603569051310542,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+OXY,OXY,OCCIDENTAL PETROLEUM,True,USD,0.5713999961973301,0.5713999961973301,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+CVE,CVE.TO,CENOVUS ENERGY,False,CAD,0.4198289519590837,0.6112853978125861,260,0.16287025649434364,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+ACGL,ACGL,ARCH CAPITAL GROUP,True,USD,0.4143946549812228,0.4143946549812228,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+WDAY,WDAY,WORKDAY CLASS A,True,USD,1.0852619620642947,1.0852619620642947,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+ORA,ORA.PA,ORANGE SA,False,EUR,0.007697544631515334,0.33515735490311527,260,0.07665385587439538,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+G,G.MI,ASSICURAZIONI GENERALI,False,EUR,0.5138872631412629,0.6743044663046462,260,0.07804019992891241,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+ZTS,ZTS,ZOETIS CLASS A,True,USD,0.7841624387600125,0.7841624387600125,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+ASSA B,ASSA-B.ST,ASSA ABLOY B,False,SEK,0.6382579166282293,0.7576328041409137,260,0.08293015407862224,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+OKTA,OKTA,OKTA CLASS A,True,USD,1.5735624397808945,1.5735624397808945,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+DHI,DHI,D R HORTON,True,USD,0.931122219401481,0.931122219401481,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+REP,REP.DE,REPSOL,False,EUR,0.41385587929758977,0.6072834391293851,260,0.11771768873501638,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+IMB,IMB.L,IMPERIAL BRANDS PLC,False,GBP,0.16471070819187444,0.4403561744885559,260,0.09423504680404912,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+FANG,FANG,DIAMONDBACK ENERGY,True,USD,0.6640462255899436,0.6640462255899436,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+EXPN,EXPN.L,EXPERIAN PLC,False,GBP,0.923741279449046,0.9489066572308609,260,0.09405552268465371,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+VMC,VMC,VULCAN MATERIALS,True,USD,0.9047028941931076,0.9047028941931076,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+POW,POW.TO,POWER CORPORATION OF CANADA,False,CAD,0.5377623131044884,0.6903007497800073,260,0.07396713761280334,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+LH,LH,LABCORP HOLDINGS,True,USD,0.5878133707399485,0.5878133707399485,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+PAYX,PAYX,PAYCHEX,True,USD,0.6758610815341584,0.6758610815341584,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+GMAB,GMAB.CO,GENMAB,False,DKK,0.6144817458773015,0.741702769737792,260,0.15304446489127807,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+RMD,RMD,RESMED,True,USD,0.7609456680795602,0.7609456680795602,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+IBKR,IBKR,INTERACTIVE BROKERS GROUP INC CLAS,True,USD,1.2212894186821857,1.2212894186821857,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+ASM,ASM.AS,ASM INTERNATIONAL NV,False,EUR,1.4778251030040823,1.3201428190127353,260,0.1623303669128878,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+WTW,WTW,WILLIS TOWERS WATSON,True,USD,0.4875025732998201,0.4875025732998201,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+IFC,IFC.TO,INTACT FINANCIAL CORP,False,CAD,0.25483905109043015,0.5007421642305883,260,0.06995944436067623,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+SAND,SAND.ST,SANDVIK,False,SEK,0.7849306712144617,0.8559035497136893,260,0.10493354515608735,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+SIKA,SIKA.SW,SIKA AG,False,CHF,0.9908263230670119,0.993853636454898,260,0.1019482487275316,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+GEHC,GEHC,GE HEALTHCARE TECHNOLOGIES,True,USD,1.0081615488824622,1.0081615488824622,1002,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+MLM,MLM,MARTIN MARIETTA MATERIALS,True,USD,0.949313279189633,0.949313279189633,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+EBS,EBS.VI,ERSTE GROUP BANK AG,False,EUR,0.7621774846591356,0.8406589147216208,260,0.12191923678987243,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+CPAY,CPAY,CORPAY,True,USD,1.0780848061403658,1.0780848061403658,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+JBL,JBL,JABIL,True,USD,1.423259659749481,1.423259659749481,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+SGO,SGO.PA,COMPAGNIE DE SAINT GOBAIN SA,False,EUR,0.8733278838034487,0.9151296821483106,260,0.1157525177177774,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+CLS,CLS.TO,CELESTICA,False,CAD,2.081520291543176,1.7246185953339281,260,0.19835136455976138,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+SUNB,SUNB,SUNBELT RENTALS HOLDINGS INC,False,USD,,,0,,no_data,yfinance 5y daily vs URTH (FX-adjustiert)
+6723,6723.T,RENESAS ELECTRONICS CORP,False,JPY,1.324409725371201,1.2173545159987047,260,0.1393815782538237,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+PRU,PRU.L,PRUDENTIAL PLC,False,GBP,0.7435637334897893,0.8281877014381589,260,0.11347028185532762,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+III,III.L,3I GROUP FUND PLC,False,GBP,0.9120545011570144,0.9410765157751997,260,0.11578483626334257,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+LUMI,LUMI.TA,BANK LEUMI LE ISRAEL,False,ILS,-0.2033858038911644,0.2,260,0.10289212377165306,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+TDY,TDY,TELEDYNE TECHNOLOGIES,True,USD,0.9147988184964372,0.9147988184964372,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+FLEX,FLEX,FLEX LTD,True,USD,1.6424835414141978,1.6424835414141978,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+6301,6301.T,KOMATSU,False,JPY,0.7608934093444689,0.8397985842607942,260,0.09601581933135814,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+IRM,IRM,IRON MOUNTAIN INC,True,USD,0.999197302552638,0.999197302552638,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+CNC,CNC,CENTENE CORP,True,USD,0.4108726027111392,0.4108726027111392,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+MTD,MTD,METTLER TOLEDO,True,USD,1.0877732308901915,1.0877732308901915,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+FER,FER.MC,FERROVIAL NV,False,EUR,0.6650505986944686,0.7755839011252941,260,0.07785925083577382,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+PCG,PCG,PG&E,True,USD,0.580021640955093,0.580021640955093,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+IR,IR,INGERSOLL RAND,True,USD,1.1763377566010425,1.1763377566010425,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+U11,U11.SI,UNITED OVERSEAS BANK,False,SGD,0.399846061719334,0.5978968613519537,260,0.07424193741881485,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+9432,9432.T,NTT,False,JPY,0.18627502533002419,0.4548042669711162,260,0.05176097667627462,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+ADM,ADM,ARCHER DANIELS MIDLAND,True,USD,0.427957438215263,0.427957438215263,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+4568,4568.T,DAIICHI SANKYO LTD,False,JPY,0.5793828128399945,0.7181864846027963,260,0.11402334623762174,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+STLD,STLD,STEEL DYNAMICS INC,True,USD,1.1436803082463036,1.1436803082463036,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+4578,4578.T,OTSUKA HOLDINGS,False,JPY,0.3271307285877478,0.549177588153791,260,0.0916912186831771,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+6954,6954.T,FANUC CORP,False,JPY,0.8931242327397203,0.9283932359356126,260,0.10314320421674601,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+ODFL,ODFL,OLD DOMINION FREIGHT LINE,True,USD,1.1705029148207318,1.1705029148207318,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+ALAB,ALAB,ASTERA LABS,False,USD,2.842989634754459,2.2348030552854876,143,0.4201089138521034,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+RVMD,RVMD,REVOLUTION MEDICINES,False,USD,1.4082080799613428,1.2734994135740998,260,0.22490241276218165,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+EME,EME,EMCOR GROUP,True,USD,1.1377459597589232,1.1377459597589232,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+NTR,NTR.TO,NUTRIEN,False,CAD,0.29997477379955423,0.5309830984457014,260,0.12915421958592918,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+EXR,EXR,EXTRA SPACE STORAGE REIT,True,USD,0.7147679649481222,0.7147679649481222,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+AXON,AXON,AXON ENTERPRISE,True,USD,1.2204080118248526,1.2204080118248526,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+DANSKE,DANSKE.CO,DANSKE BANK,False,DKK,0.5541199264959625,0.701260350752295,260,0.10424841039772055,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+DGX,DGX,QUEST DIAGNOSTICS INC,True,USD,0.3342515833343746,0.3342515833343746,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+7182,7182.T,JAPAN POST BANK LTD,False,JPY,0.4673691916340643,0.6431373583948231,260,0.08744602498797832,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+DG,DG,DOLLAR GENERAL CORP,True,USD,0.3688822126455301,0.3688822126455301,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+SLHN,SLHN.SW,SWISS LIFE HOLDING AG,False,CHF,0.5627836696022737,0.7070650586335234,260,0.06332969752465681,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+DLTR,DLTR,DOLLAR TREE INC,True,USD,0.6529658035184432,0.6529658035184432,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+SWED A,SWED-A.ST,SWEDBANK,False,SEK,0.48901811725023997,0.6576421385576607,260,0.0852826622563013,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+AEE,AEE,AMEREN,True,USD,0.3080687231173799,0.3080687231173799,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+DXCM,DXCM,DEXCOM INC,True,USD,1.0770234158499594,1.0770234158499594,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+AMS,AMS.MC,AMADEUS IT GROUP,False,EUR,0.6684569235037685,0.777866138747525,260,0.09367651782451272,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+FTS,FTS.TO,FORTIS,False,CAD,0.05631873417953395,0.3677335519002878,260,0.06172604851960826,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+RKLB,RKLB,ROCKET LAB CORP,False,USD,2.5646718181541233,2.0483301181632627,260,0.26512698261183526,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+PRY,PRY.MI,PRYSMIAN,False,EUR,1.0792956228908281,1.0531280673368548,260,0.11815849614290642,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+TCL,TCL.AX,TRANSURBAN GROUP STAPLED UNITS,False,AUD,0.22490709155620758,0.48068775134265906,260,0.06457791303735104,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+CPRT,CPRT,COPART,True,USD,0.8052478959699114,0.8052478959699114,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+SE,SE,SEA ADS REPRESENTING LTD CLASS A,False,USD,1.9329290712389529,1.6250624777300986,260,0.19934623958692088,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+MBG,MBG.DE,MERCEDES-BENZ GROUP N AG,False,EUR,0.6639935035492327,0.774875647377986,260,0.10702951264203692,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+STMPA,STMPA.PA,STMICROELECTRONICS,False,EUR,1.3448805872208567,1.231069993437974,260,0.15593278256191967,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+LYV,LYV,LIVE NATION ENTERTAINMENT,True,USD,1.0409581603755678,1.0409581603755678,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+VOD,VOD.L,VODAFONE GROUP PLC,False,GBP,0.3517780772324222,0.565691311745723,260,0.10508453681659015,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+ULTA,ULTA,ULTA BEAUTY INC,True,USD,0.845164554065393,0.845164554065393,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+4519,4519.T,CHUGAI PHARMACEUTICAL LTD,False,JPY,0.45846216950976276,0.6371696535715411,260,0.11798315265108597,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+AWK,AWK,AMERICAN WATER WORKS,True,USD,0.2617310753151321,0.2617310753151321,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+NTRS,NTRS,NORTHERN TRUST,True,USD,1.0468814915312048,1.0468814915312048,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+VRSK,VRSK,VERISK ANALYTICS,True,USD,0.4173463241581749,0.4173463241581749,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+4503,4503.T,ASTELLAS PHARMA,False,JPY,0.3776945091053241,0.5830553211005671,260,0.0868510734591438,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+CCO,CCO.TO,CAMECO,False,CAD,1.274584921770159,1.1839718975860065,260,0.16958083775603733,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+HO,HO.PA,THALES SA,False,EUR,0.22042177221218667,0.47768258738216507,260,0.1310497168497498,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+ON,ON,ON SEMICONDUCTOR CORP,True,USD,2.0776571302717555,2.0776571302717555,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+6762,6762.T,TDK,False,JPY,1.1710534970558681,1.1146058430274317,260,0.1249917754887594,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+5108,5108.T,BRIDGESTONE,False,JPY,0.5172664408499564,0.6765685153694708,260,0.06654419849951501,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+RPRX,RPRX,ROYALTY PHARMA PLC CLASS A,False,USD,0.4329510782491731,0.620077222426946,260,0.07832955206852761,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+DOV,DOV,DOVER,True,USD,0.9994519529026524,0.9994519529026524,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+SEB A,SEB-A.ST,SKANDINAVISKA ENSKILDA BANKEN,False,SEK,0.5385606850577201,0.6908356589886726,260,0.07640708704320452,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+EQT,EQT,EQT,True,USD,0.7919995953190251,0.7919995953190251,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+ATI,ATI,ATI,False,USD,1.4225475393535691,1.2831068513668915,260,0.14347535258139082,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+ADS,ADS.DE,ADIDAS N AG,False,EUR,0.7669307380349129,0.8438435944833917,260,0.13462252209550005,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+ATO,ATO,ATMOS ENERGY,True,USD,0.3160254934660944,0.3160254934660944,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+8802,8802.T,MITSUBISHI ESTATE CO LTD,False,JPY,0.42151964156496174,0.6124181598485243,260,0.08405516294811968,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+VLTO,VLTO,VERALTO,True,USD,0.5337705794830621,0.5337705794830621,802,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+AV.,AV.L,AVIVA PLC,False,GBP,0.5373218003316708,0.6900056062222195,260,0.08396041546424768,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+TWLO,TWLO,TWILIO CLASS A,True,USD,1.6988410946715635,1.6988410946715635,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+ZS,ZS,ZSCALER,False,USD,1.796807344741237,1.533860920976629,260,0.19341393589608635,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+7751,7751.T,CANON,False,JPY,0.48803042828780974,0.6569803869528326,260,0.06594456964087907,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+CASY,CASY,CASEYS GENERAL STORES,True,USD,0.4676945386856638,0.4676945386856638,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+HPQ,HPQ,HP INC,True,USD,1.083813136112756,1.083813136112756,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+RJF,RJF,RAYMOND JAMES,True,USD,0.979625304993737,0.979625304993737,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+MTB,MTB,M&T BANK,True,USD,0.8640230590049996,0.8640230590049996,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+PPL,PPL.TO,PEMBINA PIPELINE,False,CAD,0.2636941696973693,0.5066750936972375,260,0.08538652463068527,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+BIP,BIP.TO,BROOKFIELD INFRASTRUCTURE PARTNERS,False,CAD,,,0,,no_data,yfinance 5y daily vs URTH (FX-adjustiert)
+WST,WST,WEST PHARMACEUTICAL SERVICES,True,USD,0.8634349507332436,0.8634349507332436,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+FISV,FISV,FISERV,True,USD,0.7869581538804934,0.7869581538804934,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+CTSH,CTSH,COGNIZANT TECHNOLOGY SOLUTIONS CLA,True,USD,0.7974219566606825,0.7974219566606825,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+DTE,DTE,DTE ENERGY,True,USD,0.3211215977156514,0.3211215977156514,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+EXPE,EXPE,EXPEDIA GROUP,True,USD,1.347061423847781,1.347061423847781,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+VRSN,VRSN,VERISIGN,True,USD,0.6942002508239892,0.6942002508239892,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+ALL,ALL.AX,ARISTOCRAT LEISURE,False,AUD,0.4403964515514138,0.6250656225394473,260,0.09369674726532398,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+CHD,CHD,CHURCH AND DWIGHT,True,USD,0.1894903629236456,0.1894903629236456,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+5802,5802.T,SUMITOMO ELECTRIC INDUSTRIES,False,JPY,1.0855521739639755,1.0573199565558637,260,0.13308080218642504,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+OMC,OMC,OMNICOM GROUP INC,True,USD,0.7424731089484359,0.7424731089484359,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+EL,EL,ESTEE LAUDER INC CLASS A,True,USD,1.2791427113803675,1.2791427113803675,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+OTIS,OTIS,OTIS WORLDWIDE,True,USD,0.6434772816677927,0.6434772816677927,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+CCEP,CCEP,COCA COLA EUROPACIFIC PARTNERS PLC,False,USD,0.5889387087763266,0.7245889348801389,260,0.07383927289620652,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+669,0669.HK,TECHTRONIC INDUSTRIES,False,HKD,1.0572019988705719,1.0383253392432832,260,0.13356964992532824,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+ARES,ARES,ARES MANAGEMENT CLASS A,True,USD,1.522997790284727,1.522997790284727,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+IHG,IHG,INTERCONTINENTAL HOTELS GROUP PLC,False,USD,0.8938629886432047,0.9288882023909473,260,0.08004610959313528,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+DRI,DRI,DARDEN RESTAURANTS,True,USD,0.6900940940667718,0.6900940940667718,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+L,L.TO,LOBLAW COMPANIES LTD,False,CAD,0.19622325987285388,0.4614695841148121,260,0.08268843817549044,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+WOW,WOW.AX,WOOLWORTHS GROUP,False,AUD,0.16294540060613089,0.4391734184061077,260,0.08255086322013704,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+AER,AER,AERCAP HOLDINGS,False,USD,1.056945429156206,1.038153437534658,260,0.09039167630010862,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+HBAN,HBAN,HUNTINGTON BANCSHARES INC,True,USD,1.0299113194669005,1.0299113194669005,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+FFIV,FFIV,F5,True,USD,1.0898183850069911,1.0898183850069911,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+ERIC B,ERIC-B.ST,ERICSSON B,False,SEK,0.6832510531391551,0.787778205603234,260,0.11884648223102859,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+QBE,QBE.AX,QBE INSURANCE GROUP,False,AUD,0.34811487377593325,0.5632369654298753,260,0.0873819018186474,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+EXPD,EXPD,EXPEDITORS INTERNATIONAL OF WASHIN,True,USD,0.7500455889263974,0.7500455889263974,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+EQNR,EQNR.OL,EQUINOR,False,NOK,-0.2864047658798727,0.2,260,0.1194380732000546,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+PPG,PPG,PPG INDUSTRIES,True,USD,1.009254904878378,1.009254904878378,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+6146,6146.T,DISCO CORP,False,JPY,1.2224599246463388,1.1490481495130471,260,0.151716357168564,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+POLI,POLI.TA,BANK HAPOALIM BM,False,ILS,-0.21030961804205944,0.2,260,0.09877477513965749,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+8801,8801.T,MITSUI FUDOSAN,False,JPY,0.4112405471065442,0.6055311665613846,260,0.08657032976491465,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+8015,8015.T,TOYOTA TSUSHO,False,JPY,0.9037337557355495,0.9355016163428183,260,0.1008575366257728,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+4901,4901.T,FUJIFILM HOLDINGS,False,JPY,0.5922661280306842,0.7268183057805585,260,0.08375187420553526,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+FE,FE,FIRSTENERGY CORP,True,USD,0.2875436725496064,0.2875436725496064,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+DNB,DNB.OL,DNB BANK,False,NOK,0.303628002226395,0.5334307614916847,260,0.0612419027456478,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+CINF,CINF,CINCINNATI FINANCIAL,True,USD,0.6168387505264069,0.6168387505264069,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+SAMPO,SAMPO.HE,SAMPO CLASS A,False,EUR,0.28695982632732536,0.5222630836393081,260,0.07055830639351456,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+VIE,VIE.PA,VEOLIA ENVIRON. SA,False,EUR,0.5738650277098868,0.7144895685656242,260,0.09255895354791313,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+Q,Q,QNITY ELECTRONICS,True,USD,2.481183219914496,2.481183219914496,285,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+PUB,PUB.PA,PUBLICIS GROUPE,False,EUR,0.7370496455805633,0.8238232625389774,260,0.09695079361149699,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+Z74,Z74.SI,SINGAPORE TELECOMMUNICATIONS LTD,False,SGD,0.1710687833169827,0.4446160848223784,260,0.07509264366255271,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+ES,ES,EVERSOURCE ENERGY,True,USD,0.3641247232411958,0.3641247232411958,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+ENTG,ENTG,ENTEGRIS INC,False,USD,2.1584378705892906,1.776153373294825,260,0.16046043346304367,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+ATCO B,ATCO-B.ST,ATLAS COPCO CLASS B,False,SEK,0.7926121828559413,0.8610501625134808,260,0.09822531666896583,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+KBC,KBC.BR,KBC GROEP,False,EUR,0.6627446042070567,0.7740388848187281,260,0.10036812642045452,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+ESLT,ESLT.TA,ELBIT SYSTEMS,False,ILS,-0.24286600252843252,0.2,260,0.1380266349764197,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+DSFIR,DSFIR.AS,DSM FIRMENICH AG,False,EUR,0.47363500236646466,0.6473354515855314,191,0.14349036828290693,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+VICI,VICI,VICI PPTYS INC,True,USD,0.525941318640623,0.525941318640623,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+TPR,TPR,TAPESTRY,True,USD,1.195004118720975,1.195004118720975,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+PTC,PTC,PTC,True,USD,0.9652987614397096,0.9652987614397096,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+PHM,PHM,PULTEGROUP,True,USD,1.0296225379750248,1.0296225379750248,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+FTI,FTI,TECHNIPFMC PLC,False,USD,0.9326967836959107,0.9549068450762601,260,0.14970927940749598,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+8604,8604.T,NOMURA HOLDINGS,False,JPY,0.7956961515193864,0.863116421517989,260,0.08692339377571849,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+UTHR,UTHR,UNITED THERAPEUTICS,False,USD,0.6151820019744352,0.7421719413228716,260,0.12700562433966633,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+MT,MT.AS,ARCELORMITTAL SA,False,EUR,0.9874207889963154,0.9915719286275313,260,0.1287391715737108,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+MKL,MKL,MARKEL GROUP,False,USD,0.5906596934216114,0.7257419945924797,260,0.07533818938905139,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+HEIA,HEIA.AS,HEINEKEN NV,False,EUR,0.3041306462657478,0.5337675329980511,260,0.08930412025200737,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+VWS,VWS.CO,VESTAS WIND SYSTEMS,False,DKK,0.6699214942078409,0.7788474011192534,260,0.17208542064067028,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+EIX,EIX,EDISON INTERNATIONAL,True,USD,0.5103472601820168,0.5103472601820168,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+3382,3382.T,SEVEN & I HOLDINGS,False,JPY,0.32515719288298267,0.5478553192315985,260,0.08024759105377997,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+6971,6971.T,KYOCERA,False,JPY,0.6934942041445967,0.7946411167768799,260,0.08181740323783171,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+CNP,CNP,CENTERPOINT ENERGY,True,USD,0.3480764735890341,0.3480764735890341,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+HAL,HAL,HALLIBURTON,True,USD,0.8393729099702569,0.8393729099702569,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+K,K.TO,KINROSS GOLD,False,CAD,0.9330669977652849,0.955154888502741,260,0.1802334976099417,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+STE,STE,STERIS,True,USD,0.6829655068375319,0.6829655068375319,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+LDO,LDO.MI,LEONARDO FINMECCANICA SPA,False,EUR,0.4756690313405492,0.648698250998168,260,0.14118970407677112,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+FRE,FRE.DE,FRESENIUS N,False,EUR,0.4009907177029918,0.5986637808610045,260,0.10793033164331858,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+NXT,NXT.L,NEXT PLC,False,GBP,0.48475355699446815,0.6547848831862937,260,0.0955461158504197,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+FOXA,FOXA,FOX CLASS A,True,USD,0.6452872339877935,0.6452872339877935,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+HEI,HEI.DE,HEIDELBERG MATERIALS AG,False,EUR,0.5890847613245421,0.7246867900874432,260,0.12796203786808566,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+PFG,PFG,PRINCIPAL FINANCIAL GROUP INC,True,USD,0.9697333474189612,0.9697333474189612,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+8309,8309.T,SUMITOMO MITSUI TRUST GROUP,False,JPY,0.5654660931406088,0.7088622824042079,260,0.07899008291177358,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+CDW,CDW,CDW,True,USD,1.0525902497073722,1.0525902497073722,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+HSY,HSY,HERSHEY FOODS,True,USD,0.141627846112209,0.141627846112209,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+TECK.B,TECK-B.TO,TECK RESOURCES SUBORDINATE VOTING,False,CAD,1.1722075291698595,1.1153790445438059,260,0.1631150249578429,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+WKL,WKL.AS,WOLTERS KLUWER,False,EUR,0.4992488932037114,0.6644967584464867,260,0.1026315359918918,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+2802,2802.T,AJINOMOTO,False,JPY,0.6604226600715593,0.7724831822479448,260,0.09208632923290389,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+MDB,MDB,MONGODB CLASS A,False,USD,2.1156313861641576,1.7474730287299858,260,0.2290948082735278,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+PPL,PPL,PPL CORP,True,USD,0.3565045113262727,0.3565045113262727,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+AENA,AENA.MC,AENA SME SA,False,EUR,0.4434060750017801,0.6270820702511927,260,0.0842046089594515,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+4452,4452.T,KAO,False,JPY,0.146859279144846,0.4283957170270468,260,0.07230924843607194,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+ALNY,ALNY,ALNYLAM PHARMACEUTICALS,False,USD,1.0500014899747359,1.0335009982830732,260,0.19350105694245795,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+ABN,ABN.AS,ABN AMRO BANK NV,False,EUR,0.7535785952984253,0.834897658849945,260,0.11372518288992126,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+2388,2388.HK,BOC HONG KONG HOLDINGS LTD,False,HKD,0.21285010780033126,0.47260957222622196,260,0.0852435056171882,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+6902,6902.T,DENSO,False,JPY,0.7404007272904581,0.826068487284607,260,0.08331540375276399,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+9020,9020.T,EAST JAPAN RAILWAY,False,JPY,0.0680408484238047,0.3755873684439492,260,0.06825240740926994,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+ROIV,ROIV,ROIVANT SCIENCES LTD,False,USD,0.9889804245784928,0.9926168844675902,260,0.18382973908804146,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+CFG,CFG,CITIZENS FINANCIAL GROUP INC,True,USD,1.1405696234960805,1.1405696234960805,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+STZ,STZ,CONSTELLATION BRANDS CLASS A,True,USD,0.4281956928292215,0.4281956928292215,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+5803,5803.T,FUJIKURA,False,JPY,1.3038292889104117,1.2035656235699759,260,0.18688014778586243,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+NRG,NRG,NRG ENERGY,True,USD,1.157186986233642,1.157186986233642,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+QSR,QSR.TO,RESTAURANTS BRANDS INTERNATIONAL,False,CAD,0.3519833164070828,0.5658288219927455,260,0.08357252352840798,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+RF,RF,REGIONS FINANCIAL,True,USD,1.009926380790696,1.009926380790696,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+BMPS,BMPS.MI,BANCA MONTE DEI PASCHI DI SIENA SP,False,EUR,0.9280139114155515,0.9517693206484195,260,0.20827918498901177,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+NN,NN.AS,NN GROUP,False,EUR,0.4466413480688548,0.6292497032061328,260,0.08572384035418756,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+7832,7832.T,BANDAI NAMCO HOLDINGS INC,False,JPY,0.39242032107594615,0.592921615120884,260,0.0989607964807412,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+MDLN,MDLN,MEDLINE CLASS A,False,USD,,,0,,no_data,yfinance 5y daily vs URTH (FX-adjustiert)
+6178,6178.T,JAPAN POST HOLDINGS LTD,False,JPY,0.40257442641429464,0.5997248656975774,260,0.07765118302728824,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+KNEBV,KNEBV.HE,KONE,False,EUR,0.3361109070089796,0.5551943076960164,260,0.09085292955613233,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+DD,DD,DUPONT DE NEMOURS,True,USD,1.0879084230793346,1.0879084230793346,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+PHIA,PHIA.DE,KONINKLIJKE PHILIPS,False,EUR,,,0,,no_data,yfinance 5y daily vs URTH (FX-adjustiert)
+RS,RS,RELIANCE STEEL & ALUMINUM,False,USD,0.8492036471107024,0.8989664435641707,260,0.09065930760772588,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+4661,4661.T,ORIENTAL LAND,False,JPY,0.41103285704088505,0.605392014217393,260,0.09191011094372686,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+8308,8308.T,RESONA HOLDINGS,False,JPY,0.6119641225740818,0.7400159621246349,260,0.11668380352298836,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+HEXA B,HEXA-B.ST,HEXAGON CLASS B,False,SEK,0.7073700432677147,0.8039379289893689,260,0.12298744897116477,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+HUBB,HUBB,HUBBELL,True,USD,1.0538701159596464,1.0538701159596464,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+XPO,XPO,XPO,False,USD,1.580443444714194,1.3888971079585102,260,0.16524952460922723,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+XYL,XYL,XYLEM INC,True,USD,0.9337410468583508,0.9337410468583508,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+BMW,BMW.DE,BMW,False,EUR,0.5749426257956619,0.7152115592830935,260,0.11210813968540848,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+NSIS B,NSIS-B.CO,NOVOZYMES B,False,DKK,0.5100505413689068,0.6717338627171676,260,0.10750939824328705,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+GPN,GPN,GLOBAL PAYMENTS INC,True,USD,1.0960637735250354,1.0960637735250354,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+SN,SN,SHARKNINJA,True,USD,1.470135013726784,1.470135013726784,848,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+PST,PST.MI,POSTE ITALIANE,False,EUR,0.6399289842865934,0.7587524194720177,260,0.0782810434433853,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+AMRZ,AMRZ,AMRIZE AG,False,USD,,,77,,insufficient_obs,yfinance 5y daily vs URTH (FX-adjustiert)
+NBIS,NBIS,NEBIUS NV CLASS A,False,USD,3.0785962958544664,2.3926595182224926,112,0.6121628350777987,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+9022,9022.T,CENTRAL JAPAN RAILWAY,False,JPY,0.14114442477780675,0.4245667646011305,260,0.07065156992919935,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+WSM,WSM,WILLIAMS SONOMA,True,USD,1.3804153231808434,1.3804153231808434,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+FWONK,FWONK,LIBERTY MEDIA SERIES C,False,USD,0.747013185447678,0.8304988342499444,260,0.09565700389768736,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+BBD.B,BBD-B.TO,BOMBARDIER CLASS B,False,CAD,1.5216347563786206,1.3494952867736758,260,0.1896270190329993,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+1,0001.HK,CK HUTCHISON HOLDINGS,False,HKD,0.3407354766836413,0.5582927693780397,260,0.09474989033327731,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+DTG,DTG.DE,DAIMLER TRUCK HOLDING E AG,False,EUR,0.6562538225510267,0.7696900611091879,260,0.12082041188110423,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+ADYEN,ADYEN.AS,ADYEN,False,EUR,1.4854118278407777,1.3252259246533211,260,0.19414942357552833,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+ML,ML.PA,MICHELIN,False,EUR,0.5399485497295438,0.6917655283187943,260,0.08991929891294632,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+KHC,KHC,KRAFT HEINZ,True,USD,0.1779078126216451,0.1779078126216451,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+BRO,BRO,BROWN & BROWN INC,True,USD,0.5301756199241594,0.5301756199241594,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+6273,6273.T,SMC (JAPAN) CORP,False,JPY,0.976673910500462,0.9843715200353096,260,0.11021618248393718,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+CMS,CMS,CMS ENERGY,True,USD,0.2261313047538242,0.2261313047538242,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+ZBH,ZBH,ZIMMER BIOMET HOLDINGS,True,USD,0.593055637769303,0.593055637769303,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+GEBN,GEBN.SW,GEBERIT AG,False,CHF,0.6838941021053794,0.7882090484106042,260,0.08721890730217284,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+ZM,ZM,ZOOM COMMUNICATIONS CLASS A,False,USD,1.4675321204000777,1.3132465206680521,260,0.13075348723498373,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+COIN,COIN,COINBASE GLOBAL CLASS A,True,USD,2.7278371755346025,2.7278371755346025,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+NST,NST.AX,NORTHERN STAR RESOURCES LTD,False,AUD,0.17689584525614283,0.4485202163216157,260,0.17983295496533722,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+5020,5020.T,ENEOS HOLDINGS,False,JPY,0.44978627672148014,0.6313568054033918,260,0.09298066633399305,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+5401,5401.T,NIPPON STEEL,False,JPY,0.4625031919519951,0.6398771386078368,260,0.0813899269269403,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+LPLA,LPLA,LPL FINANCIAL HOLDINGS,False,USD,0.9576278793726558,0.9716106791796795,260,0.12811378519474856,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+BR,BR,BROADRIDGE FINANCIAL SOLUTIONS,True,USD,0.6780674292508109,0.6780674292508109,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+LGEN,LGEN.L,LEGAL AND GENERAL GROUP PLC,False,GBP,0.7500153216206552,0.832510265485839,260,0.08547791536619548,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+UMG,UMG.AS,UNIVERSAL MUSIC GROUP,False,EUR,0.7989518650276298,0.8652977495685121,260,0.12320598731738372,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+PKG,PKG,PACKAGING CORP OF AMERICA,True,USD,0.7355177687857228,0.7355177687857228,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+TEAM,TEAM,ATLASSIAN CORP CLASS A,False,USD,1.8463066141828741,1.5670254315025258,260,0.21997839334539335,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+SHB A,SHB-A.ST,SVENSKA HANDELSBANKEN-A SHS,False,SEK,0.4240620320575184,0.6141215614785374,260,0.08061293030203598,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+CAP,CAP.PA,CAPGEMINI,False,EUR,0.9164966638016732,0.9440527647471211,260,0.11499952084542214,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+HBAN,HBAN.SW,HELVETIA BALOISE HOLDING N AG,False,CHF,0.411003473244926,0.6053723270741005,260,0.0715222945905021,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+4543,4543.T,TERUMO,False,JPY,0.48602201599744693,0.6556347507182895,260,0.09041879767066148,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+BAM,BAM.TO,BROOKFIELD ASSET MANAGEMENT VOTING,False,CAD,1.212544721540934,1.1424049634324258,211,0.11584711363715078,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+SAAB B,SAAB-B.ST,SAAB CLASS B,False,SEK,0.3470226806868719,0.5625051960602042,260,0.16450603913827816,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+MTX,MTX.DE,MTU AERO ENGINES HOLDING AG,False,EUR,0.6803771076020312,0.7858526620933609,260,0.12107941584844029,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+MRK,MRK.PA,MERCK,False,EUR,,,0,,no_data,yfinance 5y daily vs URTH (FX-adjustiert)
+EFX,EFX,EQUIFAX,True,USD,1.024553237962713,1.024553237962713,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+KPN,KPN.AS,KONINKLIJKE KPN NV,False,EUR,0.07737278105999554,0.38183976331019703,260,0.058996305900468594,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+BT.A,BT-A.L,BT GROUP PLC,False,GBP,0.2911136127722043,0.5250461205573769,260,0.12160326685402337,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+7269,7269.T,SUZUKI MOTOR,False,JPY,0.6147449024110553,0.7418790846154071,260,0.1011556276595333,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+NVT,NVT,NVENT ELECTRIC PLC,False,USD,1.3425564185319558,1.2295128004164104,260,0.1075916102280808,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+SYF,SYF,SYNCHRONY FINANCIAL,True,USD,1.2987144736794392,1.2987144736794392,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+CHRW,CHRW,CH ROBINSON WORLDWIDE,True,USD,0.6514591210353905,0.6514591210353905,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+INCY,INCY,INCYTE CORP,True,USD,0.5078001972184145,0.5078001972184145,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+BXB,BXB.AX,BRAMBLES,False,AUD,0.1577151392632826,0.4356691433063994,260,0.09797039604913482,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+NI,NI,NISOURCE,True,USD,0.431876972523076,0.431876972523076,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+HLMA,HLMA.L,HALMA PLC,False,GBP,0.9779853261193531,0.9852501684999666,260,0.09698835751154845,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+9735,9735.T,SECOM,False,JPY,0.25594175989593976,0.5014809791302797,260,0.061949511866764076,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+A5G,A5G.IR,AIB GROUP PLC,False,EUR,0.4675647632711045,0.64326839139164,260,0.11985249470734333,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+16,0016.HK,SUN HUNG KAI PROPERTIES LTD,False,HKD,0.32042174181586025,0.5446825670166264,260,0.09373812083327965,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+EXE,EXE,EXPAND ENERGY,True,USD,0.6050846280014835,0.6050846280014835,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+SBAC,SBAC,SBA COMMUNICATIONS REIT CORP CLASS,True,USD,0.5179879303980826,0.5179879303980826,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+COL,COL.AX,COLES GROUP LTD,False,AUD,0.10114695072270889,0.397768456984215,260,0.07692839560135398,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+IMO,IMO.TO,IMPERIAL OIL LTD,False,CAD,0.36958633204867836,0.5776228424726145,260,0.12898681835986556,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+LNT,LNT,ALLIANT ENERGY CORP,True,USD,0.3218392880957438,0.3218392880957438,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+TSN,TSN,TYSON FOODS INC CLASS A,True,USD,0.2894981607124982,0.2894981607124982,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+SW,SW,SMURFIT WESTROCK PLC,True,USD,0.8322992490406939,0.8322992490406939,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+FTAI,FTAI,FTAI AVIATION,False,USD,1.4193865017290392,1.2809889561584564,260,0.18850464979953324,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+CRDO,CRDO,CREDO TECHNOLOGY GROUP HOLDING LTD,False,USD,2.5626379519667126,2.0469674278176977,255,0.29234220671224403,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+BPE,BPE.MI,BPER BANCA,False,EUR,0.872360281747735,0.9144813887709824,260,0.14155767020113352,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+IFF,IFF,INTERNATIONAL FLAVORS & FRAGRANCES,True,USD,0.8026707796966237,0.8026707796966237,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+CF,CF,CF INDUSTRIES HOLDINGS INC,True,USD,0.2830729993096397,0.2830729993096397,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+BALL,BALL,BALL CORP,True,USD,0.6985721039069832,0.6985721039069832,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+WSP,WSP.TO,WSP GLOBAL,False,CAD,0.6756848815177505,0.7827088706168929,260,0.09296530788132398,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+BIRG,BIRG.DE,BANK OF IRELAND GROUP PLC,False,EUR,,,0,,no_data,yfinance 5y daily vs URTH (FX-adjustiert)
+1605,1605.T,INPEX,False,JPY,0.3419899124044172,0.5591332413109595,260,0.11706718847548614,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+LDOS,LDOS,LEIDOS HOLDINGS,True,USD,0.4549758350656894,0.4549758350656894,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+GIB.A,GIB-A.TO,CGI INC CLASS A,False,CAD,0.4839298944748253,0.654233029298133,260,0.083244080086089,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+SWKS,SWKS,SKYWORKS SOLUTIONS,True,USD,1.512833386990429,1.512833386990429,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+INF,INF.L,INFORMA PLC,False,GBP,0.7470617475284165,0.8305313708440392,260,0.0788011365996126,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+6920,6920.T,LASERTEC,False,JPY,1.4669938904742508,1.312885906617748,260,0.1847522623763641,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+HEI A,HEI-A,HEICO CLASS A,False,USD,0.8290411987881782,0.8854576031880794,260,0.08931217650144084,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+AFRM,AFRM,AFFIRM HOLDINGS CLASS A,False,USD,3.2594792227328178,2.5,260,0.26298214601964465,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+SAB,SAB.MC,BANCO DE SABADELL,False,EUR,0.46892101177991746,0.6441770778925447,260,0.14714136398566158,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+AMCR,AMCR,AMCOR PLC,True,USD,0.7083656823234762,0.7083656823234762,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+BBY,BBY,BEST BUY,True,USD,1.070599755657036,1.070599755657036,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+J,J,JACOBS SOLUTIONS,True,USD,0.8695444190844221,0.8695444190844221,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+STO,STO.AX,SANTOS,False,AUD,0.03321768590730131,0.3522558495578919,260,0.10686722725334377,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+FTV,FTV,FORTIVE,True,USD,0.9661965181823092,0.9661965181823092,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+SCMN,SCMN.SW,SWISSCOM AG,False,CHF,0.05245345182484246,0.36514381272264446,260,0.05549648773022133,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+SGSN,SGSN.SW,SGS AG,False,CHF,0.542285139904773,0.6933310437361979,260,0.07517439294886281,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+L,L,LOEWS,True,USD,0.5370851203415941,0.5370851203415941,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+DOW,DOW,DOW,True,USD,0.773613251520417,0.773613251520417,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+EVRG,EVRG,EVERGY,True,USD,0.3171041524416758,0.3171041524416758,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+TROW,TROW,T ROWE PRICE GROUP,True,USD,1.286712695345924,1.286712695345924,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+JBHT,JBHT,JB HUNT TRANSPORT SERVICES,True,USD,0.9392229435493268,0.9392229435493268,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+KRZ,KRZ.IR,KERRY GROUP PLC,False,EUR,0.3155481465355815,0.5414172581788397,260,0.0842384993397933,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+4062,4062.T,IBIDEN LTD,False,JPY,1.4929212443800353,1.3302572337346237,260,0.20193000230563476,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+CW,CW,CURTISS WRIGHT,False,USD,0.8426387291092392,0.8945679485031903,260,0.08866887628700816,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+9503,9503.T,KANSAI ELECTRIC POWER,False,JPY,0.2233896052233142,0.47967103549962053,260,0.10148033859869086,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+TSCO,TSCO,TRACTOR SUPPLY,True,USD,0.6833197982272721,0.6833197982272721,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+DSY,DSY.PA,DASSAULT SYSTEMES,False,EUR,0.8204988806437854,0.8797342500313363,260,0.1192899951270379,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+9101,9101.T,NIPPON YUSEN,False,JPY,0.3533024253804939,0.5667126250049309,260,0.11122924571228311,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+SSNC,SSNC,SS AND C TECHNOLOGIES HOLDINGS,False,USD,0.9910889486368964,0.9940295955867207,260,0.07194080526910132,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+HNR1,HNR1.DE,HANNOVER RUECK,False,EUR,0.35812017969805526,0.569940520397697,260,0.08293846288324222,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+SNA,SNA,SNAP ON INC,True,USD,0.7463329886482138,0.7463329886482138,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+4307,4307.T,NOMURA RESEARCH INSTITUTE,False,JPY,0.4100055639380546,0.6047037278384966,260,0.10874229435177102,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+FPH,FPH.NZ,FISHER AND PAYKEL HEALTHCARE CORPO,False,NZD,0.25865537822210904,0.5032991034088131,260,0.098639261810067,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+GIS,GIS,GENERAL MILLS INC,True,USD,0.0267936308111373,0.0267936308111373,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+2,0002.HK,CLP HOLDINGS,False,HKD,0.07152803449525319,0.3779237831118197,260,0.058672394899148966,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+SHL,SHL.DE,SIEMENS HEALTHINEERS AG,False,EUR,0.8118767493579301,0.8739574220698132,260,0.09160651919354314,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+MAS,MAS,MASCO,True,USD,1.03446784031013,1.03446784031013,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+NDSN,NDSN,NORDSON,True,USD,0.977844452025444,0.977844452025444,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+BAMI,BAMI.MI,BANCO BPM,False,EUR,0.7352699791855081,0.8226308860542905,260,0.13758013863701224,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+KEY,KEY,KEYCORP,True,USD,1.1725479469718207,1.1725479469718207,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+TRI,TRI.TO,THOMSON REUTERS CORP,False,CAD,0.4649561000068891,0.6415205870046157,260,0.11262759218711114,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+SOON,SOON.SW,SONOVA HOLDING AG,False,CHF,0.8094271981068103,0.8723162227315628,260,0.09781050069300838,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+ACS,ACS.MC,ACS ACTIVIDADES DE CONSTRUCCION Y,False,EUR,0.5802864651882776,0.7187919316761461,260,0.0893038543723053,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+ALFA,ALFA.ST,ALFA LAVAL,False,SEK,0.6523022349758323,0.7670424974338077,260,0.0947091104345374,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+ACA,ACA.PA,CREDIT AGRICOLE SA,False,EUR,0.5250080124237045,0.6817553683238821,260,0.09873426636350935,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+9104,9104.T,MITSUI OSK LINES LTD,False,JPY,0.29003113827965504,0.5243208626473689,260,0.1094830164805644,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+TSEM,TSEM.TA,TOWER SEMICONDUCTOR,False,ILS,0.2107504987921987,0.47120283419077313,260,0.18892656593576207,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+ESSITY B,ESSITY-B.ST,ESSITY CLASS B,False,SEK,0.06681801293929267,0.3747680686693261,260,0.08349513772680892,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+HEN3,HEN3.DE,HENKEL & KGAA PREF AG,False,EUR,0.3087780681456847,0.5368813056576087,260,0.08524975960911838,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+2503,2503.T,KIRIN HOLDINGS,False,JPY,0.14944459796219112,0.43012788063466806,260,0.05904423189766792,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+9766,9766.T,KONAMI GROUP,False,JPY,0.2672999949059175,0.5090909965869648,260,0.12177418187534665,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+EG,EG,EVEREST GROUP,True,USD,0.4559341788331301,0.4559341788331301,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+4004,4004.T,RESONAC HOLDINGS,False,JPY,1.2103229060600196,1.1409163470602133,260,0.1430854317867353,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+RBA,RBA.TO,RB GLOBAL,False,CAD,0.48799336051668296,0.6569555515461776,260,0.11457365688819768,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+CPU,CPU.AX,COMPUTERSHARE LTD,False,AUD,0.38002374832692004,0.5846159113790365,260,0.1015689514737172,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+TOU,TOU.TO,TOURMALINE OIL CORP,False,CAD,0.17903115143040002,0.44995087145836804,260,0.12098094067236662,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+IEX,IEX,IDEX,True,USD,0.8342317874377979,0.8342317874377979,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+GPC,GPC,GENUINE PARTS,True,USD,0.6642875489625588,0.6642875489625588,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+ESS,ESS,ESSEX PROPERTY TRUST REIT INC,True,USD,0.6418165539630323,0.6418165539630323,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+4507,4507.T,SHIONOGI,False,JPY,0.27817541513708277,0.5163775281418455,260,0.08999643686881537,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+ORG,ORG.AX,ORIGIN ENERGY,False,AUD,-0.026572368438528504,0.3121965131461859,260,0.11953863582513267,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+CRS,CRS,CARPENTER TECHNOLOGY,False,USD,1.4891825192662846,1.3277522879084107,260,0.16769903022475555,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+EVN,EVN.AX,EVOLUTION MINING,False,AUD,0.35228643951912314,0.5660319144778125,260,0.20065976615183415,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+IOT,IOT,SAMSARA CLASS A,False,USD,1.6937186722688018,1.4647915104200973,260,0.21509505993697572,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+INVH,INVH,INVITATION HOMES,True,USD,0.6171963731807053,0.6171963731807053,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+WRB,WRB,WR BERKLEY,True,USD,0.2985809220156528,0.2985809220156528,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+TPL,TPL,TEXAS PACIFIC LAND,True,USD,0.8817446526330764,0.8817446526330764,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+CHKP,CHKP,CHECK POINT SOFTWARE TECHNOLOGIES,False,USD,0.5128207202258024,0.6735898825512876,260,0.10374893937578177,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+KOG,KOG.OL,KONGSBERG GRUPPEN,False,NOK,0.3065134587715083,0.5353640173769106,260,0.14572666831132142,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+EPI A,EPI-A.ST,EPIROC CLASS A,False,SEK,0.5949305312351667,0.7286034559275617,260,0.11315809545770127,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+MRU,MRU.TO,METRO,False,CAD,0.16606313974155265,0.44126230362684027,260,0.06729841188466251,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+TEF,TEF.MC,TELEFONICA SA,False,EUR,0.2968549125295666,0.5288927913948096,260,0.09058385990124283,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+8267,8267.T,AEON,False,JPY,0.21789387790524148,0.4759888981965118,260,0.09437839464780833,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+GWO,GWO.TO,GREAT WEST LIFECO INC,False,CAD,0.4140451634236857,0.6074102594938695,260,0.07085252471801706,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+EDP,EDP.LS,EDP ENERGIAS DE PORTUGAL,False,EUR,0.2993399564699109,0.5305577708348403,260,0.09267377809281668,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+BAER,BAER.SW,JULIUS BAER GRUPPE AG,False,CHF,0.9158128722128774,0.9435946243826279,260,0.09704476121069351,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+PAAS,PAAS.TO,PAN AMERICAN SILVER,False,CAD,0.9545885274995167,0.9695743134246764,260,0.1964890968703002,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+FSLR,FSLR,FIRST SOLAR,True,USD,1.12998335451973,1.12998335451973,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+MG,MG.TO,MAGNA INTERNATIONAL,False,CAD,1.0591069340528503,1.0396016458154098,260,0.11887920772599955,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+9532,9532.T,OSAKA GAS,False,JPY,0.1376575284781891,0.42223054408038674,260,0.08251806831647547,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+KIM,KIM,KIMCO REALTY REIT CORP,True,USD,0.7502711439128172,0.7502711439128172,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+1925,1925.T,DAIWA HOUSE INDUSTRY,False,JPY,0.243834571059117,0.4933691626096084,260,0.055622941836263456,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+HEI,HEI,HEICO,False,USD,0.8367729620594292,0.8906378845798175,260,0.09063308552130618,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+FCNCA,FCNCA,FIRST CITIZENS BANCSHARES CLASS A,False,USD,1.1074297483152158,1.0719779313711946,260,0.15734611330966694,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+2502,2502.T,ASAHI GROUP HOLDINGS,False,JPY,0.34404723313888697,0.5605116462030543,260,0.07540899829236361,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+LEN,LEN,LENNAR A CLASS A,True,USD,0.9960046211006304,0.9960046211006304,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+SUN,SUN.AX,SUNCORP GROUP,False,AUD,0.2849253595615809,0.5208999909062593,260,0.08065745372925583,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+FBK,FBK.MI,FINECOBANK BANCA FINECO,False,EUR,0.7861683939349332,0.8567328239364054,260,0.10983303204283483,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+PGHN,PGHN.SW,PARTNERS GROUP HOLDING AG,False,CHF,1.1876169364499316,1.1257033474214542,260,0.10188306554023484,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+FMG,FMG.AX,FORTESCUE LTD,False,AUD,0.38306916144027603,0.586656338164985,260,0.1391094370966373,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+CLNX,CLNX.MC,CELLNEX TELECOM,False,EUR,0.6531082375929359,0.7675825191872672,260,0.119313560204992,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+FICO,FICO,FAIR ISAAC,True,USD,1.029974725050958,1.029974725050958,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+CCH,CCH.L,COCA COLA HBC AG,False,GBP,0.20472713126671202,0.4671671779486971,260,0.11033881346629688,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+UU.,UU.L,UNITED UTILITIES GROUP PLC,False,GBP,0.13730086780562556,0.4219915814297691,260,0.08559655084587683,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+FM,FM.TO,FIRST QUANTUM MINERALS,False,CAD,1.3669320510708483,1.2458444742174684,260,0.21943738586414566,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+8830,8830.T,SUMITOMO REALTY & DEVELOPMENT,False,JPY,0.6370988561152426,0.7568562335972127,260,0.09665201976097784,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+EMA,EMA.TO,EMERA INC,False,CAD,0.06806637476887883,0.37560447109514883,260,0.06860567640196084,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+IP,IP,INTERNATIONAL PAPER,True,USD,0.839285261325132,0.839285261325132,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+RI,RI.PA,PERNOD RICARD SA,False,EUR,0.4715378264121831,0.6459303436961628,260,0.09861394068734794,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+RCI.B,RCI-B.TO,ROGERS COMMUNICATIONS NON-VOTING I,False,CAD,0.10798421706690396,0.40234942543482566,260,0.09411468194543625,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+NVR,NVR,NVR,True,USD,0.8095683485514742,0.8095683485514742,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+7453,7453.T,RYOHIN KEIKAKU,False,JPY,0.37007172180007464,0.5779480536060501,260,0.12478824450773511,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+7013,7013.T,IHI,False,JPY,0.6830488384900107,0.7876427217883073,260,0.14692240415520075,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+TOST,TOST,TOAST CLASS A,False,USD,1.6406247059994896,1.4292185530196582,260,0.18233633569262417,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+CRWV,CRWV,COREWEAVE CLASS A,False,USD,,,90,,insufficient_obs,yfinance 5y daily vs URTH (FX-adjustiert)
+STMN,STMN.SW,STRAUMANN HOLDING AG,False,CHF,1.084485402148188,1.056605219439286,260,0.11645494110470038,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+VNA,VNA.DE,VONOVIA SE,False,EUR,0.6718815664132606,0.7801606494968847,260,0.12973392297575906,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+6,0006.HK,POWER ASSETS HOLDINGS,False,HKD,0.13073302085346128,0.4175911239718191,260,0.06730057756888917,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+SGRO,SGRO.L,SEGRO REIT PLC,False,GBP,0.6509360956251824,0.7661271840688723,260,0.10669220144486789,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+7936,7936.T,ASICS,False,JPY,0.9231477819371722,0.9485090138979053,260,0.13847670523846295,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+LOGN,LOGN.SW,LOGITECH INTERNATIONAL,False,CHF,1.042262492689837,1.0283158701021908,260,0.12017781612995594,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+NTGY,NTGY.MC,NATURGY ENERGY GROUP SA,False,EUR,0.2556014697228018,0.5012529847142773,260,0.09066463291790637,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+EQT,EQT.ST,EQT,False,SEK,1.0422489621529438,1.0283068046424724,260,0.156191946148995,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+ECHO,ECHO,ECHOSTAR CLASS A,True,USD,1.14994308375231,1.14994308375231,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+4684,4684.T,OBIC LTD,False,JPY,0.302430504073993,0.5326284377295754,260,0.07871272041266675,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+BURL,BURL,BURLINGTON STORES,False,USD,1.0358194055619128,1.0239990017264815,260,0.15490166773651026,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+FDXF,FDXF,FEDEX FREIGHT HOLDING COMPANY INC,True,USD,0.4385801116139433,0.4385801116139433,140,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+1113,1113.HK,CK ASSET HOLDINGS LTD,False,HKD,0.2984645359647238,0.5299712390963649,260,0.080195529441517,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+TRU,TRU,TRANSUNION,False,USD,1.4822432009376802,1.3231029446282458,260,0.1268296715976417,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+SOFI,SOFI,SOFI TECHNOLOGIES,False,USD,2.097741719425868,1.7354869520153315,260,0.19442425957378243,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+8795,8795.T,T&D HOLDINGS,False,JPY,0.5443553215580285,0.6947180654438792,260,0.10900547218343057,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+IAG,IAG.AX,INSURANCE AUSTRALIA GROUP,False,AUD,0.2019360881859347,0.46529717908457624,260,0.08756945271211654,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+9531,9531.T,TOKYO GAS LTD,False,JPY,0.060378066244522174,0.3704533043838299,260,0.0924395798397337,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+823,0823.HK,LINK REAL ESTATE INVESTMENT TRUST,False,HKD,0.3775278951465182,0.5829436897481672,260,0.09008941513009423,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+RKT,RKT,ROCKET COMPANIES INC CLASS A,True,USD,1.3302591364571732,1.3302591364571732,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+6326,6326.T,KUBOTA,False,JPY,0.7536041887062882,0.8349148064332133,260,0.09524920473018986,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+KNIN,KNIN.SW,KUEHNE UND NAGEL INTERNATIONAL AG,False,CHF,0.5714088543787019,0.7128439324337303,260,0.09384061183867978,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+WRT1V,WRT1V.HE,WARTSILA,False,EUR,0.9469200587112618,0.9644364393365454,260,0.12064634303516854,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+MAERSK B,MAERSK-B.CO,A P MOLLER MAERSK B,False,DKK,0.6546606037771724,0.7686226045307055,260,0.16233350280670275,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+SPSN,SPSN.SW,SWISS PRIME SITE AG,False,CHF,0.2186897255011686,0.476522116085783,260,0.05360554310561415,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+8601,8601.T,DAIWA SECURITIES GROUP,False,JPY,0.6434856489026441,0.7611353847647716,260,0.08144594867504397,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+RO,RO.SW,ROCHE HOLDING AG,False,CHF,0.33364193973140466,0.5535400996200411,260,0.08842362119121001,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+VACN,VACN.SW,VAT GROUP AG,False,CHF,1.3751229092401436,1.2513323491908963,260,0.12760553712619552,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+WPC,WPC,W. P. CAREY REIT,False,USD,0.4713046241715111,0.6457740981949125,260,0.07490772084403934,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+SMCI,SMCI,SUPER MICRO COMPUTER INC,True,USD,2.164951373241626,2.164951373241626,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+VOW3,VOW3.DE,VOLKSWAGEN NON-VOTING PREF AG,False,EUR,0.6452193331279732,0.7622969531957421,260,0.11704164186716222,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+WCP,WCP.TO,WHITECAP RESOURCES INC,False,CAD,0.39394932760668805,0.593946049496481,260,0.13680501946443355,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+6988,6988.T,NITTO DENKO,False,JPY,0.8348672108742313,0.889361031285735,260,0.08211872725356902,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+SCG,SCG.AX,SCENTRE GROUP,False,AUD,0.32419905184567693,0.5472133647366035,260,0.07999547813423163,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+URW,URW.PA,UNIBAIL RODAMCO WE STAPLED UNITS,False,EUR,0.6697473286431611,0.778730710190918,192,0.11976083308427214,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+S32,S32.AX,SOUTH32,False,AUD,0.42240951742093064,0.6130143766720235,260,0.14144486705823067,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+SGE,SGE.L,THE SAGE GROUP,False,GBP,0.5811092099764846,0.7193431706842448,260,0.09989951070742818,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+CBK,CBK.DE,COMMERZBANK AG,False,EUR,0.48285682779423117,0.6535140746221348,260,0.16100383483981742,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+BOL,BOL.ST,BOLIDEN,False,SEK,0.7092176065201431,0.8051757963684959,260,0.14205030126270607,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+KRX,KRX.IR,KINGSPAN GROUP PLC,False,EUR,0.8529302360927468,0.9014632581821405,260,0.13993015030169542,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+SY1,SY1.DE,SYMRISE AG,False,EUR,0.5216158968072845,0.6794826508608807,260,0.09748101905770684,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+TW,TW,TRADEWEB MARKETS INC CLASS A,False,USD,0.6807366345571496,0.7860935451532902,260,0.09627337241466292,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+UNI,UNI.MI,UNIPOL ASSICURAZIONI SPA,False,EUR,0.7351465886311507,0.8225482143828711,260,0.10586701720677812,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+3407,3407.T,ASAHI KASEI,False,JPY,0.5418148018097894,0.693015917212559,260,0.07618366330781341,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+AGS,AGS.BR,AGEAS,False,EUR,0.4751962972561414,0.6483815191616147,260,0.07850669555929175,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+8697,8697.T,JAPAN EXCHANGE GROUP,False,JPY,0.5958896668455667,0.7292460767865296,260,0.08350046690905683,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+ANTO,ANTO.L,ANTOFAGASTA PLC,False,GBP,1.1447956078119381,1.0970130572339987,260,0.1453837055125779,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+7733,7733.T,OLYMPUS,False,JPY,0.5582986090035975,0.7040600680324104,260,0.11338188997691398,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+ELE,ELE.MC,ENDESA SA,False,EUR,0.27367296186125073,0.513360884447038,260,0.08200113391811692,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+CDE,CDE,COEUR MINING,False,USD,1.8753125295993385,1.5864593948315568,260,0.2461254242265785,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+ADM,ADM.L,ADMIRAL GROUP PLC,False,GBP,0.41230223638931224,0.6062424983808392,260,0.11306707196995748,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+BG,BG,BUNGE GLOBAL SA,True,USD,0.4256212500458767,0.4256212500458767,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+FIS,FIS,FIDELITY NATIONAL INFORMATION SERV,True,USD,0.7982008328463361,0.7982008328463361,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+AGN,AGN.AS,AEGON,False,EUR,0.8692384741953686,0.9123897777108969,260,0.09475770081982164,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+DPLM,DPLM.L,DIPLOMA PLC,False,GBP,0.9105978615010621,0.9401005672057117,260,0.1034013225604558,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+1802,1802.T,OBAYASHI,False,JPY,0.3336755231275613,0.5535626004954661,260,0.0839175607584463,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+ASRNL,ASRNL.AS,ASR NEDERLAND,False,EUR,0.44571956736961543,0.6286321101376424,260,0.08509713995689686,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+PNDORA,PNDORA.CO,PANDORA,False,DKK,1.025421993441963,1.0170327356061153,260,0.1450193688125192,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+TLS,TLS.AX,TELSTRA GROUP,False,AUD,0.06060015145246898,0.37060210147315426,260,0.05416654540613852,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+TRN,TRN.MI,TERNA RETE ELETTRICA NAZIONALE,False,EUR,0.3106844716429005,0.5381585960007433,260,0.06985231432819249,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+BNZL,BNZL.L,BUNZL,False,GBP,0.44381234556448657,0.6273542715282061,260,0.08767495477174915,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+S63,S63.SI,SINGAPORE TECHNOLOGIES ENGINEERING,False,SGD,0.35760384041177506,0.5695945730758893,260,0.08647621378309459,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+SMIN,SMIN.L,SMITHS GROUP PLC,False,GBP,0.6782785976955321,0.7844466604560065,260,0.07669657596500314,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+SCHP,SCHP.SW,SCHINDLER HOLDING PAR AG,False,CHF,0.5174350120819413,0.6766814580949008,260,0.0732398100419689,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+G1A,G1A.DE,GEA GROUP AG,False,EUR,0.613114374293322,0.7407866307765258,260,0.07829614341531133,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+CARL B,CARL-B.CO,CARLSBERG AS CL B,False,DKK,0.254993921145085,0.500845927167207,260,0.09347937021860628,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+1812,1812.T,KAJIMA,False,JPY,0.5073282280641516,0.6699099128029815,260,0.08892098081442995,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+UPM,UPM.HE,UPM-KYMMENE,False,EUR,0.4243508695917256,0.6143150826264562,260,0.10085582473544698,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+ERF,ERF.PA,EUROFINS SCIENTIFIC,False,EUR,0.6917052340019562,0.7934425067813107,260,0.12073526185276379,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+WN,WN.TO,GEORGE WESTON,False,CAD,0.24656332867801145,0.4951974302142677,260,0.07630324482371029,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+DAL,DAL,DELTA AIR LINES,True,USD,1.4328090039721644,1.4328090039721644,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+TEN,TEN.MI,TENARIS SA,False,EUR,0.6018872661153194,0.733264468297264,260,0.12139867586989574,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+EVO,EVO.ST,EVOLUTION,False,SEK,0.6056720204667254,0.7358002537127061,260,0.1197831487375219,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+ENX,ENX.PA,EURONEXT NV,False,EUR,0.37702722550246065,0.5826082410866487,260,0.08470927977694348,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+SN.,SN.L,SMITH AND NEPHEW PLC,False,GBP,0.374524380643722,0.5809313350312938,260,0.10044916591519538,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+BG,BG.VI,BAWAG GROUP AG,False,EUR,0.6763180701375963,0.7831331069921895,260,0.10207661084939007,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+BVI,BVI.PA,BUREAU VERITAS SA,False,EUR,0.6607261649632441,0.7726865305253736,260,0.07955122512368222,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+SRG,SRG.MI,SNAM,False,EUR,0.25632165751221375,0.5017355105331832,260,0.06521061798962162,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+H,H.TO,HYDRO ONE,False,CAD,0.053141467895269384,0.3656047834898305,260,0.06702626295932737,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+3402,3402.T,TORAY INDUSTRIES,False,JPY,0.5768307261226432,0.7164765865021709,260,0.09337082285085221,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+RYA,RYA.IR,RYANAIR HOLDINGS PLC,False,EUR,0.6429218425567195,0.760757634513002,260,0.11718891604250373,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+ENLT,ENLT.TA,ENLIGHT RENEWABLE ENERGY,False,ILS,-0.23062197270467577,0.2,260,0.14625132709594701,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+MTZ,MTZ,MASTEC,False,USD,1.3602890725760592,1.2413936786259598,260,0.15389451154952627,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+METSO,METSO.HE,METSO CORPORATION,False,EUR,0.9753448159506872,0.9834810266869605,260,0.13059944058541847,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+KER,KER.PA,KERING SA,False,EUR,0.9240245744641002,0.9490964648909472,260,0.14569392175439405,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+ROL,ROL,ROLLINS INC,True,USD,0.4261371594556053,0.4261371594556053,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+ORSTED,ORSTED.CO,ORSTED A/S,False,DKK,0.15952712043426837,0.43688317069095983,260,0.1855299145749356,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+PSON,PSON.L,PEARSON PLC,False,GBP,0.2053189771528959,0.4675637146924403,260,0.1078451910975105,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+1801,1801.T,TAISEI,False,JPY,0.5447090948567148,0.694955093553999,260,0.10467239069142478,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+AGI,AGI.TO,ALAMOS GOLD CLASS A,False,CAD,0.6646267417461337,0.7752999169699096,260,0.17271630794226603,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+APA,APA.AX,APA GROUP UNITS,False,AUD,-0.022084947817239284,0.3152030849624497,260,0.07847203583243124,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+SVT,SVT.L,SEVERN TRENT PLC,False,GBP,0.11165210129060174,0.4048069078647032,260,0.08573176495514573,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+X,X.TO,TMX GROUP LTD,False,CAD,0.22450141481521974,0.48041594792619724,260,0.07204922955976757,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+AKZA,AKZA.AS,AKZO NOBEL NV,False,EUR,0.6340959670653222,0.754844297933766,260,0.11139951167868144,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+GFL,GFL.TO,GFL ENVIRONMENTAL SUBORDINATE VOTI,False,CAD,0.611920650740115,0.7399868359958771,260,0.11096661649760625,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+LYB,LYB,LYONDELLBASELL INDUSTRIES CLASS A,True,USD,0.7051334036576762,0.7051334036576762,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+IAG,IAG.TO,IA FINANCIAL INC,False,CAD,0.6907308734748755,0.7927896852281666,260,0.08310729128272797,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+TELIA,TELIA.ST,TELIA COMPANY,False,SEK,0.11651104226059886,0.4080623983146012,260,0.08208241166017413,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+RIVN,RIVN,RIVIAN AUTOMOTIVE CLASS A,False,USD,1.9321817678001463,1.6245617844260982,260,0.2526338237589256,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+BESI,BESI.AS,BE SEMICONDUCTOR INDUSTRIES NV,False,EUR,1.3196254840071524,1.2141490742847922,260,0.1844620078310078,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+MRO,MRO.L,MELROSE INDUSTRIES PLC,False,GBP,0.9320082171298937,0.9544455054770289,260,0.15359318267567276,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+QIA,QIA.DE,QIAGEN,False,EUR,0.5053116579010412,0.6685588107936976,260,0.0925350612658172,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+6504,6504.T,FUJI ELECTRIC,False,JPY,1.033398005845273,1.022376663916333,260,0.11097651643972832,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+6594,6594.T,NIDEC,False,JPY,0.9650501423180599,0.9765835953531001,260,0.13404049413720528,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+PHOE,PHOE.TA,PHOENIX FINANCIAL LTD,False,ILS,-0.19989315070211341,0.2,260,0.12859642428835663,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+1928,1928.T,SEKISUI HOUSE,False,JPY,0.4044112872815429,0.6009555624786338,260,0.06310389831265929,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+LVS,LVS,LAS VEGAS SANDS,True,USD,0.9871569500711354,0.9871569500711354,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+CNA,CNA.L,CENTRICA PLC,False,GBP,0.1434055837269841,0.42608174109707936,260,0.11656451438064964,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+RTO,RTO.L,RENTOKIL INITIAL PLC,False,GBP,0.6005436005957931,0.7323642123991814,260,0.11660462906059586,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+ATRL,ATRL.TO,ATKINSREALIS GROUP INC,False,CAD,0.9688878970322505,0.9791548910116079,260,0.12472647063961682,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+LUN,LUN.TO,LUNDIN MINING,False,CAD,1.30615821976695,1.2051260072438565,260,0.17650519640582743,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+FORTUM,FORTUM.HE,FORTUM,False,EUR,0.10008978815046943,0.3970601580608145,260,0.13847676274019688,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+6383,6383.T,DAIFUKU,False,JPY,0.8251961405176836,0.8828814141468482,260,0.1152467028453412,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+SOL,SOL.AX,WASHINGTON H SOUL PATTINSON & COMP,False,AUD,0.27796635326913144,0.5162374566903181,260,0.06843196703743151,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+4911,4911.T,SHISEIDO,False,JPY,0.46198305730953587,0.639528648397389,260,0.13106955551645644,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+DSCT,DSCT.TA,ISRAEL DISCOUNT BANK LTD,False,ILS,-0.13975926167648842,0.23636129467675276,260,0.11163473400443669,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+6361,6361.T,EBARA,False,JPY,1.2481122884473463,1.1662352332597221,260,0.13658716711418978,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+MKS,MKS.L,MARKS AND SPENCER GROUP PLC,False,GBP,0.41425926041109956,0.6075537044754367,260,0.1309841592704861,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+ALA,ALA.TO,ALTAGAS,False,CAD,0.2785120323158581,0.516603061651625,260,0.08175605385959787,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+8473,8473.T,SBI HOLDINGS INC,False,JPY,0.7262390051477774,0.8165801334490109,260,0.08798164673739105,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+RDDT,RDDT,REDDIT CLASS A,True,USD,2.039030967355412,2.039030967355412,686,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+MOWI,MOWI.OL,MOWI,False,NOK,0.34331483610889457,0.5600209401929594,260,0.08939753937867691,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+KGF,KGF.L,KINGFISHER PLC,False,GBP,0.5302113425086078,0.6852415994807672,260,0.12490849015905203,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+9697,9697.T,CAPCOM LTD,False,JPY,0.42532576899474306,0.6149682652264779,260,0.11788224707727826,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+EQX,EQX.TO,EQUINOX GOLD,False,CAD,1.1094500055289966,1.0733315037044278,260,0.22753186938802755,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+TEL2 B,TEL2-B.ST,TELE2 B,False,SEK,0.14585439164050165,0.42772244239913615,260,0.08264608038355963,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+4523,4523.T,EISAI,False,JPY,0.41493343534417376,0.6080054016805965,260,0.11277720657004858,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+EN,EN.PA,BOUYGUES SA,False,EUR,0.36726299615332036,0.5760662074227247,260,0.08033977931336665,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+9502,9502.T,CHUBU ELECTRIC POWER INC,False,JPY,0.2515673909898405,0.4985501519631932,260,0.08831041476272408,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+MICC,MICC.AS,MAGNUM ICE CREAM,False,EUR,,,0,,no_data,yfinance 5y daily vs URTH (FX-adjustiert)
+HM B,HM-B.ST,HENNES & MAURITZ,False,SEK,0.7045585417758803,0.8020542229898399,260,0.12642175901635863,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+TIH,TIH.TO,TOROMONT INDUSTRIES,False,CAD,0.6375179968916725,0.7571370579174206,260,0.08903109153448867,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+ITRK,ITRK.L,INTERTEK GROUP PLC,False,GBP,0.6255670140603706,0.7491298994204484,260,0.09808357306050175,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+GALP,GALP.LS,GALP ENERGIA SGPS SA CLASS B,False,EUR,0.4074723588412842,0.6030064804236605,260,0.1285776153276467,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+HEIO,HEIO.AS,HEINEKEN HOLDING NV,False,EUR,0.33990174872363305,0.5577341716448342,260,0.0846586473877473,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+GMD,GMD.AX,GENESIS MINERALS,False,AUD,0.7229292690304548,0.8143626102504048,260,0.21305634313905758,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+ORNBV,ORNBV.HE,ORION CLASS B,False,EUR,0.2681397512331615,0.5096536333262183,260,0.12480543038857388,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+5713,5713.T,SUMITOMO METAL MINING,False,JPY,0.7697818060942951,0.8457538100831778,260,0.14724992353658925,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+NESTE,NESTE.HE,NESTE,False,EUR,0.45717865261529983,0.6363096972522508,260,0.16769026859056443,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+TLC,TLC.AX,THE LOTTERY CORPORATION LTD,False,AUD,0.18658465800552207,0.4550117208636998,238,0.0785672265743591,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+ATZ,ATZ.TO,ARITZIA SUBORDINATE VOTING,False,CAD,1.371688638949112,1.2490313880959052,260,0.17723420541727272,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+LISN,LISN.SW,CHOCOLADEFABRIKEN LINDT & SPRUENGL,False,CHF,0.27532673659815304,0.5144689135207625,260,0.07329210475798227,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+7272,7272.T,YAMAHA MOTOR,False,JPY,0.8224703835551728,0.8810551569819658,260,0.10548215004944708,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+MNG,MNG.L,M&G PLC,False,GBP,0.7017468178394912,0.8001703679524592,260,0.09725798588405474,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+AKRBP,AKRBP.OL,AKER BP,False,NOK,-0.0625374929348451,0.2880998797336538,260,0.12348877057428573,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+OMV,OMV.DE,OMV,False,EUR,0.37921446914204837,0.5840736943251724,260,0.10431229608001756,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+STN,STN.TO,STANTEC,False,CAD,0.6609169243446559,0.7728143393109195,260,0.08969565710886399,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+NVMI,NVMI.TA,NOVA,False,ILS,0.49202290813642485,0.6596553484514047,260,0.16230125730496317,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+S68,S68.SI,SINGAPORE EXCHANGE,False,SGD,0.29058600243668914,0.5246926216325818,260,0.07516122712833521,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+7532,7532.T,PAN PACIFIC INTERNATIONAL HOLDINGS,False,JPY,0.35419730479965256,0.5673121942157673,260,0.0940969181376678,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+NWSA,NWSA,NEWS CLASS A,True,USD,0.8967892483019902,0.8967892483019902,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+TREL B,TREL-B.ST,TRELLEBORG B,False,SEK,0.6573047235623015,0.770394164786742,260,0.10228361693967475,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+BCP,BCP.LS,BANCO COMERCIAL PORTUGUES SA,False,EUR,0.6664400005395612,0.7765148003615061,260,0.14360446027320914,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+BKT,BKT.MC,BANKINTER,False,EUR,0.3240297197129593,0.5470999122076827,260,0.11894525735499954,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+BEAN,BEAN.SW,BELIMO N AG,False,CHF,1.0163906280150636,1.0109817207700926,260,0.1211574207171768,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+J36,J36.SI,JARDINE MATHESON HOLDINGS,False,USD,0.33638538979954674,0.5553782111656964,260,0.0923824086024002,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+CCL.B,CCL-B.TO,CCL INDUSTRIES CLASS B,False,CAD,0.36556264399271143,0.5749269714751166,260,0.08892720113097347,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+SKA B,SKA-B.ST,SKANSKA B,False,SEK,0.5249071296538016,0.6816877768680472,260,0.10270443656096002,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+4188,4188.T,MITSUBISHI CHEMICAL GROUP,False,JPY,0.6238629297501068,0.7479881629325715,260,0.08846300682992948,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+NHY,NHY.OL,NORSK HYDRO,False,NOK,0.4507439355507072,0.6319984368189738,260,0.12423410301261886,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+TEL,TEL.OL,TELENOR,False,NOK,0.12666092784333474,0.4148628216550343,260,0.07361853144211858,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+AC,AC.PA,ACCOR SA,False,EUR,0.7424447161229102,0.8274379598023498,260,0.11248747909401534,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+9843,9843.T,NITORI HOLDINGS,False,JPY,-0.04802491970813834,0.29782330379554733,260,0.11196945707497578,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+EDV,EDV.L,ENDEAVOUR MINING,False,GBP,0.7033919877201215,0.8012726317724814,260,0.15938892547854866,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+3659,3659.T,NEXON,False,JPY,0.6428488284764515,0.7607087150792226,260,0.13169371344188585,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+SKF B,SKF-B.ST,SKF B,False,SEK,0.7172230237631743,0.8105394259213268,260,0.10830320846615207,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+H,H,HYATT HOTELS CORP CLASS A,False,USD,1.0538659075402674,1.0360901580519792,260,0.09838144062131222,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+FOX,FOX,FOX CLASS B,True,USD,0.6562478058248973,0.6562478058248973,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+LYC,LYC.AX,LYNAS RARE EARTHS,False,AUD,0.11376919563758547,0.40622536107718227,260,0.18576399812599712,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+5801,5801.T,FURUKAWA ELECTRIC LTD,False,JPY,1.0614673707470412,1.0411831384005177,260,0.1966587828182959,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+CICT,C38U.SI,CAPITALAND INTEGRATED COMMERCIAL T,False,SGD,0.2028099687514718,0.4658826790634861,260,0.0688156512984328,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+TLX,TLX.DE,TALANX,False,EUR,0.45766280860218145,0.6366340817634616,260,0.09449664982967215,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+SOBI,SOBI.ST,SWEDISH ORPHAN BIOVITRUM,False,SEK,0.39711026317169457,0.5960638763250354,260,0.11365308949686102,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+3,0003.HK,HONG KONG AND CHINA GAS LTD,False,HKD,0.1561274209949616,0.4346053720666243,260,0.0723451102837192,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+7186,7186.T,YOKOHAMA FINANCIAL GROUP,False,JPY,0.5887482847788718,0.724461350801844,260,0.10215273689078333,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+UAL,UAL,UNITED AIRLINES HOLDINGS,True,USD,1.6417257787366497,1.6417257787366497,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+BN4,BN4.SI,KEPPEL,False,SGD,0.3597251800803354,0.5710158706538248,260,0.08975551073932259,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+LI,LI.PA,KLEPIERRE REIT SA,False,EUR,0.45817500222858426,0.6369772514931515,260,0.09373247190009044,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+KEY,KEY.TO,KEYERA,False,CAD,0.26565872297170645,0.5079913443910433,260,0.0900379837616644,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+6479,6479.T,MINEBEA MITSUMI INC,False,JPY,1.0371006281374862,1.0248574208521157,260,0.11471815280606262,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+FME,FME.DE,FRESENIUS MEDICAL CARE AG,False,EUR,0.2985042286486862,0.5299978331946198,260,0.11789889369457554,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+2801,2801.T,KIKKOMAN CORP,False,JPY,0.4043988316655342,0.6009472172159079,260,0.09202572749198101,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+BS6,BS6.SI,YANGZIJIANG SHIPBUILDING (HOLDINGS,False,SGD,0.2959098145269616,0.5282595757330643,260,0.15441609453770672,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+EMSN,EMSN.SW,EMS-CHEMIE HOLDING AG,False,CHF,0.6174360891255185,0.7436821797140974,260,0.07447646634535307,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+7270,7270.T,SUBARU,False,JPY,0.655919643008447,0.7694661608156594,260,0.09785665336213137,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+HEN,HEN.DE,HENKEL AG,False,EUR,0.3362996679562552,0.555320777530691,260,0.0765408107998783,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+4612,4612.T,NIPPON PAINT HOLDINGS,False,JPY,0.703719095675951,0.8014917941028872,260,0.11708973859140905,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+WTC,WTC.AX,WISETECH GLOBAL,False,AUD,0.8866650872659863,0.9240656084682108,260,0.18645226777542045,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+8113,8113.T,UNICHARM,False,JPY,0.28413343148017217,0.5203693990917154,260,0.08237900013907772,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+MPL,MPL.AX,MEDIBANK PRIVATE,False,AUD,0.12968137175685593,0.4168865190770935,260,0.08021287731482697,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+FGR,FGR.PA,EIFFAGE SA,False,EUR,0.3962265816262252,0.5954718096895709,260,0.09323644659445025,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+TRYG,TRYG.CO,TRYG,False,DKK,0.34253292292497056,0.5594970583597303,260,0.06511623875931218,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+LISP,LISP.SW,CHOCOLADEFABRIKEN LINDT & SPRUENGL,False,CHF,0.32854550034779073,0.5501254852330199,260,0.0811808451623263,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+RBI,RBI.VI,RAIFFEISEN BANK INTERNATIONAL AG,False,EUR,1.0111954116437931,1.0075009258013414,260,0.15318853187546425,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+ADDT B,ADDT-B.ST,ADDTECH CLASS B,False,SEK,0.9426393436709639,0.961568360259546,260,0.12169461575997195,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+EXO,EXO.AS,EXOR NV,False,EUR,0.7668424701799014,0.843784455020534,227,0.08598574433963639,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+66,0066.HK,MTR CORPORATION,False,HKD,0.33153759188566745,0.5521301865633972,260,0.07031738904384884,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+PME,PME.AX,PRO MEDICUS,False,AUD,0.9258312254853853,0.9503069210752082,260,0.16859891535238455,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+MONC,MONC.MI,MONCLER,False,EUR,0.9239248344808584,0.9490296391021751,260,0.12335889272820749,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+MZTF,MZTF.TA,MIZRAHI TEFAHOT BANK LTD,False,ILS,-0.22403853613786748,0.2,260,0.10337353814225954,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+COLO B,COLO-B.CO,COLOPLAST B,False,DKK,0.5597906869901347,0.7050597602833903,260,0.09915154118613877,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+7012,7012.T,KAWASAKI HEAVY INDUSTRIES,False,JPY,0.9566603850231006,0.9709624579654774,260,0.15617025357626937,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+SIG,SIG.AX,SIGMA HEALTHCARE,False,AUD,0.30541786841271384,0.5346299718365183,260,0.1650027670202413,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+9021,9021.T,WEST JAPAN RAILWAY,False,JPY,0.20148629050254555,0.46499581463670553,260,0.06750284179406588,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+YAR,YAR.OL,YARA INTERNATIONAL,False,NOK,0.25129469796279147,0.49836744763507035,260,0.0929454648976573,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+4689,4689.T,LY CORP,False,JPY,0.47425434627604635,0.6477504120049511,260,0.09997583159566603,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+RXL,RXL.PA,REXEL SA,False,EUR,0.8969471032706796,0.9309545591913555,260,0.12083906789944507,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+BEI,BEI.DE,BEIERSDORF AG,False,EUR,0.29895639271942276,0.5303007831220132,260,0.08710203429433033,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+LIFCO B,LIFCO-B.ST,LIFCO CLASS B,False,SEK,0.7571060870538387,0.8372610783260721,260,0.11295403253328713,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+7309,7309.T,SHIMANO INC,False,JPY,0.46175057015079013,0.6393728820010294,260,0.10186542305579896,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+CRBG,CRBG,COREBRIDGE FINANCIAL INC,False,USD,1.3129263818281993,1.2096606758248936,222,0.11439161705010484,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+H78,H78.SI,HONGKONG LAND HOLDINGS,False,USD,0.27009611421063817,0.5109643965211276,260,0.09591885541374165,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+GET,GET.PA,GETLINK,False,EUR,0.4115872066467641,0.605763428453332,260,0.07185501182799837,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+CON,CON.DE,CONTINENTAL AG,False,EUR,0.7706336848189503,0.8463245688286967,260,0.1292270849486516,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+C6L,C6L.SI,SINGAPORE AIRLINES LTD,False,SGD,0.25731901438368054,0.502403739637066,260,0.07639567509849414,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+GBLB,GBLB.BR,GROUPE BRUXELLES LAMBERT NV,False,EUR,0.5311354662630718,0.6858607623962582,260,0.06076148800510687,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+KESKOB,KESKOB.HE,KESKO CORP CLASS B,False,EUR,0.21493583239806088,0.4740070077067008,260,0.08875521916702635,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+1308,1308.HK,SITC INTERNATIONAL HOLDINGS,False,HKD,0.5635039709581231,0.7075476605419425,260,0.15942599429839316,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+CA,CA.PA,CARREFOUR SA,False,EUR,0.25334815015046536,0.4997432606008118,260,0.10218310464418214,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+7911,7911.T,TOPPAN HOLDINGS,False,JPY,0.6347323122926847,0.7552706492360988,260,0.1162498760504382,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+ELI,ELI.BR,ELIA GROUP SA,False,EUR,0.32270525767594577,0.5462125226428837,260,0.11512856605186293,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+BNR,BNR.DE,BRENNTAG,False,EUR,0.5772403893492706,0.7167510608640113,260,0.10561952987892845,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+SRT3,SRT3.DE,SARTORIUS PREF AG,False,EUR,1.1484004373605003,1.0994282930315353,260,0.16857370088275483,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+ABF,ABF.L,ASSOCIATED BRITISH FOODS PLC,False,GBP,0.40780613101902075,0.603230107782744,260,0.09988168365505114,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+CTC.A,CTC-A.TO,CANADIAN TIRE LTD CLASS A,False,CAD,0.5855792925001889,0.7223381259751266,260,0.09081857983678296,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+LUG,LUG.TO,LUNDIN GOLD,False,CAD,0.6322349990312924,0.753597449350966,260,0.20085994675874558,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+AM,AM.PA,DASSAULT AVIATION SA,False,EUR,0.22039178822737873,0.47766249811234374,260,0.11923608402433329,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+MAERSK A,MAERSK-A.CO,A P MOLLER MAERSK,False,DKK,0.597071617691318,0.7300379838531831,260,0.15510115645875633,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+ASX,ASX.AX,ASX LTD,False,AUD,0.3169351305565311,0.5423465374728759,260,0.09363831118292723,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+SYENS,SYENS.BR,SYENSQO NV,False,EUR,0.7105566992059693,0.8060729884679995,157,0.200830307507963,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+IAG,IAG.MC,INTERNATIONAL AIRLINES GROUP,False,EUR,0.9945861738108018,0.9963727364532373,260,0.1313303888415006,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+8331,8331.T,CHIBA BANK,False,JPY,0.6316759836049148,0.753222909015293,260,0.10370782520363239,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+TFII,TFII.TO,TFI INTERNATIONAL,False,CAD,0.9110533215622719,0.9404057254467222,260,0.13623682755672448,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+GRAB,GRAB,GRAB HOLDINGS CLASS A,False,USD,1.4774057599065922,1.319861859137417,260,0.1911079736124509,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+CAE,CAE.TO,CAE,False,CAD,0.9417546184190402,0.960975594340757,260,0.11567727514089031,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+LHA,LHA.DE,DEUTSCHE LUFTHANSA AG,False,EUR,0.5701322137411969,0.711988583206602,260,0.14124041084752217,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+WISE,WISE.L,WISE PLC CLASS A,False,GBP,1.0674428568868202,1.0451867141141695,260,0.17527506086427944,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+1803,1803.T,SHIMIZU,False,JPY,0.41052099526589975,0.6050490668281528,260,0.09988094608411888,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+9107,9107.T,KAWASAKI KISEN LTD,False,JPY,0.4870187222986257,0.6563025439400793,260,0.14634939739367317,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+8593,8593.T,MITSUBISHI HC CAPITAL INC,False,JPY,0.32179941548315255,0.5456056083737122,260,0.05634875752521735,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+HARL,HARL.TA,HAREL INSURANCE INVESTMENTS & FINA,False,ILS,-0.2114556866534609,0.2,260,0.1489118974301576,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+CRCL,CRCL,CIRCLE INTERNET GROUP INC CLASS A,False,USD,,,80,,insufficient_obs,yfinance 5y daily vs URTH (FX-adjustiert)
+KBX,KBX.DE,KNORR BREMSE AG,False,EUR,0.720826072873598,0.8129534688253107,260,0.1124093349165049,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+SGH,SGH.AX,SGH,False,AUD,0.46418946802047284,0.6410069435737169,260,0.099599347318588,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+ORK,ORK.OL,ORKLA,False,NOK,0.13959454003388555,0.4235283418227033,260,0.07207652229261688,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+5016,5016.T,JX ADVANCED METALS CORP,False,JPY,,,91,,insufficient_obs,yfinance 5y daily vs URTH (FX-adjustiert)
+INDU A,INDU-A.ST,INDUSTRIVARDEN A,False,SEK,0.6312944775755178,0.752967299975597,260,0.07723900649681141,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+BCE,BCE.TO,BCE,False,CAD,0.007972216992451257,0.33534138538494235,260,0.08120914797322107,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+5019,5019.T,IDEMITSU KOSAN LTD,False,JPY,0.4256608622638542,0.6151927777167823,260,0.10923124649531261,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+IFT,IFT.NZ,INFRATIL LTD,False,NZD,0.17083319986049236,0.4444582439065299,260,0.08697276485428014,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+SW,SW.PA,SODEXO SA,False,EUR,0.31366765577060834,0.5401573293663076,260,0.10147140836238643,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+INDU C,INDU-C.ST,INDUSTRIVARDEN SERIES,False,SEK,0.6363138056275491,0.756330249770458,260,0.07671222428847402,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+7912,7912.T,DAI NIPPON PRINTING,False,JPY,0.48199570674487363,0.6529371235190653,260,0.08813174385581271,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+4151,4151.T,KYOWA KIRIN LTD,False,JPY,0.3586841306361215,0.5703183675262014,260,0.09737387040419157,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+FRES,FRES.L,FRESNILLO PLC,False,GBP,0.6051465940844128,0.7354482180365567,260,0.1818333512826359,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+REA,REA.AX,REA GROUP LTD,False,AUD,0.772688977445088,0.847701614888209,260,0.1137491124441302,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+INDT,INDT.ST,INDUTRADE,False,SEK,0.7262356771977834,0.8165779037225149,260,0.12883463812785975,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+SECU B,SECU-B.ST,SECURITAS B,False,SEK,0.6661736924877875,0.7763363739668176,260,0.09572239185402928,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+6823,6823.HK,HKT TRUST AND HKT UNITS,False,HKD,0.15046881338818066,0.43081410497008105,260,0.051640617192323574,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+GIL,GIL.TO,GILDAN ACTIVEWEAR,False,CAD,0.9475947301213802,0.9648884691813249,260,0.11371304664059309,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+ZAL,ZAL.DE,ZALANDO,False,EUR,0.9220876014416914,0.9477986929659332,260,0.18897767113246364,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+EPI B,EPI-B.ST,EPIROC CLASS B,False,SEK,0.6203307611560679,0.7456216099745655,260,0.11174028228966376,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+UHR,UHR.SW,THE SWATCH GROUP AG,False,CHF,0.7557191266424863,0.8363318148504659,260,0.1201822924633187,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+DIM,DIM.PA,SARTORIUS STEDIM BIOTECH SA,False,EUR,1.029497944242754,1.0197636226426452,260,0.16611510399762527,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+7202,7202.T,ISUZU MOTORS,False,JPY,0.6869521467470964,0.7902579383205546,260,0.09042968617564744,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+SAP,SAP.TO,SAPUTO,False,CAD,0.21392063188904792,0.4733268233656621,260,0.09392164047893554,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+HAG,HAG.DE,HENSOLDT AG,False,EUR,0.6220087469261331,0.7467458604405092,260,0.20807960785970275,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+OPCE,OPCE.TA,OPC ENERGY LTD,False,ILS,-0.19867208952771215,0.2,260,0.1426682731440585,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+IPN,IPN.PA,IPSEN SA,False,EUR,0.453919917868991,0.634126344972224,260,0.0986508591879266,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+SPX,SPX.L,SPIRAX GROUP PLC,False,GBP,0.9589059767268505,0.9724670044069899,260,0.10152286465699774,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+7259,7259.T,AISIN,False,JPY,0.6697020083638338,0.7787003456037687,260,0.09769171048870559,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+BARN,BARN.SW,BARRY CALLEBAUT AG,False,CHF,0.18749402705458182,0.45562099812656986,260,0.1198690850882493,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+27,0027.HK,GALAXY ENTERTAINMENT GROUP,False,HKD,0.34290415914833466,0.5597457866293842,260,0.13145423657768474,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+SCHN,SCHN.SW,SCHINDLER HOLDING AG,False,CHF,0.5236365707540801,0.6808365024052336,260,0.07008027642078304,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+12,0012.HK,HENDERSON LAND DEVELOPMENT LTD,False,HKD,0.39503339108499264,0.5946723720269451,260,0.10547592372794538,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+9602,9602.T,TOHO (TOKYO),False,JPY,0.09792586009587048,0.39561032626423326,260,0.08885157150616234,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+HOT,HOT.DE,HOCHTIEF AG,False,EUR,0.7908812004547295,0.8598904043046689,260,0.12057859013445445,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+IG,IG.MI,ITALGAS,False,EUR,0.37467987470398595,0.5810355160516707,260,0.07567088725614025,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+LAND,LAND.L,LAND SECURITIES GROUP REIT PLC,False,GBP,0.5813453301940189,0.7195013712299927,260,0.10045004095686418,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+DHE1,DHER.DE,DELIVERY HERO V,False,EUR,1.2366562203362412,1.1585596676252816,260,0.2655332644650944,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+DEMANT,DEMANT.CO,DEMANT,False,DKK,0.8105208807045853,0.8730489900720722,260,0.13186158442033372,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+VER,VER.VI,VERBUND AG,False,EUR,0.3254201370538648,0.5480314918260895,260,0.11545973167015744,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+288,0288.HK,WH GROUP,False,HKD,0.011494558082180747,0.3377013539150611,260,0.10031686993903442,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+SBRY,SBRY.L,SAINSBURY(J) PLC,False,GBP,0.37895207476629467,0.5838978900934175,260,0.09692395105642779,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+GJF,GJF.OL,GJENSIDIGE FORSIKRING,False,NOK,0.23933957134058642,0.49035751279819295,260,0.07417992710323365,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+SCA B,SCA-B.ST,SVENSKA CELLULOSA B,False,SEK,0.42388788344984824,0.6140048819113983,260,0.09167077051706593,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+IDR,IDR.MC,INDRA SISTEMAS SA,False,EUR,0.6654708830054225,0.7758654916136332,260,0.1499119810387359,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+AIA,AIA.NZ,AUCKLAND INTERNATIONAL AIRPORT,False,NZD,0.2764005373360515,0.5151883600151546,260,0.06582667541300515,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+JMT,JMT.LS,JERONIMO MARTINS SA,False,EUR,0.3323364723705406,0.5526654364882622,260,0.10307520138839864,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+7735,7735.T,SCREEN HOLDINGS LTD,False,JPY,1.2590536144387625,1.173565921673971,260,0.15925368504233778,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+SDLF,SDLF.L,STANDARD LIFE PLC,False,GBP,0.5837422145657742,0.7211072837590689,260,0.0874695584718811,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+FUTU,FUTU,FUTU HOLDINGS ADR,False,USD,1.5211380590760137,1.3491624995809293,260,0.2548007435567346,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+AMUN,AMUN.PA,AMUNDI SA,False,EUR,0.9068225942388866,0.937571138140054,260,0.09480559573431427,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+RNO,RNO.PA,RENAULT SA,False,EUR,0.7601675668387252,0.839312269781946,260,0.14501292290955436,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+STLAM,STLAM.MI,STELLANTIS,False,EUR,0.9709408847622573,0.9805303927907125,260,0.16158018154416556,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+IGM,IGM.TO,IGM FINANCIAL INC,False,CAD,0.8258674197284742,0.8833311712180778,260,0.07060294762909422,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+CU,CU.TO,CANADIAN UTILITIES CLASS A,False,CAD,0.08322733048570989,0.38576231142542566,260,0.06727075946030332,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+BEIJ B,BEIJ-B.ST,BEIJER REF CLASS B,False,SEK,0.9234112743103905,0.9486855537879617,260,0.13234321138965688,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+EVK,EVK.DE,EVONIK INDUSTRIES AG,False,EUR,0.5728667083849379,0.7138206946179084,260,0.10571733302547406,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+ABVX,ABVX.PA,ABIVAX SA,False,EUR,1.637911179811384,1.4274004904736273,260,1.0624059212554,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+4755,4755.T,RAKUTEN GROUP,False,JPY,0.6214816614530463,0.7463927131735411,260,0.11867794281319308,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+AVOL,AVOL.SW,AVOLTA AG,False,CHF,0.9203775176679595,0.9466529368375329,260,0.11647385932149326,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+P911,P911.DE,DR ING HC F PORSCHE PRF AG,False,EUR,0.8287257473742652,0.8852462507407577,220,0.1386048581937633,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+TUB,TUB.BR,FINANCIERE DE TUBIZE SA,False,EUR,0.5467369684042552,0.696313768830851,260,0.14339496279855807,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+3003,3003.T,HULIC,False,JPY,0.33292301196852964,0.5530584180189149,260,0.061035893085290394,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+NIBE B,NIBE-B.ST,NIBE INDUSTRIER CLASS B,False,SEK,0.7850492968783875,0.8559830289085197,260,0.15724696490812723,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+BMED,BMED.MI,BANCA MEDIOLANUM,False,EUR,0.8414168823244519,0.8937493111573829,260,0.08821716810634068,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+8136,8136.T,SANRIO,False,JPY,0.4403585221167198,0.6250402098182023,260,0.15533142277453482,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+6586,6586.T,MAKITA,False,JPY,0.6181471196592894,0.7441585701717239,260,0.10607240269282366,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+1997,1997.HK,WHARF REAL ESTATE INVESTMENT COMPA,False,HKD,0.4062672567971722,0.6021990620541053,260,0.12774495047145212,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+5201,5201.T,AGC,False,JPY,0.5007423327056587,0.6654973629127914,260,0.08570439969214776,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+4091,4091.T,NIPPON SANSO HOLDINGS,False,JPY,0.6056339355556144,0.7357747368222617,260,0.09720464010262711,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+83,0083.HK,SINO LAND LTD,False,HKD,0.23343562766174125,0.4864018705333667,260,0.07801519179641635,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+1038,1038.HK,CHEUNG KONG INFRASTRUCTURE HOLDING,False,HKD,0.2370042784198702,0.48879286654131304,260,0.07636430867917296,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+QAN,QAN.AX,QANTAS AIRWAYS,False,AUD,0.49438740779896295,0.6612395632253052,260,0.10727632682799612,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+SOF,SOF.BR,SOFINA SA,False,EUR,0.9376634254293312,0.958234495037652,260,0.10131335704350371,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+6525,6525.T,KOKUSAI ELECTRIC,False,JPY,1.9188616196258554,1.6156372851493233,164,0.31795453959282455,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+ANA,ANA.MC,ACCIONA,False,EUR,0.625510993480928,0.7490923656322218,260,0.12150686719948377,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+7550,7550.T,ZENSHO HOLDINGS,False,JPY,0.3610569159404232,0.5719081336800835,260,0.11939582246321576,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+EMP.A,EMP-A.TO,EMPIRE CLASS A,False,CAD,0.11436319239213882,0.40662333890273306,260,0.0804989432872163,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+NEM,NEM.DE,NEMETSCHEK,False,EUR,1.1910844768159583,1.128026599466692,260,0.14016863359458454,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+5706,5706.T,MITSUI KINZOKU LIMITED LTD,False,JPY,1.0968798314294292,1.0649094870577176,260,0.15577388112272403,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+STERV,STERV.HE,STORA ENSO CLASS R,False,EUR,0.7687443954220674,0.8450587449327851,260,0.1261652999872316,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+9435,9435.T,HIKARI TSUSHIN INC,False,JPY,0.5347974554078507,0.68831429512326,260,0.09299227889914936,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+PAH3,PAH3.DE,PORSCHE AUTOMOBIL HOLDING PREF,False,EUR,0.66266684236883,0.7739867843871162,260,0.1145575686376438,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+DIE,DIE.BR,DIETEREN (D) SA,False,EUR,0.7454492507356704,0.8294509979928992,260,0.11670414862936139,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+LUND B,LUND-B.ST,LUNDBERGFORETAGEN CLASS B,False,SEK,0.5823142597577037,0.7201505540376615,260,0.07349239231758638,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+EDPR,EDPR.LS,EDP RENEWABLES SA,False,EUR,0.5244996986486596,0.6814147980946019,260,0.13170275266982864,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+9CI,9CI.SI,CAPITALAND INVESTMENT LTD,False,SGD,0.3057438088047443,0.5348483518991787,260,0.08264138132331543,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+VAR,VAR.OL,VAR ENERGI,False,NOK,-0.1101435224574309,0.2562038399535213,252,0.14080236122899475,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+6841,6841.T,YOKOGAWA ELECTRIC,False,JPY,0.7917470764419977,0.8604705412161384,260,0.10311112327504024,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+LOTB,LOTB.BR,LOTUS BAKERIES NV,False,EUR,0.3409025160753388,0.558404685770477,260,0.10464190454938636,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+CPR,CPR.MI,DAVIDE CAMPARI MILANO NV,False,EUR,0.4704454935655749,0.6451984806889353,260,0.10923440565862538,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+7181,7181.T,JAPAN POST INSURANCE LTD,False,JPY,0.38991860801221423,0.5912454673681835,260,0.08938798289066308,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+F34,F34.SI,WILMAR INTERNATIONAL,False,SGD,0.1540849609765437,0.4332369238542843,260,0.07904045170969204,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+MAP,MAP.MC,MAPFRE SA,False,EUR,0.43365454956065674,0.6205485482056401,260,0.0836853885486631,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+T,T.TO,TELUS,False,CAD,-0.06739188429722223,0.2848474375208611,260,0.09770931975381333,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+CEN,CEN.NZ,CONTACT ENERGY LTD,False,NZD,0.09315447794291275,0.3924135002217516,260,0.06488259075278914,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+4768,4768.T,OTSUKA CORP,False,JPY,0.3542456193847171,0.5673445649877604,260,0.08661588834936007,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+AYV,AYV.PA,AYVENS SA,False,EUR,0.6891065752461193,0.7917014054149,260,0.13965369053178397,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+BIM,BIM.PA,BIOMERIEUX SA,False,EUR,0.652193384260706,0.766969567454673,260,0.10765498881693346,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+BCVN,BCVN.SW,BC VAUD N,False,CHF,0.20734785959502555,0.46892306592866717,260,0.06260548658218498,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+BZU,BZU.MI,BUZZI,False,EUR,0.6564004535372953,0.7697883038699879,260,0.11858858889067517,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+AZRG,AZRG.TA,AZRIELI GROUP LTD,False,ILS,-0.23138296893585936,0.2,260,0.12512474150560188,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+BEPC,BEPC.TO,BROOKFIELD RENEWABLE SUBORDINATE V,False,CAD,0.651525712165321,0.766522227150765,260,0.13005661216404843,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+CVC,CVC.AS,CVC CAPITAL PARTNERS PLC,False,EUR,1.2599337277745835,1.174155597608971,138,0.17015549678067055,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+MEL,MEL.NZ,MERIDIAN ENERGY LTD,False,NZD,0.13498772664935077,0.420441776855065,260,0.08394748113697197,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+19,0019.HK,SWIRE PACIFIC LTD A,False,HKD,0.2161461567916587,0.4748179250504113,260,0.10060963880122105,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+SALM,SALM.OL,SALMAR,False,NOK,0.30951861443061623,0.5373774716685129,260,0.1269733085667615,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+ICL,ICL.TA,ICL GROUP,False,ILS,-0.11528406196746666,0.25275967848179737,260,0.1338043292063085,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+ADP,ADP.PA,AEROPORTS DE PARIS SA,False,EUR,0.49969396069155203,0.66479495366334,260,0.11105977865781232,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+ALO,ALO.PA,ALSTOM SA,False,EUR,0.8796021613579181,0.9193334481098052,260,0.1790828671994663,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+RAA,RAA.DE,RATIONAL AG,False,EUR,0.8136143919623792,0.8751216426147941,260,0.11811566101827399,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+2587,2587.T,SUNTORY BEVERAGE & FOOD LTD,False,JPY,0.26965879268879506,0.5106713911014927,260,0.06727578004239791,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+IVN,IVN.TO,IVANHOE MINES CLASS A,False,CAD,1.4096314581288252,1.274453076946313,260,0.173462137213012,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+RED,RED.MC,REDEIA CORPORACION SA,False,EUR,0.18206303769039434,0.4519822352525642,260,0.06891941516213965,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)
+SMDS,SMDS,DS SMITH AMERICAN DEPOSITARY SHARE,False,USD,,,0,,no_data,yfinance 5y daily vs URTH (FX-adjustiert)
+SYY,SYY,SYSCO HOLDINGS,True,USD,0.5258495076791644,0.5258495076791644,1251,,sp500_model_5y_daily_vs_sp500,results/sp500/sp500_reverse_dcf_summary.csv
+HOLX,HOLX,HOLOGIC INC,False,USD,,,0,,no_data,yfinance 5y daily vs URTH (FX-adjustiert)
+2299955D,CSU.TO,CONSTELLATION SOFTWARE INC,False,CAD,0.840569013506445,0.8931812390493181,260,0.1140629210257687,company_regression_5y_weekly,yfinance 5y daily vs URTH (FX-adjustiert)

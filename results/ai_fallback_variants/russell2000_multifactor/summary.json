@@ -1,0 +1,16 @@
+{
+  "group": "Russell 2000 (TV-expanded + AI fallback)",
+  "n_changed": 129,
+  "weight_changed_pct": 4.1,
+  "n_companies": 1838,
+  "weight_pct": 94.74000000000001,
+  "baseline_weighted_delta_5y_pp": 22.291766395503483,
+  "variant_weighted_delta_5y_pp": 22.28970689523109,
+  "change_5y_pp": -0.002059500272388881,
+  "baseline_weighted_delta_10y_pp": 7.99660697308423,
+  "variant_weighted_delta_10y_pp": 7.9945474881168845,
+  "change_10y_pp": -0.0020594849673455373,
+  "variant_weighted_forecast_5y_pct": 6.4893798586215565,
+  "variant_weighted_implied_5y_pct": 28.779086753852646,
+  "variant_weighted_implied_10y_pct": 14.48392734673844
+}

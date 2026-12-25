@@ -1,0 +1,47 @@
+﻿category,metric,horizon,growth,note
+S&P 500 Hybrid,B2B / Tech implied (gewichtet),10J,0.20809801915685489,"181 Titel, 52.70% Indexgewicht"
+S&P 500 Hybrid,B2B / Tech implied (gewichtet),5J,0.3799622682440917,"181 Titel, 52.70% Indexgewicht"
+S&P 500 Hybrid,B2B / Tech implied (Median),10J,0.1122464361002689,Median der Einzeltitel
+S&P 500 Hybrid,B2B / Tech implied (Median),5J,0.1849764746730414,Median der Einzeltitel
+BEA NIPA,Corporate Profits after Tax,10J,0.06660051817731238,"T11200-A Zeile 15; 2015-2025, nominal USD"
+BEA NIPA,Corporate Profits after Tax,5J,0.10021684104980633,"T11200-A Zeile 15; 2020-2025, nominal USD"
+BEA NIPA,Corporate Profits before Tax,10J,0.06357384232252206,"T11200-A Zeile 13; 2015-2025, nominal USD"
+BEA NIPA,Corporate Profits before Tax,5J,0.10788363496389208,"T11200-A Zeile 13; 2020-2025, nominal USD"
+BEA NIPA,Nonresidential Investment,10J,0.0570205091280771,"T10505-A Zeile 28; 2015-2025, nominal USD"
+BEA NIPA,Nonresidential Investment,5J,0.08727298485749246,"T10505-A Zeile 28; 2020-2025, nominal USD"
+BEA NIPA,Equipment,10J,0.039253990920464776,"T10505-A Zeile 30; 2015-2025, nominal USD"
+BEA NIPA,Equipment,5J,0.0861167345818763,"T10505-A Zeile 30; 2020-2025, nominal USD"
+BEA NIPA,IP Products,10J,0.08289069818168948,"T10505-A Zeile 37; 2015-2025, nominal USD"
+BEA NIPA,IP Products,5J,0.08735618644878262,"T10505-A Zeile 37; 2020-2025, nominal USD"
+BEA NIPA,Software,10J,0.09038280246393571,"T10505-A Zeile 38; 2015-2025, nominal USD"
+BEA NIPA,Software,5J,0.09457394722884493,"T10505-A Zeile 38; 2020-2025, nominal USD"
+BEA NIPA,R&D,10J,0.08373998449985987,"T10505-A Zeile 39; 2015-2025, nominal USD"
+BEA NIPA,R&D,5J,0.0865329596832467,"T10505-A Zeile 39; 2020-2025, nominal USD"
+BEA NIPA,Nominal GDP,10J,0.05367851309632243,"T10505-A Zeile 1; 2015-2025, nominal USD"
+BEA NIPA,Nominal GDP,5J,0.07621850245878448,"T10505-A Zeile 1; 2020-2025, nominal USD"
+BEA NIPA,Equipment + IP Products,10J,0.05891060806412374,"T10505-A (sum lines 30+37) Zeile 30+37; 2015-2025, nominal USD"
+BEA NIPA,Equipment + IP Products,5J,0.0867437012623713,"T10505-A (sum lines 30+37) Zeile 30+37; 2020-2025, nominal USD"
+S&P 500 tatsächlich,B2B / Tech: Umsatz,4.0J,0.09593659993945125,"n=175; TTM-Fenster, Perplexity-Workbooks"
+S&P 500 tatsächlich,B2B / Tech: CapEx,4.0J,0.27722471592200026,"n=168; TTM-Fenster, Perplexity-Workbooks"
+S&P 500 tatsächlich,B2B / Tech: R&D,4.0J,0.14276239123276957,"n=95; TTM-Fenster, Perplexity-Workbooks"
+S&P 500 tatsächlich,B2B / Tech: CapEx + R&D,4.0J,0.253495409872343,"n=92; TTM-Fenster, Perplexity-Workbooks"
+S&P 500 tatsächlich,Nonfinancials: Umsatz,4.0J,0.06797676933958208,"n=417; TTM-Fenster, Perplexity-Workbooks"
+S&P 500 tatsächlich,Nonfinancials: CapEx,4.0J,0.20364964017266218,"n=402; TTM-Fenster, Perplexity-Workbooks"
+S&P 500 tatsächlich,Nonfinancials: R&D,4.0J,0.139629606209142,"n=156; TTM-Fenster, Perplexity-Workbooks"
+S&P 500 tatsächlich,Nonfinancials: CapEx + R&D,4.0J,0.22752526218964197,"n=151; TTM-Fenster, Perplexity-Workbooks"
+Russell 2000 tatsächlich,Nonfinancials: Umsatz,1J,0.03198313046810064,n=1313; aggregierte Summen
+Russell 2000 tatsächlich,Nonfinancials: CapEx,1J,0.008125699317402146,n=1313; aggregierte Summen
+Russell 2000 tatsächlich,Nonfinancials: Median-Umsatz,1J,0.060473937413393575,n=1313; Median der Firmen
+Russell 2000 tatsächlich,Nonfinancials: Median-CapEx,1J,0.051707030043774305,n=1313; Median der Firmen
+Russell 2000 tatsächlich,Nonfinancials: Umsatz,3J,0.00046259372961143796,n=1208; aggregierte Summen
+Russell 2000 tatsächlich,Nonfinancials: CapEx,3J,0.03528181437903988,n=1208; aggregierte Summen
+Russell 2000 tatsächlich,Nonfinancials: Median-Umsatz,3J,0.03968525325644079,n=1208; Median der Firmen
+Russell 2000 tatsächlich,Nonfinancials: Median-CapEx,3J,0.02731911492299255,n=1208; Median der Firmen
+Russell 2000 tatsächlich,B2B / Tech: Umsatz,1J,0.029722686212976468,n=451; aggregierte Summen
+Russell 2000 tatsächlich,B2B / Tech: CapEx,1J,-0.022808941921856007,n=451; aggregierte Summen
+Russell 2000 tatsächlich,B2B / Tech: Median-Umsatz,1J,0.08296377940535993,n=451; Median der Firmen
+Russell 2000 tatsächlich,B2B / Tech: Median-CapEx,1J,0.1062508668517732,n=451; Median der Firmen
+Russell 2000 tatsächlich,B2B / Tech: Umsatz,3J,0.004739740987743879,n=417; aggregierte Summen
+Russell 2000 tatsächlich,B2B / Tech: CapEx,3J,0.040509004666931636,n=417; aggregierte Summen
+Russell 2000 tatsächlich,B2B / Tech: Median-Umsatz,3J,0.044369877816003545,n=417; Median der Firmen
+Russell 2000 tatsächlich,B2B / Tech: Median-CapEx,3J,0.040976909016184004,n=417; Median der Firmen

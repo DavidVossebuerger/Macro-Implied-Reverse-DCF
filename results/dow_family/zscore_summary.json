@@ -1,0 +1,60 @@
+{
+  "indices": {
+    "DJCA": {
+      "n_months": 147,
+      "first_date": "2014-10-31",
+      "last_date": "2026-12-23"
+    },
+    "DJIA": {
+      "n_months": 209,
+      "first_date": "2009-08-31",
+      "last_date": "2026-12-23"
+    },
+    "DJTA": {
+      "n_months": 147,
+      "first_date": "2014-10-31",
+      "last_date": "2026-12-23"
+    },
+    "DJUA": {
+      "n_months": 147,
+      "first_date": "2014-10-31",
+      "last_date": "2026-12-23"
+    },
+    "SPX": {
+      "n_months": 50,
+      "first_date": "2022-11-30",
+      "last_date": "2026-12-18"
+    }
+  },
+  "notes": [
+    "In-sample-Schwellen je Index/Horizont; überlappende 12M/3J-Fenster (auch 12M-Sharpe nutzt 12M-Fenster).",
+    "Spearman-p-Werte sind deskriptiv; benachbarte Monate und Indizes sind nicht unabhängig.",
+    "DJCA enthält DJIA, DJTA und DJUA; 'alle 4' zählt diese Monate mehrfach.",
+    "SPX-Historie ist kurz (Delta-Werte ab 2022-11) und nicht Teil der Dow-Familie.",
+    "12M-Sharpe = (12M-Preisrendite - 3M-T-Bill-Rendite im Beobachtungsmonat) / annualisierte Tagesvolatilitaet der naechsten 252 Handelstage; 3J-Sharpe analog mit 3J-CAGR und 756 Handelstagen; 10J-Zins-Variante (fwd_12m_sharpe_10y) als Sensitivitaet.",
+    "Indizes sind Preisindizes ohne Dividenden; Spearman-p-Werte ohne Korrektur fuer multiples Testen (nominell).",
+    "Rendite exakt je Beobachtung: R = rf_3m + fwd_12m_sharpe * fwd_12m_vol; Produkt-der-Mittelwerte weicht um den Kovarianz-Term mean(Sharpe)*mean(Vola)-mean(Sharpe*Vola) ab.",
+    "zscore_return_joint.csv / zscore_return_high_rest.csv: kalender-synchronisierter Block-Bootstrap mit 12-Monats-Blöcken, 2000 Ziehungen, Seed 11; aktuelle rf-Indikation nutzt den letzten ^IRX-Schluss als rf und historische Sharpe*Vola-Paare.",
+    "Pool-Differenzen gewichten Index-Monate, nicht Indizes gleich; common_diff_exact_mean_pp wiederholt Hoch-z vs. Rest auf dem gemeinsamen Panel ab dem spätesten Index-Start."
+  ],
+  "joint_return": {
+    "rf_now_pct": 4.338000297546387,
+    "rf_now_date": "2026-12-23",
+    "rf_now_source": "^IRX Close (data/dow_family/market/IRX.csv), letzter Schluss",
+    "max_identity_gap_pp": 5.551115123125783e-15,
+    "bootstrap": {
+      "B": 2000,
+      "block_months": 12,
+      "seed": 11,
+      "method": "kalender-synchronisiert; gemeinsame Monate werden je Index gemeinsam gezogen"
+    },
+    "n_valid_by_group": {
+      "DJIA": 196,
+      "DJTA": 134,
+      "DJUA": 134,
+      "DJCA": 134,
+      "Dow-Familie (DJIA+DJTA+DJUA)": 464,
+      "Dow-Familie (alle 4)": 598
+    }
+  }
+}

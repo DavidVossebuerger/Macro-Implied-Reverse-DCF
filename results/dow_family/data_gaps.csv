@@ -1,0 +1,10 @@
+﻿ticker,index,period,issue
+CNW,DJTA,2014-10..2015-09,keine frei verfuegbare Preishistorie; Titel nicht geloest
+KSU,DJTA,2014-10..2021-11,keine frei verfuegbare Preishistorie; Titel nicht geloest
+AES,DJUA,2014-10..2024-10,EDGAR-companyfacts ohne Debt-Tags (nur dimensionierte Angaben); EV nicht bilanzierbar; Preis erst ab 2016-12 (Monatsdaten)
+FDXF,DJTA,2026-06..2026-12,EDGAR-companyfacts erst seit Spin-off (9 Umsatzfakten); kein TTM-Fenster; nicht geloest
+EXPD,DJTA,alle Monate,keine Debt-Tags (faktisch schuldenfrei); Net Debt = -Cash als dokumentierte Annahme
+JPM,DJIA,alle Monate,keine Debt-Tags in EDGAR-companyfacts; Modell Shareholder Yield/DDM braucht kein EV; geloest
+WBA,DJIA,2015-08..2025-08,nur Monatskurse via stockanalysis-API (10-Jahres-Limit); fuer Monatshistorie ausreichend
+AXP/DIS/XOM,DJIA,2009..2017/2018,EDGAR-companyfacts-Umsatzreihen beginnen erst 2016/2017/2018; fruehe Monate nicht geloest
+CAT/GE/RTX/TRV,DJIA,einzelne Jahre 2009..2016,fehlende Debt-Tags in einzelnen Quartalen; Finanztitel (TRV) bleiben ueber FCFE/DDM geloest

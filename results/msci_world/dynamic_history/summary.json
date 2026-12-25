@@ -1,0 +1,32 @@
+{
+  "as_of": "2026-12-20",
+  "method": "dynamic weights = current weight_pct * historical mcap_report_m / current market_cap_report_m, normalised to snapshot weight of available positions; PIT monthly grid as fixed history",
+  "caveats": "mcap_report_m in reporting currency; no historical FX (constant FX); today's index composition/survivorship",
+  "dates": 204,
+  "first_date": "2010-01-31",
+  "last_date": "2026-12-19",
+  "constant_weight_validation_max_abs_diff": 9.71445146547012e-17,
+  "latest": {
+    "dynamic_wavg_5y_pct": 29.949,
+    "dynamic_wavg_10y_pct": 15.938,
+    "fixed_wavg_5y_pct": 28.845,
+    "fixed_wavg_10y_pct": 15.29,
+    "dynamic_median_5y_pct": 9.769,
+    "dynamic_median_10y_pct": 6.58,
+    "dynamic_n_solved": 1203,
+    "dynamic_weight_coverage_pct": 99.566,
+    "fixed_weight_coverage_pct": 99.566
+  },
+  "comparison": {
+    "mean_diff_wavg_5y_pp": -5.017,
+    "mean_abs_diff_wavg_5y_pp": 5.117,
+    "max_abs_diff_wavg_5y_pp": 12.078,
+    "mean_diff_wavg_10y_pp": -2.631,
+    "mean_abs_diff_wavg_10y_pp": 2.688,
+    "max_abs_diff_wavg_10y_pp": 6.882,
+    "corr_wavg_5y": 0.903692432003668,
+    "corr_wavg_10y": 0.9292268321188272,
+    "min_weight_coverage_dynamic_pct": 29.57,
+    "max_weight_coverage_dynamic_pct": 99.57
+  }
+}

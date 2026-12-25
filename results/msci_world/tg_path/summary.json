@@ -1,0 +1,34 @@
+{
+  "as_of": "2026-12-20",
+  "macro_anchor": {
+    "formula": "2.0% + 0.35*(3Y inflation_ccy - 2.0%) + 0.25*(5Y real GDP growth_ccy - 2.0%), clipped [1.5%, 3.25%]",
+    "sources": "TradingEconomics via Macrodata: inflation-cpi and gdp-growth-annual for 15 reporting currencies; USD pre-2016-10 BEA PCE proxy; others neutral 2% before coverage",
+    "anchor_current_pct": {
+      "AUD": 2.4439,
+      "CAD": 2.2589,
+      "CHF": 1.5389,
+      "CNY": 2.085,
+      "DKK": 2.0244,
+      "EUR": 2.1114,
+      "GBP": 2.3901,
+      "HKD": 1.9199,
+      "ILS": 2.6657,
+      "JPY": 1.9328,
+      "NOK": 2.4024,
+      "NZD": 2.2449,
+      "SEK": 1.7138,
+      "SGD": 2.5236,
+      "USD": 2.5381
+    }
+  },
+  "company_adjustment": "clip(0.12*(5Y rev CAGR - sector median) + 0.30*(sector median - universe median), +/-0.6pp); TG clipped 1.0-3.75%, capped min(WACC,Ke)-1pp",
+  "validation": {
+    "baseline_max_abs_g_diff": 0.0003303417802937858,
+    "tg_weighted_pct": 2.4613,
+    "tg_min_pct": 0.5,
+    "tg_max_pct": 3.2657,
+    "n_model_rows": 1212,
+    "n_tg_solved_5y": 1199,
+    "n_tg_solved_10y": 1199
+  }
+}

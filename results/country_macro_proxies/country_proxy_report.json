@@ -1,0 +1,749 @@
+{
+  "generated_at": "2026-12-22T15:17:30Z",
+  "method_version": "country_local_v1",
+  "method": "40Q-Pfad: 12Q-Log-Trend (saisonal bereinigt), Decay 0.95/q, 5J/10J-CAGR; Deckel [-10, +15] %; lokale nominale Währung.",
+  "config_file": "data/macro/country_proxy_map.csv",
+  "raw_file": "data/macro/te_country_series.csv",
+  "output_file": "data/macro/country_bucket_forward.csv",
+  "n_countries": 16,
+  "countries": [
+    "AUT",
+    "BEL",
+    "CHE",
+    "DEU",
+    "DNK",
+    "ESP",
+    "FIN",
+    "FRA",
+    "GBR",
+    "IRL",
+    "ITA",
+    "NLD",
+    "NOR",
+    "PRT",
+    "SWE",
+    "USA"
+  ],
+  "n_buckets": 8,
+  "n_rows": 256,
+  "n_rates_ok": 256,
+  "base_quarters": [
+    "2024",
+    "2026Q2",
+    "2026Q3"
+  ],
+  "fallback_rows": 20,
+  "fallback_examples": [
+    {
+      "country_iso3": "AUT",
+      "bucket": "UTILITIES",
+      "horizon_years": 5,
+      "source_key": "euro-area/cpi-housing-utilities",
+      "source_tier": "region_fallback",
+      "base_quarter": "2026Q3"
+    },
+    {
+      "country_iso3": "AUT",
+      "bucket": "UTILITIES",
+      "horizon_years": 10,
+      "source_key": "euro-area/cpi-housing-utilities",
+      "source_tier": "region_fallback",
+      "base_quarter": "2026Q3"
+    },
+    {
+      "country_iso3": "AUT",
+      "bucket": "HEALTH_CARE",
+      "horizon_years": 5,
+      "source_key": "euro-area/cpi-health",
+      "source_tier": "region_fallback",
+      "base_quarter": "2026Q3"
+    },
+    {
+      "country_iso3": "AUT",
+      "bucket": "HEALTH_CARE",
+      "horizon_years": 10,
+      "source_key": "euro-area/cpi-health",
+      "source_tier": "region_fallback",
+      "base_quarter": "2026Q3"
+    },
+    {
+      "country_iso3": "AUT",
+      "bucket": "OTHER_BROAD",
+      "horizon_years": 5,
+      "source_key": "synthetic:OTHER_BROAD",
+      "source_tier": "country_with_fallback",
+      "base_quarter": "2026Q2, 2026Q3"
+    },
+    {
+      "country_iso3": "AUT",
+      "bucket": "OTHER_BROAD",
+      "horizon_years": 10,
+      "source_key": "synthetic:OTHER_BROAD",
+      "source_tier": "country_with_fallback",
+      "base_quarter": "2026Q2, 2026Q3"
+    },
+    {
+      "country_iso3": "DEU",
+      "bucket": "HEALTH_CARE",
+      "horizon_years": 5,
+      "source_key": "euro-area/cpi-health",
+      "source_tier": "region_fallback",
+      "base_quarter": "2026Q3"
+    },
+    {
+      "country_iso3": "DEU",
+      "bucket": "HEALTH_CARE",
+      "horizon_years": 10,
+      "source_key": "euro-area/cpi-health",
+      "source_tier": "region_fallback",
+      "base_quarter": "2026Q3"
+    },
+    {
+      "country_iso3": "DEU",
+      "bucket": "OTHER_BROAD",
+      "horizon_years": 5,
+      "source_key": "synthetic:OTHER_BROAD",
+      "source_tier": "country_with_fallback",
+      "base_quarter": "2026Q3"
+    },
+    {
+      "country_iso3": "DEU",
+      "bucket": "OTHER_BROAD",
+      "horizon_years": 10,
+      "source_key": "synthetic:OTHER_BROAD",
+      "source_tier": "country_with_fallback",
+      "base_quarter": "2026Q3"
+    },
+    {
+      "country_iso3": "ITA",
+      "bucket": "UTILITIES",
+      "horizon_years": 5,
+      "source_key": "euro-area/cpi-housing-utilities",
+      "source_tier": "region_fallback",
+      "base_quarter": "2026Q3"
+    },
+    {
+      "country_iso3": "ITA",
+      "bucket": "UTILITIES",
+      "horizon_years": 10,
+      "source_key": "euro-area/cpi-housing-utilities",
+      "source_tier": "region_fallback",
+      "base_quarter": "2026Q3"
+    },
+    {
+      "country_iso3": "ITA",
+      "bucket": "HEALTH_CARE",
+      "horizon_years": 5,
+      "source_key": "euro-area/cpi-health",
+      "source_tier": "region_fallback",
+      "base_quarter": "2026Q3"
+    },
+    {
+      "country_iso3": "ITA",
+      "bucket": "HEALTH_CARE",
+      "horizon_years": 10,
+      "source_key": "euro-area/cpi-health",
+      "source_tier": "region_fallback",
+      "base_quarter": "2026Q3"
+    },
+    {
+      "country_iso3": "ITA",
+      "bucket": "OTHER_BROAD",
+      "horizon_years": 5,
+      "source_key": "synthetic:OTHER_BROAD",
+      "source_tier": "country_with_fallback",
+      "base_quarter": "2026Q2, 2026Q3"
+    },
+    {
+      "country_iso3": "ITA",
+      "bucket": "OTHER_BROAD",
+      "horizon_years": 10,
+      "source_key": "synthetic:OTHER_BROAD",
+      "source_tier": "country_with_fallback",
+      "base_quarter": "2026Q2, 2026Q3"
+    },
+    {
+      "country_iso3": "GBR",
+      "bucket": "HEALTH_CARE",
+      "horizon_years": 5,
+      "source_key": "geo_bridge:GBR:other_local",
+      "source_tier": "country_broad_fallback",
+      "base_quarter": "2024"
+    },
+    {
+      "country_iso3": "GBR",
+      "bucket": "HEALTH_CARE",
+      "horizon_years": 10,
+      "source_key": "geo_bridge:GBR:other_local",
+      "source_tier": "country_broad_fallback",
+      "base_quarter": "2024"
+    },
+    {
+      "country_iso3": "GBR",
+      "bucket": "OTHER_BROAD",
+      "horizon_years": 5,
+      "source_key": "synthetic:OTHER_BROAD",
+      "source_tier": "country_with_fallback",
+      "base_quarter": "2024, 2026Q3"
+    },
+    {
+      "country_iso3": "GBR",
+      "bucket": "OTHER_BROAD",
+      "horizon_years": 10,
+      "source_key": "synthetic:OTHER_BROAD",
+      "source_tier": "country_with_fallback",
+      "base_quarter": "2024, 2026Q3"
+    }
+  ],
+  "capped_rows": [],
+  "raw_growth_range_pct": {
+    "min": -1.481683,
+    "max": 9.636636
+  },
+  "country_mix": {
+    "AUT": {
+      "CONSUMER_PCE": {
+        "5": 2.4099,
+        "10": 1.630647
+      },
+      "B2B_TECH": {
+        "5": 2.623869,
+        "10": 1.77483
+      },
+      "INDUSTRIALS": {
+        "5": 1.606748,
+        "10": 1.088579
+      },
+      "BANKS": {
+        "5": 2.895218,
+        "10": 1.95754
+      },
+      "UTILITIES": {
+        "5": 1.632527,
+        "10": 1.106
+      },
+      "HEALTH_CARE": {
+        "5": 2.121943,
+        "10": 1.436455
+      },
+      "REAL_ESTATE": {
+        "5": 1.543403,
+        "10": 1.045768
+      },
+      "OTHER_BROAD": {
+        "5": 2.387724,
+        "10": 1.615447
+      }
+    },
+    "BEL": {
+      "CONSUMER_PCE": {
+        "5": 2.587151,
+        "10": 1.750094
+      },
+      "B2B_TECH": {
+        "5": 2.674412,
+        "10": 1.808874
+      },
+      "INDUSTRIALS": {
+        "5": 1.202593,
+        "10": 0.815286
+      },
+      "BANKS": {
+        "5": 2.104822,
+        "10": 1.424904
+      },
+      "UTILITIES": {
+        "5": 2.996758,
+        "10": 2.025871
+      },
+      "HEALTH_CARE": {
+        "5": 2.234257,
+        "10": 1.512218
+      },
+      "REAL_ESTATE": {
+        "5": 1.850179,
+        "10": 1.253022
+      },
+      "OTHER_BROAD": {
+        "5": 2.218054,
+        "10": 1.50122
+      }
+    },
+    "CHE": {
+      "CONSUMER_PCE": {
+        "5": 1.371267,
+        "10": 0.929387
+      },
+      "B2B_TECH": {
+        "5": 1.814945,
+        "10": 1.229229
+      },
+      "INDUSTRIALS": {
+        "5": 1.627031,
+        "10": 1.102286
+      },
+      "BANKS": {
+        "5": 1.359896,
+        "10": 0.921697
+      },
+      "UTILITIES": {
+        "5": 0.969467,
+        "10": 0.657484
+      },
+      "HEALTH_CARE": {
+        "5": -0.174704,
+        "10": -0.118699
+      },
+      "REAL_ESTATE": {
+        "5": 1.513207,
+        "10": 1.025358
+      },
+      "OTHER_BROAD": {
+        "5": 0.71539,
+        "10": 0.484773
+      }
+    },
+    "DEU": {
+      "CONSUMER_PCE": {
+        "5": 2.166592,
+        "10": 1.466577
+      },
+      "B2B_TECH": {
+        "5": 1.007477,
+        "10": 0.683221
+      },
+      "INDUSTRIALS": {
+        "5": 0.076579,
+        "10": 0.052009
+      },
+      "BANKS": {
+        "5": 1.889885,
+        "10": 1.279832
+      },
+      "UTILITIES": {
+        "5": 0.916667,
+        "10": 0.621728
+      },
+      "HEALTH_CARE": {
+        "5": 2.121943,
+        "10": 1.436455
+      },
+      "REAL_ESTATE": {
+        "5": 1.407913,
+        "10": 0.954169
+      },
+      "OTHER_BROAD": {
+        "5": 1.869072,
+        "10": 1.265654
+      }
+    },
+    "DNK": {
+      "CONSUMER_PCE": {
+        "5": 2.471963,
+        "10": 1.672478
+      },
+      "B2B_TECH": {
+        "5": 1.942274,
+        "10": 1.315201
+      },
+      "INDUSTRIALS": {
+        "5": 7.398516,
+        "10": 4.967623
+      },
+      "BANKS": {
+        "5": 4.96774,
+        "10": 3.347991
+      },
+      "UTILITIES": {
+        "5": 0.893441,
+        "10": 0.605997
+      },
+      "HEALTH_CARE": {
+        "5": 1.055781,
+        "10": 0.715923
+      },
+      "REAL_ESTATE": {
+        "5": 4.483388,
+        "10": 3.023834
+      },
+      "OTHER_BROAD": {
+        "5": 3.003291,
+        "10": 2.026307
+      }
+    },
+    "ESP": {
+      "CONSUMER_PCE": {
+        "5": 6.031452,
+        "10": 4.058209
+      },
+      "B2B_TECH": {
+        "5": 6.318877,
+        "10": 4.249724
+      },
+      "INDUSTRIALS": {
+        "5": 2.343461,
+        "10": 1.585858
+      },
+      "BANKS": {
+        "5": 1.669478,
+        "10": 1.130967
+      },
+      "UTILITIES": {
+        "5": 3.429865,
+        "10": 2.317086
+      },
+      "HEALTH_CARE": {
+        "5": 1.31611,
+        "10": 0.892082
+      },
+      "REAL_ESTATE": {
+        "5": 6.558249,
+        "10": 4.409094
+      },
+      "OTHER_BROAD": {
+        "5": 1.988775,
+        "10": 1.344779
+      }
+    },
+    "FIN": {
+      "CONSUMER_PCE": {
+        "5": 0.26133,
+        "10": 0.177432
+      },
+      "B2B_TECH": {
+        "5": 1.930401,
+        "10": 1.307186
+      },
+      "INDUSTRIALS": {
+        "5": 1.18292,
+        "10": 0.801974
+      },
+      "BANKS": {
+        "5": 0.950711,
+        "10": 0.644783
+      },
+      "UTILITIES": {
+        "5": -0.595116,
+        "10": -0.404615
+      },
+      "HEALTH_CARE": {
+        "5": 2.987706,
+        "10": 2.01978
+      },
+      "REAL_ESTATE": {
+        "5": -1.481683,
+        "10": -1.00883
+      },
+      "OTHER_BROAD": {
+        "5": 1.486525,
+        "10": 1.005208
+      }
+    },
+    "FRA": {
+      "CONSUMER_PCE": {
+        "5": 1.158989,
+        "10": 0.785779
+      },
+      "B2B_TECH": {
+        "5": 0.868035,
+        "10": 0.588789
+      },
+      "INDUSTRIALS": {
+        "5": 1.222453,
+        "10": 0.828723
+      },
+      "BANKS": {
+        "5": 0.929902,
+        "10": 0.630691
+      },
+      "UTILITIES": {
+        "5": 0.85033,
+        "10": 0.576796
+      },
+      "HEALTH_CARE": {
+        "5": -0.157976,
+        "10": -0.107331
+      },
+      "REAL_ESTATE": {
+        "5": -0.375194,
+        "10": -0.255001
+      },
+      "OTHER_BROAD": {
+        "5": 0.400367,
+        "10": 0.27144
+      }
+    },
+    "GBR": {
+      "CONSUMER_PCE": {
+        "5": 2.707642,
+        "10": 1.831254
+      },
+      "B2B_TECH": {
+        "5": 4.114483,
+        "10": 2.776618
+      },
+      "INDUSTRIALS": {
+        "5": 1.861659,
+        "10": 1.260774
+      },
+      "BANKS": {
+        "5": 2.690685,
+        "10": 1.819834
+      },
+      "UTILITIES": {
+        "5": 2.780061,
+        "10": 1.880019
+      },
+      "HEALTH_CARE": {
+        "5": 4.267485,
+        "10": 4.332112
+      },
+      "REAL_ESTATE": {
+        "5": 1.083566,
+        "10": 0.734732
+      },
+      "OTHER_BROAD": {
+        "5": 3.234028,
+        "10": 2.772022
+      }
+    },
+    "IRL": {
+      "CONSUMER_PCE": {
+        "5": 3.091835,
+        "10": 2.089833
+      },
+      "B2B_TECH": {
+        "5": 8.287633,
+        "10": 5.5571
+      },
+      "INDUSTRIALS": {
+        "5": 5.045049,
+        "10": 3.399685
+      },
+      "BANKS": {
+        "5": -0.950078,
+        "10": -0.646321
+      },
+      "UTILITIES": {
+        "5": 2.292356,
+        "10": 1.551399
+      },
+      "HEALTH_CARE": {
+        "5": 1.338322,
+        "10": 0.907106
+      },
+      "REAL_ESTATE": {
+        "5": 4.515139,
+        "10": 3.045099
+      },
+      "OTHER_BROAD": {
+        "5": 0.601989,
+        "10": 0.405802
+      }
+    },
+    "ITA": {
+      "CONSUMER_PCE": {
+        "5": 1.778106,
+        "10": 1.204349
+      },
+      "B2B_TECH": {
+        "5": 2.65693,
+        "10": 1.7971
+      },
+      "INDUSTRIALS": {
+        "5": -0.0741,
+        "10": -0.050338
+      },
+      "BANKS": {
+        "5": -0.037723,
+        "10": -0.025625
+      },
+      "UTILITIES": {
+        "5": 1.632527,
+        "10": 1.106
+      },
+      "HEALTH_CARE": {
+        "5": 2.121943,
+        "10": 1.436455
+      },
+      "REAL_ESTATE": {
+        "5": 2.576282,
+        "10": 1.742772
+      },
+      "OTHER_BROAD": {
+        "5": 1.145619,
+        "10": 0.775485
+      }
+    },
+    "NLD": {
+      "CONSUMER_PCE": {
+        "5": 2.879581,
+        "10": 1.947015
+      },
+      "B2B_TECH": {
+        "5": 3.003633,
+        "10": 2.030496
+      },
+      "INDUSTRIALS": {
+        "5": 2.29194,
+        "10": 1.551119
+      },
+      "BANKS": {
+        "5": 5.138807,
+        "10": 3.462363
+      },
+      "UTILITIES": {
+        "5": 2.710483,
+        "10": 1.833168
+      },
+      "HEALTH_CARE": {
+        "5": 1.88313,
+        "10": 1.275271
+      },
+      "REAL_ESTATE": {
+        "5": 4.616804,
+        "10": 3.113172
+      },
+      "OTHER_BROAD": {
+        "5": 3.579518,
+        "10": 2.415142
+      }
+    },
+    "NOR": {
+      "CONSUMER_PCE": {
+        "5": 3.533642,
+        "10": 2.386806
+      },
+      "B2B_TECH": {
+        "5": 3.352473,
+        "10": 2.265077
+      },
+      "INDUSTRIALS": {
+        "5": 3.446639,
+        "10": 2.328357
+      },
+      "BANKS": {
+        "5": 1.492646,
+        "10": 1.011458
+      },
+      "UTILITIES": {
+        "5": 2.367315,
+        "10": 1.60194
+      },
+      "HEALTH_CARE": {
+        "5": 2.593042,
+        "10": 1.754063
+      },
+      "REAL_ESTATE": {
+        "5": 3.023368,
+        "10": 2.043774
+      },
+      "OTHER_BROAD": {
+        "5": 2.110239,
+        "10": 1.428216
+      }
+    },
+    "PRT": {
+      "CONSUMER_PCE": {
+        "5": 3.897318,
+        "10": 2.630957
+      },
+      "B2B_TECH": {
+        "5": 5.043299,
+        "10": 3.398516
+      },
+      "INDUSTRIALS": {
+        "5": 1.751138,
+        "10": 1.186133
+      },
+      "BANKS": {
+        "5": 1.373663,
+        "10": 0.931008
+      },
+      "UTILITIES": {
+        "5": 2.251435,
+        "10": 1.523803
+      },
+      "HEALTH_CARE": {
+        "5": 1.949741,
+        "10": 1.320242
+      },
+      "REAL_ESTATE": {
+        "5": 9.636636,
+        "10": 6.44852
+      },
+      "OTHER_BROAD": {
+        "5": 2.206567,
+        "10": 1.489593
+      }
+    },
+    "SWE": {
+      "CONSUMER_PCE": {
+        "5": 2.295071,
+        "10": 1.55323
+      },
+      "B2B_TECH": {
+        "5": 3.316928,
+        "10": 2.241186
+      },
+      "INDUSTRIALS": {
+        "5": 2.496852,
+        "10": 1.689251
+      },
+      "BANKS": {
+        "5": 0.499704,
+        "10": 0.339149
+      },
+      "UTILITIES": {
+        "5": -0.182836,
+        "10": -0.124226
+      },
+      "HEALTH_CARE": {
+        "5": -0.165171,
+        "10": -0.112221
+      },
+      "REAL_ESTATE": {
+        "5": 1.29151,
+        "10": 0.875442
+      },
+      "OTHER_BROAD": {
+        "5": 0.222133,
+        "10": 0.150631
+      }
+    },
+    "USA": {
+      "CONSUMER_PCE": {
+        "5": 3.594393,
+        "10": 2.42761
+      },
+      "B2B_TECH": {
+        "5": 5.258251,
+        "10": 3.542187
+      },
+      "INDUSTRIALS": {
+        "5": 0.494667,
+        "10": 0.335733
+      },
+      "BANKS": {
+        "5": 3.188851,
+        "10": 2.15508
+      },
+      "UTILITIES": {
+        "5": 3.475471,
+        "10": 2.347728
+      },
+      "HEALTH_CARE": {
+        "5": 4.633833,
+        "10": 3.124572
+      },
+      "REAL_ESTATE": {
+        "5": 3.371448,
+        "10": 2.27783
+      },
+      "OTHER_BROAD": {
+        "5": 3.809461,
+        "10": 2.571515
+      }
+    }
+  }
+}

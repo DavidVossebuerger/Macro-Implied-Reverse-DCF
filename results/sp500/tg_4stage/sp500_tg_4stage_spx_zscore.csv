@@ -1,0 +1,5 @@
+﻿file,horizon_y,date,wavg_pct,delta_pp,sd_neg_pp,sd_pos_pp,z,zone,pct_rank,n_obs,mean_pp
+sp500_hybrid_index_history.csv,5,2026-12-18,32.590891,-2.388650,1.032107,2.092865,-2.314343,Stress,8.000000,50,2.723555
+sp500_hybrid_index_history.csv,10,2026-12-18,17.558063,-1.207423,0.451905,1.031599,-2.671854,Stress,6.000000,50,1.369534
+sp500_hybrid_index_history_4stage.csv,5,2026-12-18,23.178958,-2.281665,0.907367,1.136218,-2.514601,Stress,4.000000,50,1.696892
+sp500_hybrid_index_history_4stage.csv,10,2026-12-18,14.402789,-1.285582,0.511566,0.679170,-2.513031,Stress,4.000000,50,1.034269

@@ -1,0 +1,52 @@
+{
+ "generated_at": "2026-12-19 17:57:33",
+ "n_companies": 1213,
+ "weight_sum_pct": 99.99999999999993,
+ "business_mix_sources": {
+  "tradingview_business": 1189,
+  "legacy_weights": 24
+ },
+ "business_mix_source_weight_pct": {
+  "tradingview_business": 98.92262733016005,
+  "legacy_weights": 1.077372669839892
+ },
+ "fallback_reasons": {
+  "business_share_coverage_below_50pct": 23,
+  "missing_tv_symbol": 1
+ },
+ "fallback_companies": 24,
+ "fallback_weight_pct": 1.077372669839892,
+ "dominant_model_companies": {
+  "FINANCIALS_RE_UTIL_HC": 442,
+  "INDUSTRIALS_GFCF": 363,
+  "CONSUMER_PCE": 260,
+  "B2B_TECH_IP": 148
+ },
+ "weighted_metrics": {
+  "business_share_covered": 0.9884950434553251,
+  "business_ai_share": 0.9899554485283362,
+  "business_generic_share": 0.03069695257632038,
+  "business_weighted_confidence": 0.9169022706718202
+ },
+ "weight_row_sum_min": 0.9999999999999999,
+ "weight_row_sum_max": 1.0000000000000002,
+ "n_business_rows_latest": 4942,
+ "n_segments_used": 4622,
+ "n_unique_labels_used": 3309,
+ "segment_method_counts_used": {
+  "api": 4159,
+  "gics_rule_generic": 463
+ },
+ "segment_share_ai": 0.9866588320662959,
+ "classification": {
+  "n_tasks": 3511,
+  "n_cache_hits": 3511,
+  "n_api_calls": 0,
+  "n_api_failures": 0,
+  "api_cost_usd": 0.05332971,
+  "api_errors_sample": [],
+  "api_failed_pairs": 0
+ },
+ "prompt_version": "msci-tv-business-segment-v1",
+ "model": "microsoft/microsoft-decision-1.1"
+}

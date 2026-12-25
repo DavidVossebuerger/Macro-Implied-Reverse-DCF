@@ -1,0 +1,11 @@
+pandas>=2.2
+numpy>=2.0
+scipy>=1.13
+matplotlib>=3.9
+openpyxl>=3.1
+xlrd>=2.0.1
+requests>=2.31
+yfinance>=1.4.1
+websockets>=13
+streamlit>=1.40
+plotly>=5.24

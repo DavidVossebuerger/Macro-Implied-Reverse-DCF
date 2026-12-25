@@ -1,0 +1,3 @@
+﻿scope,n,weight_pct,w_USA_weighted,macro_rev_5y_pct,macro_rev_10y_pct,macro_fcf_5y_pct,macro_fcf_10y_pct,implied_5y_pct,implied_10y_pct,delta_5y_pp,delta_10y_pp
+S&P 500 – feste 60/40-Brücke,503,100.0,0.6,6.296,4.323,8.296,6.323,32.599,17.563,24.303,11.24
+S&P 500 – unternehmensspezifische Geo-Gewichte,503,100.0,0.581,6.226,4.27,8.226,6.27,32.599,17.563,24.373,11.292

@@ -1,0 +1,175 @@
+{
+  "stand": "2026-12-20",
+  "method": {
+    "main_method": "scaled",
+    "delta_fcf_scaled": "Reverse-DCF-Implied_FCF_g - w_b2b_tech * Forward_CapEx_g (Prozentpunkte; Hauptmethode)",
+    "delta_fcf_raw": "Reverse-DCF-Implied_FCF_g - Forward_CapEx_g (Prozentpunkte; nur Diagnose)",
+    "fcf_g": "Bestehende Reverse-DCF-Implieds (implied_5y, implied_10y), unveraendert; nicht neu geschaetzt.",
+    "forecast_context": "Bestehende Forward-Umsatzprognose als FCF-Proxy bei konstanten Financials; nur Nebenvergleich, nicht Haupt-Delta.",
+    "capex_forecast": "3J-Log-Trend des saisonbereinigten MSCI-CapEx-Index, Decay 0.95 pro Quartal, Saisonfaktoren je Zielquartal, 40 Quartale; 5J/10J-CAGR aus 2026Q2 bis 2031Q2/2036Q2.",
+    "capex_not_in_reverse_dcf": true
+  },
+  "latest_complete_quarter": "2026Q2",
+  "world_forward_capex_5y_cagr_pct": 8.337077290461803,
+  "world_forward_capex_10y_cagr_pct": 5.589834848390152,
+  "world_next4q_avg_yoy_pct": 22.621989829411408,
+  "world_year2_avg_yoy_pct": 10.740891947943066,
+  "universes": {
+    "S&P 500": {
+      "all": {
+        "world": {
+          "n_companies": 503,
+          "weight_share_of_universe_pct": 100.0,
+          "weighted_w_b2b_tech_pct": 27.964847728282784,
+          "fcf_g_5y_pct": 32.405013170573035,
+          "fcf_g_10y_pct": 17.459810046939396,
+          "fwd_capex_5y_pct": 8.337077290461803,
+          "fwd_capex_10y_pct": 5.589834848390152,
+          "delta_fcf_5y_raw_pp": 24.067935880111236,
+          "delta_fcf_10y_raw_pp": 11.869975198549241,
+          "delta_fcf_5y_scaled_pp": 30.07356220130615,
+          "delta_fcf_10y_scaled_pp": 15.896621243324603,
+          "median_delta_fcf_5y_raw_pp": 3.802024069441977,
+          "fcf_forecast_5y_pct": 9.456527601501065,
+          "fcf_forecast_10y_pct": 9.456527601501065,
+          "delta_forecast_vs_capex_5y_raw_pp": 1.1194503110392615,
+          "delta_forecast_vs_capex_10y_raw_pp": 3.8666927531109136
+        },
+        "regional": {
+          "n_companies": 503,
+          "weight_share_of_universe_pct": 100.0,
+          "weighted_w_b2b_tech_pct": 27.964847728282784,
+          "fcf_g_5y_pct": 32.405013170573035,
+          "fcf_g_10y_pct": 17.459810046939396,
+          "fwd_capex_5y_pct": 14.257566560533753,
+          "fwd_capex_10y_pct": 9.474908133209105,
+          "delta_fcf_5y_raw_pp": 18.14744661003929,
+          "delta_fcf_10y_raw_pp": 7.984901913730289,
+          "delta_fcf_5y_scaled_pp": 28.412438187907117,
+          "delta_fcf_10y_scaled_pp": 14.80654186979054,
+          "median_delta_fcf_5y_raw_pp": -1.870928786463864,
+          "fcf_forecast_5y_pct": 9.456527601501065,
+          "fcf_forecast_10y_pct": 9.456527601501065,
+          "delta_forecast_vs_capex_5y_raw_pp": -4.801038959032686,
+          "delta_forecast_vs_capex_10y_raw_pp": -0.018380531708040736
+        }
+      },
+      "b2b_tech": {
+        "world": {
+          "n_companies": 76,
+          "weight_share_of_universe_pct": 27.44202405466431,
+          "weighted_w_b2b_tech_pct": 90.05550488751199,
+          "fcf_g_5y_pct": 45.635002295624716,
+          "fcf_g_10y_pct": 24.547746740406645,
+          "fwd_capex_5y_pct": 8.337077290461801,
+          "fwd_capex_10y_pct": 5.589834848390151,
+          "delta_fcf_5y_raw_pp": 37.29792500516292,
+          "delta_fcf_10y_raw_pp": 18.957911892016497,
+          "delta_fcf_5y_scaled_pp": 38.12700524883722,
+          "delta_fcf_10y_scaled_pp": 19.513792745310802,
+          "median_delta_fcf_5y_raw_pp": 23.383097136551612,
+          "fcf_forecast_5y_pct": 10.981183808388026,
+          "fcf_forecast_10y_pct": 10.981183808388026,
+          "delta_forecast_vs_capex_5y_raw_pp": 2.644106517926226,
+          "delta_forecast_vs_capex_10y_raw_pp": 5.391348959997877
+        },
+        "regional": {
+          "n_companies": 76,
+          "weight_share_of_universe_pct": 27.44202405466431,
+          "weighted_w_b2b_tech_pct": 90.05550488751199,
+          "fcf_g_5y_pct": 45.635002295624716,
+          "fcf_g_10y_pct": 24.547746740406645,
+          "fwd_capex_5y_pct": 14.275428811015058,
+          "fwd_capex_10y_pct": 9.486741674658964,
+          "delta_fcf_5y_raw_pp": 31.359573484609665,
+          "delta_fcf_10y_raw_pp": 15.06100506574769,
+          "delta_fcf_5y_scaled_pp": 32.78207465159814,
+          "delta_fcf_10y_scaled_pp": 16.00633469348616,
+          "median_delta_fcf_5y_raw_pp": 17.40436832257043,
+          "fcf_forecast_5y_pct": 10.981183808388026,
+          "fcf_forecast_10y_pct": 10.981183808388026,
+          "delta_forecast_vs_capex_5y_raw_pp": -3.29424500262703,
+          "delta_forecast_vs_capex_10y_raw_pp": 1.4944421337290652
+        }
+      }
+    },
+    "MSCI World": {
+      "all": {
+        "world": {
+          "n_companies": 1212,
+          "weight_share_of_universe_pct": 100.0,
+          "weighted_w_b2b_tech_pct": 23.586468265453586,
+          "fcf_g_5y_pct": 28.021297422195353,
+          "fcf_g_10y_pct": 14.97044369999444,
+          "fwd_capex_5y_pct": 8.337077290461805,
+          "fwd_capex_10y_pct": 5.5898348483901525,
+          "delta_fcf_5y_raw_pp": 19.684220131733554,
+          "delta_fcf_10y_raw_pp": 9.380608851604292,
+          "delta_fcf_5y_scaled_pp": 26.055626753877434,
+          "delta_fcf_10y_scaled_pp": 13.652502889394945,
+          "median_delta_fcf_5y_raw_pp": 1.8951236791258967,
+          "fcf_forecast_5y_pct": 7.5981237807671915,
+          "fcf_forecast_10y_pct": 7.046462407639621,
+          "delta_forecast_vs_capex_5y_raw_pp": -0.7389535096946113,
+          "delta_forecast_vs_capex_10y_raw_pp": 1.4566275592494682
+        },
+        "regional": {
+          "n_companies": 1212,
+          "weight_share_of_universe_pct": 100.0,
+          "weighted_w_b2b_tech_pct": 23.586468265453586,
+          "fcf_g_5y_pct": 28.021297422195353,
+          "fcf_g_10y_pct": 14.97044369999444,
+          "fwd_capex_5y_pct": 10.705272992481321,
+          "fwd_capex_10y_pct": 7.114841857827526,
+          "delta_fcf_5y_raw_pp": 17.304892098101952,
+          "delta_fcf_10y_raw_pp": 7.848175900389082,
+          "delta_fcf_5y_scaled_pp": 25.059263845524352,
+          "delta_fcf_10y_scaled_pp": 13.002055272069725,
+          "median_delta_fcf_5y_raw_pp": 4.7976150754359015,
+          "fcf_forecast_5y_pct": 7.5981237807671915,
+          "fcf_forecast_10y_pct": 7.046462407639621,
+          "delta_forecast_vs_capex_5y_raw_pp": -3.107149211714128,
+          "delta_forecast_vs_capex_10y_raw_pp": -0.06837945018790677
+        }
+      },
+      "b2b_tech": {
+        "world": {
+          "n_companies": 139,
+          "weight_share_of_universe_pct": 23.66369665592441,
+          "weighted_w_b2b_tech_pct": 87.98418141038175,
+          "fcf_g_5y_pct": 47.52264246802337,
+          "fcf_g_10y_pct": 24.649305356887655,
+          "fwd_capex_5y_pct": 8.337077290461803,
+          "fwd_capex_10y_pct": 5.589834848390151,
+          "delta_fcf_5y_raw_pp": 39.18556517756157,
+          "delta_fcf_10y_raw_pp": 19.05947050849751,
+          "delta_fcf_5y_scaled_pp": 40.18864413457628,
+          "delta_fcf_10y_scaled_pp": 19.732013836843826,
+          "median_delta_fcf_5y_raw_pp": 19.719148256641578,
+          "fcf_forecast_5y_pct": 9.400063450130112,
+          "fcf_forecast_10y_pct": 8.764829465823318,
+          "delta_forecast_vs_capex_5y_raw_pp": 1.0629861596683086,
+          "delta_forecast_vs_capex_10y_raw_pp": 3.174994617433168
+        },
+        "regional": {
+          "n_companies": 139,
+          "weight_share_of_universe_pct": 23.66369665592441,
+          "weighted_w_b2b_tech_pct": 87.98418141038175,
+          "fcf_g_5y_pct": 47.52264246802337,
+          "fcf_g_10y_pct": 24.649305356887655,
+          "fwd_capex_5y_pct": 12.509051795733122,
+          "fwd_capex_10y_pct": 8.312437345189396,
+          "delta_fcf_5y_raw_pp": 35.01605965139153,
+          "delta_fcf_10y_raw_pp": 16.33850951191293,
+          "delta_fcf_5y_scaled_pp": 36.40283094153936,
+          "delta_fcf_10y_scaled_pp": 17.260169381805103,
+          "median_delta_fcf_5y_raw_pp": 19.40087019401703,
+          "fcf_forecast_5y_pct": 9.400063450130112,
+          "fcf_forecast_10y_pct": 8.764829465823318,
+          "delta_forecast_vs_capex_5y_raw_pp": -3.1089883456030107,
+          "delta_forecast_vs_capex_10y_raw_pp": 0.45239212063392226
+        }
+      }
+    }
+  }
+}

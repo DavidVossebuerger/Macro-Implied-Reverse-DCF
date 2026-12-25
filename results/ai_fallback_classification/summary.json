@@ -1,0 +1,56 @@
+{
+  "model": "microsoft/microsoft-decision-1.1",
+  "prompt_version": "company-macro-v1",
+  "counts": {
+    "sp500_fallback_companies": 52,
+    "russell2000_fallback_companies": 1520,
+    "msci_world_legacy_titles": 24,
+    "tv_generic_label_sector_pairs": 96
+  },
+  "ai_choices": {
+    "sp500": {
+      "FINANCIALS_RE_UTIL_HC": 16,
+      "CONSUMER_PCE": 15,
+      "INDUSTRIALS_GFCF": 12,
+      "B2B_TECH_IP": 9
+    },
+    "russell2000": {
+      "FINANCIALS_RE_UTIL_HC": 835,
+      "INDUSTRIALS_GFCF": 302,
+      "CONSUMER_PCE": 219,
+      "B2B_TECH_IP": 145,
+      "GEOGRAPHIC_OR_GENERIC": 19
+    },
+    "msci_world_legacy": {
+      "CONSUMER_PCE": 10,
+      "INDUSTRIALS_GFCF": 8,
+      "FINANCIALS_RE_UTIL_HC": 5,
+      "B2B_TECH_IP": 1
+    }
+  },
+  "mean_confidence": {
+    "sp500": 0.921,
+    "russell2000": 0.858,
+    "msci_world_legacy": 0.933
+  },
+  "geo_residual_share_pct": {
+    "sp500": 0.11,
+    "russell2000": 3.39,
+    "msci_world_legacy": 0.23
+  },
+  "tv_generic_ai_geo_choice_pct": 100.0,
+  "tv_generic_same_dominant_basket_pct": 100.0,
+  "tv_generic_ai_choices": {
+    "GEOGRAPHIC_OR_GENERIC": 96
+  },
+  "fallback_weight_share_pct": {
+    "sp500": 4.14,
+    "russell2000": 56.26,
+    "msci_world_legacy": 1.08
+  },
+  "api_usage": {
+    "calls": 1692,
+    "cached_entries": 1692,
+    "total_cost_usd": 0.0253
+  }
+}

@@ -1,0 +1,257 @@
+﻿country_iso3,country_name,currency,bucket,horizon_years,growth_pct,growth_raw_pct,is_capped,base_quarter,history_quarters,source_key,source_tier,is_fallback
+AUT,Austria,EUR,CONSUMER_PCE,5,2.4099,2.4099,False,2026Q3,39.0,austria/consumer-spending,country,False
+AUT,Austria,EUR,CONSUMER_PCE,10,1.630647,1.630647,False,2026Q3,39.0,austria/consumer-spending,country,False
+AUT,Austria,EUR,B2B_TECH,5,2.623869,2.623869,False,2026Q3,39.0,austria/gross-fixed-capital-formation,country,False
+AUT,Austria,EUR,B2B_TECH,10,1.77483,1.77483,False,2026Q3,39.0,austria/gross-fixed-capital-formation,country,False
+AUT,Austria,EUR,INDUSTRIALS,5,1.606748,1.606748,False,2026Q3,39.0,austria/industrial-production,country,False
+AUT,Austria,EUR,INDUSTRIALS,10,1.088579,1.088579,False,2026Q3,39.0,austria/industrial-production,country,False
+AUT,Austria,EUR,BANKS,5,2.895218,2.895218,False,2026Q3,39.0,austria/loans-to-private-sector,country,False
+AUT,Austria,EUR,BANKS,10,1.95754,1.95754,False,2026Q3,39.0,austria/loans-to-private-sector,country,False
+AUT,Austria,EUR,UTILITIES,5,1.632527,1.632527,False,2026Q3,39.0,euro-area/cpi-housing-utilities,region_fallback,True
+AUT,Austria,EUR,UTILITIES,10,1.106,1.106,False,2026Q3,39.0,euro-area/cpi-housing-utilities,region_fallback,True
+AUT,Austria,EUR,HEALTH_CARE,5,2.121943,2.121943,False,2026Q3,39.0,euro-area/cpi-health,region_fallback,True
+AUT,Austria,EUR,HEALTH_CARE,10,1.436455,1.436455,False,2026Q3,39.0,euro-area/cpi-health,region_fallback,True
+AUT,Austria,EUR,REAL_ESTATE,5,1.543403,1.543403,False,2026Q2,40.0,austria/housing-index,country,False
+AUT,Austria,EUR,REAL_ESTATE,10,1.045768,1.045768,False,2026Q2,40.0,austria/housing-index,country,False
+AUT,Austria,EUR,OTHER_BROAD,5,2.387724,2.387724,False,"2026Q2, 2026Q3",39.0,synthetic:OTHER_BROAD,country_with_fallback,True
+AUT,Austria,EUR,OTHER_BROAD,10,1.615447,1.615447,False,"2026Q2, 2026Q3",39.0,synthetic:OTHER_BROAD,country_with_fallback,True
+BEL,Belgium,EUR,CONSUMER_PCE,5,2.587151,2.587151,False,2026Q3,39.0,belgium/consumer-spending,country,False
+BEL,Belgium,EUR,CONSUMER_PCE,10,1.750094,1.750094,False,2026Q3,39.0,belgium/consumer-spending,country,False
+BEL,Belgium,EUR,B2B_TECH,5,2.674412,2.674412,False,2026Q3,39.0,belgium/gross-fixed-capital-formation,country,False
+BEL,Belgium,EUR,B2B_TECH,10,1.808874,1.808874,False,2026Q3,39.0,belgium/gross-fixed-capital-formation,country,False
+BEL,Belgium,EUR,INDUSTRIALS,5,1.202593,1.202593,False,2026Q3,39.0,belgium/industrial-production,country,False
+BEL,Belgium,EUR,INDUSTRIALS,10,0.815286,0.815286,False,2026Q3,39.0,belgium/industrial-production,country,False
+BEL,Belgium,EUR,BANKS,5,2.104822,2.104822,False,2026Q3,39.0,belgium/banks-balance-sheet,country_alt,False
+BEL,Belgium,EUR,BANKS,10,1.424904,1.424904,False,2026Q3,39.0,belgium/banks-balance-sheet,country_alt,False
+BEL,Belgium,EUR,UTILITIES,5,2.996758,2.996758,False,2026Q3,39.0,belgium/cpi-housing-utilities,country,False
+BEL,Belgium,EUR,UTILITIES,10,2.025871,2.025871,False,2026Q3,39.0,belgium/cpi-housing-utilities,country,False
+BEL,Belgium,EUR,HEALTH_CARE,5,2.234257,2.234257,False,2026Q3,39.0,belgium/cpi-health,country,False
+BEL,Belgium,EUR,HEALTH_CARE,10,1.512218,1.512218,False,2026Q3,39.0,belgium/cpi-health,country,False
+BEL,Belgium,EUR,REAL_ESTATE,5,1.850179,1.850179,False,2026Q2,40.0,belgium/housing-index,country,False
+BEL,Belgium,EUR,REAL_ESTATE,10,1.253022,1.253022,False,2026Q2,40.0,belgium/housing-index,country,False
+BEL,Belgium,EUR,OTHER_BROAD,5,2.218054,2.218054,False,"2026Q2, 2026Q3",39.0,synthetic:OTHER_BROAD,country_alt,False
+BEL,Belgium,EUR,OTHER_BROAD,10,1.50122,1.50122,False,"2026Q2, 2026Q3",39.0,synthetic:OTHER_BROAD,country_alt,False
+DNK,Denmark,DKK,CONSUMER_PCE,5,2.471963,2.471963,False,2026Q3,39.0,denmark/consumer-spending,country,False
+DNK,Denmark,DKK,CONSUMER_PCE,10,1.672478,1.672478,False,2026Q3,39.0,denmark/consumer-spending,country,False
+DNK,Denmark,DKK,B2B_TECH,5,1.942274,1.942274,False,2026Q3,39.0,denmark/gross-fixed-capital-formation,country,False
+DNK,Denmark,DKK,B2B_TECH,10,1.315201,1.315201,False,2026Q3,39.0,denmark/gross-fixed-capital-formation,country,False
+DNK,Denmark,DKK,INDUSTRIALS,5,7.398516,7.398516,False,2026Q3,39.0,denmark/industrial-production,country,False
+DNK,Denmark,DKK,INDUSTRIALS,10,4.967623,4.967623,False,2026Q3,39.0,denmark/industrial-production,country,False
+DNK,Denmark,DKK,BANKS,5,4.96774,4.96774,False,2026Q3,39.0,denmark/loans-to-private-sector,country,False
+DNK,Denmark,DKK,BANKS,10,3.347991,3.347991,False,2026Q3,39.0,denmark/loans-to-private-sector,country,False
+DNK,Denmark,DKK,UTILITIES,5,0.893441,0.893441,False,2026Q3,39.0,denmark/cpi-housing-utilities,country,False
+DNK,Denmark,DKK,UTILITIES,10,0.605997,0.605997,False,2026Q3,39.0,denmark/cpi-housing-utilities,country,False
+DNK,Denmark,DKK,HEALTH_CARE,5,1.055781,1.055781,False,2026Q3,39.0,denmark/cpi-health,country,False
+DNK,Denmark,DKK,HEALTH_CARE,10,0.715923,0.715923,False,2026Q3,39.0,denmark/cpi-health,country,False
+DNK,Denmark,DKK,REAL_ESTATE,5,4.483388,4.483388,False,2026Q2,40.0,denmark/housing-index,country,False
+DNK,Denmark,DKK,REAL_ESTATE,10,3.023834,3.023834,False,2026Q2,40.0,denmark/housing-index,country,False
+DNK,Denmark,DKK,OTHER_BROAD,5,3.003291,3.003291,False,"2026Q2, 2026Q3",39.0,synthetic:OTHER_BROAD,country,False
+DNK,Denmark,DKK,OTHER_BROAD,10,2.026307,2.026307,False,"2026Q2, 2026Q3",39.0,synthetic:OTHER_BROAD,country,False
+FIN,Finland,EUR,CONSUMER_PCE,5,0.26133,0.26133,False,2026Q3,39.0,finland/consumer-spending,country,False
+FIN,Finland,EUR,CONSUMER_PCE,10,0.177432,0.177432,False,2026Q3,39.0,finland/consumer-spending,country,False
+FIN,Finland,EUR,B2B_TECH,5,1.930401,1.930401,False,2026Q3,39.0,finland/gross-fixed-capital-formation,country,False
+FIN,Finland,EUR,B2B_TECH,10,1.307186,1.307186,False,2026Q3,39.0,finland/gross-fixed-capital-formation,country,False
+FIN,Finland,EUR,INDUSTRIALS,5,1.18292,1.18292,False,2026Q3,39.0,finland/industrial-production,country,False
+FIN,Finland,EUR,INDUSTRIALS,10,0.801974,0.801974,False,2026Q3,39.0,finland/industrial-production,country,False
+FIN,Finland,EUR,BANKS,5,0.950711,0.950711,False,2026Q3,39.0,finland/loans-to-private-sector,country,False
+FIN,Finland,EUR,BANKS,10,0.644783,0.644783,False,2026Q3,39.0,finland/loans-to-private-sector,country,False
+FIN,Finland,EUR,UTILITIES,5,-0.595116,-0.595116,False,2026Q3,39.0,finland/cpi-housing-utilities,country,False
+FIN,Finland,EUR,UTILITIES,10,-0.404615,-0.404615,False,2026Q3,39.0,finland/cpi-housing-utilities,country,False
+FIN,Finland,EUR,HEALTH_CARE,5,2.987706,2.987706,False,2026Q3,39.0,finland/cpi-health,country,False
+FIN,Finland,EUR,HEALTH_CARE,10,2.01978,2.01978,False,2026Q3,39.0,finland/cpi-health,country,False
+FIN,Finland,EUR,REAL_ESTATE,5,-1.481683,-1.481683,False,2026Q2,40.0,finland/housing-index,country,False
+FIN,Finland,EUR,REAL_ESTATE,10,-1.00883,-1.00883,False,2026Q2,40.0,finland/housing-index,country,False
+FIN,Finland,EUR,OTHER_BROAD,5,1.486525,1.486525,False,"2026Q2, 2026Q3",39.0,synthetic:OTHER_BROAD,country,False
+FIN,Finland,EUR,OTHER_BROAD,10,1.005208,1.005208,False,"2026Q2, 2026Q3",39.0,synthetic:OTHER_BROAD,country,False
+FRA,France,EUR,CONSUMER_PCE,5,1.158989,1.158989,False,2026Q3,39.0,france/consumer-spending,country,False
+FRA,France,EUR,CONSUMER_PCE,10,0.785779,0.785779,False,2026Q3,39.0,france/consumer-spending,country,False
+FRA,France,EUR,B2B_TECH,5,0.868035,0.868035,False,2026Q3,39.0,france/gross-fixed-capital-formation,country,False
+FRA,France,EUR,B2B_TECH,10,0.588789,0.588789,False,2026Q3,39.0,france/gross-fixed-capital-formation,country,False
+FRA,France,EUR,INDUSTRIALS,5,1.222453,1.222453,False,2026Q3,39.0,france/industrial-production,country,False
+FRA,France,EUR,INDUSTRIALS,10,0.828723,0.828723,False,2026Q3,39.0,france/industrial-production,country,False
+FRA,France,EUR,BANKS,5,0.929902,0.929902,False,2026Q3,39.0,france/loans-to-private-sector,country,False
+FRA,France,EUR,BANKS,10,0.630691,0.630691,False,2026Q3,39.0,france/loans-to-private-sector,country,False
+FRA,France,EUR,UTILITIES,5,0.85033,0.85033,False,2026Q3,39.0,france/cpi-housing-utilities,country,False
+FRA,France,EUR,UTILITIES,10,0.576796,0.576796,False,2026Q3,39.0,france/cpi-housing-utilities,country,False
+FRA,France,EUR,HEALTH_CARE,5,-0.157976,-0.157976,False,2026Q3,39.0,france/cpi-health,country,False
+FRA,France,EUR,HEALTH_CARE,10,-0.107331,-0.107331,False,2026Q3,39.0,france/cpi-health,country,False
+FRA,France,EUR,REAL_ESTATE,5,-0.375194,-0.375194,False,2026Q2,40.0,france/housing-index,country,False
+FRA,France,EUR,REAL_ESTATE,10,-0.255001,-0.255001,False,2026Q2,40.0,france/housing-index,country,False
+FRA,France,EUR,OTHER_BROAD,5,0.400367,0.400367,False,"2026Q2, 2026Q3",39.0,synthetic:OTHER_BROAD,country,False
+FRA,France,EUR,OTHER_BROAD,10,0.27144,0.27144,False,"2026Q2, 2026Q3",39.0,synthetic:OTHER_BROAD,country,False
+DEU,Germany,EUR,CONSUMER_PCE,5,2.166592,2.166592,False,2026Q3,39.0,germany/consumer-spending,country,False
+DEU,Germany,EUR,CONSUMER_PCE,10,1.466577,1.466577,False,2026Q3,39.0,germany/consumer-spending,country,False
+DEU,Germany,EUR,B2B_TECH,5,1.007477,1.007477,False,2026Q3,39.0,germany/gross-fixed-capital-formation,country,False
+DEU,Germany,EUR,B2B_TECH,10,0.683221,0.683221,False,2026Q3,39.0,germany/gross-fixed-capital-formation,country,False
+DEU,Germany,EUR,INDUSTRIALS,5,0.076579,0.076579,False,2026Q3,39.0,germany/industrial-production,country,False
+DEU,Germany,EUR,INDUSTRIALS,10,0.052009,0.052009,False,2026Q3,39.0,germany/industrial-production,country,False
+DEU,Germany,EUR,BANKS,5,1.889885,1.889885,False,2026Q3,40.0,germany/loans-to-private-sector,country,False
+DEU,Germany,EUR,BANKS,10,1.279832,1.279832,False,2026Q3,40.0,germany/loans-to-private-sector,country,False
+DEU,Germany,EUR,UTILITIES,5,0.916667,0.916667,False,2026Q3,39.0,germany/cpi-housing-utilities,country,False
+DEU,Germany,EUR,UTILITIES,10,0.621728,0.621728,False,2026Q3,39.0,germany/cpi-housing-utilities,country,False
+DEU,Germany,EUR,HEALTH_CARE,5,2.121943,2.121943,False,2026Q3,39.0,euro-area/cpi-health,region_fallback,True
+DEU,Germany,EUR,HEALTH_CARE,10,1.436455,1.436455,False,2026Q3,39.0,euro-area/cpi-health,region_fallback,True
+DEU,Germany,EUR,REAL_ESTATE,5,1.407913,1.407913,False,2026Q3,39.0,germany/housing-index,country,False
+DEU,Germany,EUR,REAL_ESTATE,10,0.954169,0.954169,False,2026Q3,39.0,germany/housing-index,country,False
+DEU,Germany,EUR,OTHER_BROAD,5,1.869072,1.869072,False,2026Q3,39.0,synthetic:OTHER_BROAD,country_with_fallback,True
+DEU,Germany,EUR,OTHER_BROAD,10,1.265654,1.265654,False,2026Q3,39.0,synthetic:OTHER_BROAD,country_with_fallback,True
+IRL,Ireland,EUR,CONSUMER_PCE,5,3.091835,3.091835,False,2026Q3,39.0,ireland/consumer-spending,country,False
+IRL,Ireland,EUR,CONSUMER_PCE,10,2.089833,2.089833,False,2026Q3,39.0,ireland/consumer-spending,country,False
+IRL,Ireland,EUR,B2B_TECH,5,8.287633,8.287633,False,2026Q3,39.0,ireland/gross-fixed-capital-formation,country,False
+IRL,Ireland,EUR,B2B_TECH,10,5.5571,5.5571,False,2026Q3,39.0,ireland/gross-fixed-capital-formation,country,False
+IRL,Ireland,EUR,INDUSTRIALS,5,5.045049,5.045049,False,2026Q3,39.0,ireland/industrial-production,country,False
+IRL,Ireland,EUR,INDUSTRIALS,10,3.399685,3.399685,False,2026Q3,39.0,ireland/industrial-production,country,False
+IRL,Ireland,EUR,BANKS,5,-0.950078,-0.950078,False,2026Q3,39.0,ireland/loans-to-private-sector,country,False
+IRL,Ireland,EUR,BANKS,10,-0.646321,-0.646321,False,2026Q3,39.0,ireland/loans-to-private-sector,country,False
+IRL,Ireland,EUR,UTILITIES,5,2.292356,2.292356,False,2026Q3,39.0,ireland/cpi-housing-utilities,country,False
+IRL,Ireland,EUR,UTILITIES,10,1.551399,1.551399,False,2026Q3,39.0,ireland/cpi-housing-utilities,country,False
+IRL,Ireland,EUR,HEALTH_CARE,5,1.338322,1.338322,False,2026Q3,39.0,ireland/cpi-health,country,False
+IRL,Ireland,EUR,HEALTH_CARE,10,0.907106,0.907106,False,2026Q3,39.0,ireland/cpi-health,country,False
+IRL,Ireland,EUR,REAL_ESTATE,5,4.515139,4.515139,False,2026Q3,39.0,ireland/housing-index,country,False
+IRL,Ireland,EUR,REAL_ESTATE,10,3.045099,3.045099,False,2026Q3,39.0,ireland/housing-index,country,False
+IRL,Ireland,EUR,OTHER_BROAD,5,0.601989,0.601989,False,2026Q3,39.0,synthetic:OTHER_BROAD,country,False
+IRL,Ireland,EUR,OTHER_BROAD,10,0.405802,0.405802,False,2026Q3,39.0,synthetic:OTHER_BROAD,country,False
+ITA,Italy,EUR,CONSUMER_PCE,5,1.778106,1.778106,False,2026Q3,39.0,italy/consumer-spending,country,False
+ITA,Italy,EUR,CONSUMER_PCE,10,1.204349,1.204349,False,2026Q3,39.0,italy/consumer-spending,country,False
+ITA,Italy,EUR,B2B_TECH,5,2.65693,2.65693,False,2026Q3,39.0,italy/gross-fixed-capital-formation,country,False
+ITA,Italy,EUR,B2B_TECH,10,1.7971,1.7971,False,2026Q3,39.0,italy/gross-fixed-capital-formation,country,False
+ITA,Italy,EUR,INDUSTRIALS,5,-0.0741,-0.0741,False,2026Q3,39.0,italy/industrial-production,country,False
+ITA,Italy,EUR,INDUSTRIALS,10,-0.050338,-0.050338,False,2026Q3,39.0,italy/industrial-production,country,False
+ITA,Italy,EUR,BANKS,5,-0.037723,-0.037723,False,2026Q3,40.0,italy/loans-to-private-sector,country,False
+ITA,Italy,EUR,BANKS,10,-0.025625,-0.025625,False,2026Q3,40.0,italy/loans-to-private-sector,country,False
+ITA,Italy,EUR,UTILITIES,5,1.632527,1.632527,False,2026Q3,39.0,euro-area/cpi-housing-utilities,region_fallback,True
+ITA,Italy,EUR,UTILITIES,10,1.106,1.106,False,2026Q3,39.0,euro-area/cpi-housing-utilities,region_fallback,True
+ITA,Italy,EUR,HEALTH_CARE,5,2.121943,2.121943,False,2026Q3,39.0,euro-area/cpi-health,region_fallback,True
+ITA,Italy,EUR,HEALTH_CARE,10,1.436455,1.436455,False,2026Q3,39.0,euro-area/cpi-health,region_fallback,True
+ITA,Italy,EUR,REAL_ESTATE,5,2.576282,2.576282,False,2026Q2,40.0,italy/housing-index,country,False
+ITA,Italy,EUR,REAL_ESTATE,10,1.742772,1.742772,False,2026Q2,40.0,italy/housing-index,country,False
+ITA,Italy,EUR,OTHER_BROAD,5,1.145619,1.145619,False,"2026Q2, 2026Q3",39.0,synthetic:OTHER_BROAD,country_with_fallback,True
+ITA,Italy,EUR,OTHER_BROAD,10,0.775485,0.775485,False,"2026Q2, 2026Q3",39.0,synthetic:OTHER_BROAD,country_with_fallback,True
+NLD,Netherlands,EUR,CONSUMER_PCE,5,2.879581,2.879581,False,2026Q3,39.0,netherlands/consumer-spending,country,False
+NLD,Netherlands,EUR,CONSUMER_PCE,10,1.947015,1.947015,False,2026Q3,39.0,netherlands/consumer-spending,country,False
+NLD,Netherlands,EUR,B2B_TECH,5,3.003633,3.003633,False,2026Q3,39.0,netherlands/gross-fixed-capital-formation,country,False
+NLD,Netherlands,EUR,B2B_TECH,10,2.030496,2.030496,False,2026Q3,39.0,netherlands/gross-fixed-capital-formation,country,False
+NLD,Netherlands,EUR,INDUSTRIALS,5,2.29194,2.29194,False,2026Q3,39.0,netherlands/industrial-production,country,False
+NLD,Netherlands,EUR,INDUSTRIALS,10,1.551119,1.551119,False,2026Q3,39.0,netherlands/industrial-production,country,False
+NLD,Netherlands,EUR,BANKS,5,5.138807,5.138807,False,2026Q3,39.0,netherlands/loans-to-private-sector,country,False
+NLD,Netherlands,EUR,BANKS,10,3.462363,3.462363,False,2026Q3,39.0,netherlands/loans-to-private-sector,country,False
+NLD,Netherlands,EUR,UTILITIES,5,2.710483,2.710483,False,2026Q3,39.0,netherlands/cpi-housing-utilities,country,False
+NLD,Netherlands,EUR,UTILITIES,10,1.833168,1.833168,False,2026Q3,39.0,netherlands/cpi-housing-utilities,country,False
+NLD,Netherlands,EUR,HEALTH_CARE,5,1.88313,1.88313,False,2026Q3,39.0,netherlands/cpi-health,country,False
+NLD,Netherlands,EUR,HEALTH_CARE,10,1.275271,1.275271,False,2026Q3,39.0,netherlands/cpi-health,country,False
+NLD,Netherlands,EUR,REAL_ESTATE,5,4.616804,4.616804,False,2026Q3,39.0,netherlands/housing-index,country,False
+NLD,Netherlands,EUR,REAL_ESTATE,10,3.113172,3.113172,False,2026Q3,39.0,netherlands/housing-index,country,False
+NLD,Netherlands,EUR,OTHER_BROAD,5,3.579518,3.579518,False,2026Q3,39.0,synthetic:OTHER_BROAD,country,False
+NLD,Netherlands,EUR,OTHER_BROAD,10,2.415142,2.415142,False,2026Q3,39.0,synthetic:OTHER_BROAD,country,False
+NOR,Norway,NOK,CONSUMER_PCE,5,3.533642,3.533642,False,2026Q3,39.0,norway/consumer-spending,country,False
+NOR,Norway,NOK,CONSUMER_PCE,10,2.386806,2.386806,False,2026Q3,39.0,norway/consumer-spending,country,False
+NOR,Norway,NOK,B2B_TECH,5,3.352473,3.352473,False,2026Q3,39.0,norway/gross-fixed-capital-formation,country,False
+NOR,Norway,NOK,B2B_TECH,10,2.265077,2.265077,False,2026Q3,39.0,norway/gross-fixed-capital-formation,country,False
+NOR,Norway,NOK,INDUSTRIALS,5,3.446639,3.446639,False,2026Q3,39.0,norway/industrial-production,country,False
+NOR,Norway,NOK,INDUSTRIALS,10,2.328357,2.328357,False,2026Q3,39.0,norway/industrial-production,country,False
+NOR,Norway,NOK,BANKS,5,1.492646,1.492646,False,2026Q3,39.0,norway/loans-to-private-sector,country,False
+NOR,Norway,NOK,BANKS,10,1.011458,1.011458,False,2026Q3,39.0,norway/loans-to-private-sector,country,False
+NOR,Norway,NOK,UTILITIES,5,2.367315,2.367315,False,2026Q3,39.0,norway/cpi-housing-utilities,country,False
+NOR,Norway,NOK,UTILITIES,10,1.60194,1.60194,False,2026Q3,39.0,norway/cpi-housing-utilities,country,False
+NOR,Norway,NOK,HEALTH_CARE,5,2.593042,2.593042,False,2026Q3,39.0,norway/cpi-health,country,False
+NOR,Norway,NOK,HEALTH_CARE,10,1.754063,1.754063,False,2026Q3,39.0,norway/cpi-health,country,False
+NOR,Norway,NOK,REAL_ESTATE,5,3.023368,3.023368,False,2026Q3,39.0,norway/housing-index,country,False
+NOR,Norway,NOK,REAL_ESTATE,10,2.043774,2.043774,False,2026Q3,39.0,norway/housing-index,country,False
+NOR,Norway,NOK,OTHER_BROAD,5,2.110239,2.110239,False,2026Q3,39.0,synthetic:OTHER_BROAD,country,False
+NOR,Norway,NOK,OTHER_BROAD,10,1.428216,1.428216,False,2026Q3,39.0,synthetic:OTHER_BROAD,country,False
+PRT,Portugal,EUR,CONSUMER_PCE,5,3.897318,3.897318,False,2026Q3,39.0,portugal/consumer-spending,country,False
+PRT,Portugal,EUR,CONSUMER_PCE,10,2.630957,2.630957,False,2026Q3,39.0,portugal/consumer-spending,country,False
+PRT,Portugal,EUR,B2B_TECH,5,5.043299,5.043299,False,2026Q3,39.0,portugal/gross-fixed-capital-formation,country,False
+PRT,Portugal,EUR,B2B_TECH,10,3.398516,3.398516,False,2026Q3,39.0,portugal/gross-fixed-capital-formation,country,False
+PRT,Portugal,EUR,INDUSTRIALS,5,1.751138,1.751138,False,2026Q3,39.0,portugal/industrial-production,country,False
+PRT,Portugal,EUR,INDUSTRIALS,10,1.186133,1.186133,False,2026Q3,39.0,portugal/industrial-production,country,False
+PRT,Portugal,EUR,BANKS,5,1.373663,1.373663,False,2026Q3,39.0,portugal/loans-to-private-sector,country,False
+PRT,Portugal,EUR,BANKS,10,0.931008,0.931008,False,2026Q3,39.0,portugal/loans-to-private-sector,country,False
+PRT,Portugal,EUR,UTILITIES,5,2.251435,2.251435,False,2026Q3,39.0,portugal/cpi-housing-utilities,country,False
+PRT,Portugal,EUR,UTILITIES,10,1.523803,1.523803,False,2026Q3,39.0,portugal/cpi-housing-utilities,country,False
+PRT,Portugal,EUR,HEALTH_CARE,5,1.949741,1.949741,False,2026Q3,39.0,portugal/cpi-health,country,False
+PRT,Portugal,EUR,HEALTH_CARE,10,1.320242,1.320242,False,2026Q3,39.0,portugal/cpi-health,country,False
+PRT,Portugal,EUR,REAL_ESTATE,5,9.636636,9.636636,False,2026Q2,40.0,portugal/housing-index,country,False
+PRT,Portugal,EUR,REAL_ESTATE,10,6.44852,6.44852,False,2026Q2,40.0,portugal/housing-index,country,False
+PRT,Portugal,EUR,OTHER_BROAD,5,2.206567,2.206567,False,"2026Q2, 2026Q3",39.0,synthetic:OTHER_BROAD,country,False
+PRT,Portugal,EUR,OTHER_BROAD,10,1.489593,1.489593,False,"2026Q2, 2026Q3",39.0,synthetic:OTHER_BROAD,country,False
+ESP,Spain,EUR,CONSUMER_PCE,5,6.031452,6.031452,False,2026Q2,38.0,spain/consumer-spending,country,False
+ESP,Spain,EUR,CONSUMER_PCE,10,4.058209,4.058209,False,2026Q2,38.0,spain/consumer-spending,country,False
+ESP,Spain,EUR,B2B_TECH,5,6.318877,6.318877,False,2026Q2,38.0,spain/gross-fixed-capital-formation,country,False
+ESP,Spain,EUR,B2B_TECH,10,4.249724,4.249724,False,2026Q2,38.0,spain/gross-fixed-capital-formation,country,False
+ESP,Spain,EUR,INDUSTRIALS,5,2.343461,2.343461,False,2026Q3,39.0,spain/industrial-production,country,False
+ESP,Spain,EUR,INDUSTRIALS,10,1.585858,1.585858,False,2026Q3,39.0,spain/industrial-production,country,False
+ESP,Spain,EUR,BANKS,5,1.669478,1.669478,False,2026Q3,39.0,spain/loans-to-private-sector,country,False
+ESP,Spain,EUR,BANKS,10,1.130967,1.130967,False,2026Q3,39.0,spain/loans-to-private-sector,country,False
+ESP,Spain,EUR,UTILITIES,5,3.429865,3.429865,False,2026Q3,39.0,spain/cpi-housing-utilities,country,False
+ESP,Spain,EUR,UTILITIES,10,2.317086,2.317086,False,2026Q3,39.0,spain/cpi-housing-utilities,country,False
+ESP,Spain,EUR,HEALTH_CARE,5,1.31611,1.31611,False,2026Q3,39.0,spain/cpi-health,country,False
+ESP,Spain,EUR,HEALTH_CARE,10,0.892082,0.892082,False,2026Q3,39.0,spain/cpi-health,country,False
+ESP,Spain,EUR,REAL_ESTATE,5,6.558249,6.558249,False,2026Q2,40.0,spain/housing-index,country,False
+ESP,Spain,EUR,REAL_ESTATE,10,4.409094,4.409094,False,2026Q2,40.0,spain/housing-index,country,False
+ESP,Spain,EUR,OTHER_BROAD,5,1.988775,1.988775,False,"2026Q2, 2026Q3",39.0,synthetic:OTHER_BROAD,country,False
+ESP,Spain,EUR,OTHER_BROAD,10,1.344779,1.344779,False,"2026Q2, 2026Q3",39.0,synthetic:OTHER_BROAD,country,False
+SWE,Sweden,SEK,CONSUMER_PCE,5,2.295071,2.295071,False,2026Q3,39.0,sweden/consumer-spending,country,False
+SWE,Sweden,SEK,CONSUMER_PCE,10,1.55323,1.55323,False,2026Q3,39.0,sweden/consumer-spending,country,False
+SWE,Sweden,SEK,B2B_TECH,5,3.316928,3.316928,False,2026Q3,39.0,sweden/gross-fixed-capital-formation,country,False
+SWE,Sweden,SEK,B2B_TECH,10,2.241186,2.241186,False,2026Q3,39.0,sweden/gross-fixed-capital-formation,country,False
+SWE,Sweden,SEK,INDUSTRIALS,5,2.496852,2.496852,False,2026Q3,39.0,sweden/industrial-production,country,False
+SWE,Sweden,SEK,INDUSTRIALS,10,1.689251,1.689251,False,2026Q3,39.0,sweden/industrial-production,country,False
+SWE,Sweden,SEK,BANKS,5,0.499704,0.499704,False,2026Q3,39.0,sweden/loans-to-private-sector,country,False
+SWE,Sweden,SEK,BANKS,10,0.339149,0.339149,False,2026Q3,39.0,sweden/loans-to-private-sector,country,False
+SWE,Sweden,SEK,UTILITIES,5,-0.182836,-0.182836,False,2026Q3,39.0,sweden/cpi-housing-utilities,country,False
+SWE,Sweden,SEK,UTILITIES,10,-0.124226,-0.124226,False,2026Q3,39.0,sweden/cpi-housing-utilities,country,False
+SWE,Sweden,SEK,HEALTH_CARE,5,-0.165171,-0.165171,False,2026Q3,39.0,sweden/cpi-health,country,False
+SWE,Sweden,SEK,HEALTH_CARE,10,-0.112221,-0.112221,False,2026Q3,39.0,sweden/cpi-health,country,False
+SWE,Sweden,SEK,REAL_ESTATE,5,1.29151,1.29151,False,2026Q3,40.0,sweden/housing-index,country,False
+SWE,Sweden,SEK,REAL_ESTATE,10,0.875442,0.875442,False,2026Q3,40.0,sweden/housing-index,country,False
+SWE,Sweden,SEK,OTHER_BROAD,5,0.222133,0.222133,False,2026Q3,39.0,synthetic:OTHER_BROAD,country,False
+SWE,Sweden,SEK,OTHER_BROAD,10,0.150631,0.150631,False,2026Q3,39.0,synthetic:OTHER_BROAD,country,False
+CHE,Switzerland,CHF,CONSUMER_PCE,5,1.371267,1.371267,False,2026Q3,39.0,switzerland/consumer-spending,country,False
+CHE,Switzerland,CHF,CONSUMER_PCE,10,0.929387,0.929387,False,2026Q3,39.0,switzerland/consumer-spending,country,False
+CHE,Switzerland,CHF,B2B_TECH,5,1.814945,1.814945,False,2026Q3,39.0,switzerland/gross-fixed-capital-formation,country,False
+CHE,Switzerland,CHF,B2B_TECH,10,1.229229,1.229229,False,2026Q3,39.0,switzerland/gross-fixed-capital-formation,country,False
+CHE,Switzerland,CHF,INDUSTRIALS,5,1.627031,1.627031,False,2026Q3,39.0,switzerland/industrial-production,country,False
+CHE,Switzerland,CHF,INDUSTRIALS,10,1.102286,1.102286,False,2026Q3,39.0,switzerland/industrial-production,country,False
+CHE,Switzerland,CHF,BANKS,5,1.359896,1.359896,False,2026Q3,39.0,switzerland/loans-to-private-sector,country,False
+CHE,Switzerland,CHF,BANKS,10,0.921697,0.921697,False,2026Q3,39.0,switzerland/loans-to-private-sector,country,False
+CHE,Switzerland,CHF,UTILITIES,5,0.969467,0.969467,False,2026Q3,39.0,switzerland/cpi-housing-utilities,country,False
+CHE,Switzerland,CHF,UTILITIES,10,0.657484,0.657484,False,2026Q3,39.0,switzerland/cpi-housing-utilities,country,False
+CHE,Switzerland,CHF,HEALTH_CARE,5,-0.174704,-0.174704,False,2026Q3,39.0,switzerland/cpi-health,country,False
+CHE,Switzerland,CHF,HEALTH_CARE,10,-0.118699,-0.118699,False,2026Q3,39.0,switzerland/cpi-health,country,False
+CHE,Switzerland,CHF,REAL_ESTATE,5,1.513207,1.513207,False,2026Q3,40.0,switzerland/housing-index,country,False
+CHE,Switzerland,CHF,REAL_ESTATE,10,1.025358,1.025358,False,2026Q3,40.0,switzerland/housing-index,country,False
+CHE,Switzerland,CHF,OTHER_BROAD,5,0.71539,0.71539,False,2026Q3,39.0,synthetic:OTHER_BROAD,country,False
+CHE,Switzerland,CHF,OTHER_BROAD,10,0.484773,0.484773,False,2026Q3,39.0,synthetic:OTHER_BROAD,country,False
+GBR,United Kingdom,GBP,CONSUMER_PCE,5,2.707642,2.707642,False,2026Q3,39.0,united-kingdom/consumer-spending,country,False
+GBR,United Kingdom,GBP,CONSUMER_PCE,10,1.831254,1.831254,False,2026Q3,39.0,united-kingdom/consumer-spending,country,False
+GBR,United Kingdom,GBP,B2B_TECH,5,4.114483,4.114483,False,2026Q3,39.0,united-kingdom/gross-fixed-capital-formation,country,False
+GBR,United Kingdom,GBP,B2B_TECH,10,2.776618,2.776618,False,2026Q3,39.0,united-kingdom/gross-fixed-capital-formation,country,False
+GBR,United Kingdom,GBP,INDUSTRIALS,5,1.861659,1.861659,False,2026Q3,39.0,united-kingdom/industrial-production,country,False
+GBR,United Kingdom,GBP,INDUSTRIALS,10,1.260774,1.260774,False,2026Q3,39.0,united-kingdom/industrial-production,country,False
+GBR,United Kingdom,GBP,BANKS,5,2.690685,2.690685,False,2026Q3,40.0,united-kingdom/loans-to-private-sector,country,False
+GBR,United Kingdom,GBP,BANKS,10,1.819834,1.819834,False,2026Q3,40.0,united-kingdom/loans-to-private-sector,country,False
+GBR,United Kingdom,GBP,UTILITIES,5,2.780061,2.780061,False,2026Q3,39.0,united-kingdom/cpi-housing-utilities,country,False
+GBR,United Kingdom,GBP,UTILITIES,10,1.880019,1.880019,False,2026Q3,39.0,united-kingdom/cpi-housing-utilities,country,False
+GBR,United Kingdom,GBP,HEALTH_CARE,5,4.267485,4.267485,False,2024,0.0,geo_bridge:GBR:other_local,country_broad_fallback,True
+GBR,United Kingdom,GBP,HEALTH_CARE,10,4.332112,4.332112,False,2024,0.0,geo_bridge:GBR:other_local,country_broad_fallback,True
+GBR,United Kingdom,GBP,REAL_ESTATE,5,1.083566,1.083566,False,2026Q3,39.0,united-kingdom/housing-index,country,False
+GBR,United Kingdom,GBP,REAL_ESTATE,10,0.734732,0.734732,False,2026Q3,39.0,united-kingdom/housing-index,country,False
+GBR,United Kingdom,GBP,OTHER_BROAD,5,3.234028,3.234028,False,"2024, 2026Q3",0.0,synthetic:OTHER_BROAD,country_with_fallback,True
+GBR,United Kingdom,GBP,OTHER_BROAD,10,2.772022,2.772022,False,"2024, 2026Q3",0.0,synthetic:OTHER_BROAD,country_with_fallback,True
+USA,United States,USD,CONSUMER_PCE,5,3.594393,3.594393,False,2026Q3,,US_PROXY:CONSUMER_PCE,us_existing_proxy,False
+USA,United States,USD,CONSUMER_PCE,10,2.42761,2.42761,False,2026Q3,,US_PROXY:CONSUMER_PCE,us_existing_proxy,False
+USA,United States,USD,B2B_TECH,5,5.258251,5.258251,False,2026Q3,,US_PROXY:B2B_TECH,us_existing_proxy,False
+USA,United States,USD,B2B_TECH,10,3.542187,3.542187,False,2026Q3,,US_PROXY:B2B_TECH,us_existing_proxy,False
+USA,United States,USD,INDUSTRIALS,5,0.494667,0.494667,False,2026Q3,,US_PROXY:INDUSTRIALS,us_existing_proxy,False
+USA,United States,USD,INDUSTRIALS,10,0.335733,0.335733,False,2026Q3,,US_PROXY:INDUSTRIALS,us_existing_proxy,False
+USA,United States,USD,BANKS,5,3.188851,3.188851,False,2026Q3,,US_PROXY:BANKS,us_existing_proxy,False
+USA,United States,USD,BANKS,10,2.15508,2.15508,False,2026Q3,,US_PROXY:BANKS,us_existing_proxy,False
+USA,United States,USD,UTILITIES,5,3.475471,3.475471,False,2026Q3,,US_PROXY:UTILITIES,us_existing_proxy,False
+USA,United States,USD,UTILITIES,10,2.347728,2.347728,False,2026Q3,,US_PROXY:UTILITIES,us_existing_proxy,False
+USA,United States,USD,HEALTH_CARE,5,4.633833,4.633833,False,2026Q3,,US_PROXY:HEALTH_CARE,us_existing_proxy,False
+USA,United States,USD,HEALTH_CARE,10,3.124572,3.124572,False,2026Q3,,US_PROXY:HEALTH_CARE,us_existing_proxy,False
+USA,United States,USD,REAL_ESTATE,5,3.371448,3.371448,False,2026Q3,,US_PROXY:REAL_ESTATE,us_existing_proxy,False
+USA,United States,USD,REAL_ESTATE,10,2.27783,2.27783,False,2026Q3,,US_PROXY:REAL_ESTATE,us_existing_proxy,False
+USA,United States,USD,OTHER_BROAD,5,3.809461,3.809461,False,2026Q3,,US_PROXY:OTHER_BROAD,us_existing_proxy,False
+USA,United States,USD,OTHER_BROAD,10,2.571515,2.571515,False,2026Q3,,US_PROXY:OTHER_BROAD,us_existing_proxy,False

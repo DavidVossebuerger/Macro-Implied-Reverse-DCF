@@ -1,0 +1,75 @@
+dataset,group,horizon_y,scheme,zone_order,zone,n,mean_delta_pp,mean_fwd_12m_pct,n_fwd_12m,median_fwd_12m_pct,mean_fwd_3y_cagr_pct,n_fwd_3y,mean_fwd_3m_vol_pct,median_fwd_3m_vol_pct,n_vol
+healthy_zone,DJIA,5,z_asym_oos,0,Stress (< −1σ),35,-6.476,5.32,35,8.05,10.01,27,15.78,14.19,35
+healthy_zone,DJIA,5,z_asym_oos,1,Warnung (−1σ bis 0),32,-1.274,9.02,27,8.01,8.42,24,13.42,11.62,28
+healthy_zone,DJIA,5,z_asym_oos,2,"Gesund (0 bis +1,5σ)",65,1.746,12.4,58,12.87,9.51,50,14.13,11.46,65
+healthy_zone,DJIA,5,z_asym_oos,3,"Heiß (+1,5σ bis +2,3σ)",13,5.117,18.0,13,17.56,9.72,11,12.5,10.34,13
+healthy_zone,DJIA,5,z_asym_oos,4,"Überhitzt (≥ +2,3σ)",24,7.733,10.27,24,10.3,10.93,21,14.72,15.11,24
+healthy_zone,DJIA,5,pct_oos,0,Stress (unter P20),33,-6.656,4.29,33,7.69,10.14,25,16.31,14.41,33
+healthy_zone,DJIA,5,pct_oos,1,Warnung (P20–P50),43,-1.045,10.55,36,9.45,8.36,32,15.84,11.88,39
+healthy_zone,DJIA,5,pct_oos,2,Gesund (P50–P80),58,2.057,12.18,53,12.86,9.72,45,12.38,11.35,58
+healthy_zone,DJIA,5,pct_oos,3,Heiß (P80–P90),12,5.167,17.75,12,17.11,8.87,11,12.92,11.38,12
+healthy_zone,DJIA,5,pct_oos,4,Überhitzt (über P90),23,7.89,10.83,23,11.33,11.41,20,14.49,14.37,23
+healthy_zone,DJIA,5,z_asym_full,0,Stress (< −1σ),34,-7.09,8.14,34,8.2,11.68,26,17.59,15.51,34
+healthy_zone,DJIA,5,z_asym_full,1,Warnung (−1σ bis 0),52,-1.61,7.28,47,7.74,8.95,44,13.38,11.85,48
+healthy_zone,DJIA,5,z_asym_full,2,"Gesund (0 bis +1,5σ)",77,1.696,12.71,70,12.87,9.89,62,13.98,11.73,77
+healthy_zone,DJIA,5,z_asym_full,3,"Heiß (+1,5σ bis +2,3σ)",23,5.387,14.22,23,16.13,9.98,21,13.52,12.37,23
+healthy_zone,DJIA,5,z_asym_full,4,"Überhitzt (≥ +2,3σ)",18,8.468,12.51,18,12.42,11.3,15,15.49,16.35,18
+healthy_zone,DJIA,5,pct_full,0,Stress (unter P20),41,-6.465,6.99,41,8.26,11.22,31,17.51,15.0,41
+healthy_zone,DJIA,5,pct_full,1,Warnung (P20–P50),61,-0.911,8.84,54,7.71,9.26,52,14.82,12.13,57
+healthy_zone,DJIA,5,pct_full,2,Gesund (P50–P80),61,2.073,13.3,56,13.01,9.83,49,12.36,11.32,61
+healthy_zone,DJIA,5,pct_full,3,Heiß (P80–P90),20,5.25,16.18,20,17.16,9.84,18,12.94,10.78,20
+healthy_zone,DJIA,5,pct_full,4,Überhitzt (über P90),21,8.158,10.88,21,12.42,11.21,18,15.76,16.85,21
+healthy_zone,DJIA,10,z_asym_oos,0,Stress (< −1σ),31,-3.26,5.4,31,8.05,10.18,26,15.64,14.19,31
+healthy_zone,DJIA,10,z_asym_oos,1,Warnung (−1σ bis 0),32,-0.686,7.92,27,7.6,8.17,21,14.15,12.34,28
+healthy_zone,DJIA,10,z_asym_oos,2,"Gesund (0 bis +1,5σ)",69,0.865,12.38,62,12.29,9.47,54,14.0,11.47,69
+healthy_zone,DJIA,10,z_asym_oos,3,"Heiß (+1,5σ bis +2,3σ)",15,2.33,18.72,15,17.56,9.45,13,12.58,10.34,15
+healthy_zone,DJIA,10,z_asym_oos,4,"Überhitzt (≥ +2,3σ)",22,3.667,9.07,22,8.59,11.25,19,14.87,15.11,22
+healthy_zone,DJIA,10,pct_oos,0,Stress (unter P20),35,-3.072,4.9,34,7.87,10.29,26,16.23,14.5,34
+healthy_zone,DJIA,10,pct_oos,1,Warnung (P20–P50),46,-0.245,9.43,39,8.01,8.64,35,15.52,11.88,43
+healthy_zone,DJIA,10,pct_oos,2,Gesund (P50–P80),52,1.104,12.84,48,12.87,9.47,41,12.4,11.35,52
+healthy_zone,DJIA,10,pct_oos,3,Heiß (P80–P90),15,2.358,18.73,15,17.56,9.49,13,12.76,10.34,15
+healthy_zone,DJIA,10,pct_oos,4,Überhitzt (über P90),21,3.729,9.42,21,9.26,11.24,18,14.61,14.37,21
+healthy_zone,DJIA,10,z_asym_full,0,Stress (< −1σ),28,-3.785,8.49,28,9.59,11.94,22,17.39,16.39,28
+healthy_zone,DJIA,10,z_asym_full,1,Warnung (−1σ bis 0),52,-0.866,6.83,47,7.6,8.96,42,14.22,12.25,48
+healthy_zone,DJIA,10,z_asym_full,2,"Gesund (0 bis +1,5σ)",82,0.835,12.37,75,12.31,9.82,67,13.9,11.86,82
+healthy_zone,DJIA,10,z_asym_full,3,"Heiß (+1,5σ bis +2,3σ)",22,2.384,15.67,22,17.16,10.08,20,12.93,10.78,22
+healthy_zone,DJIA,10,z_asym_full,4,"Überhitzt (≥ +2,3σ)",20,3.876,11.49,20,12.42,11.25,17,15.67,16.35,20
+healthy_zone,DJIA,10,pct_full,0,Stress (unter P20),41,-3.104,7.56,40,8.91,11.52,31,17.32,14.7,40
+healthy_zone,DJIA,10,pct_full,1,Warnung (P20–P50),61,-0.301,8.34,54,7.71,9.01,51,14.92,12.11,58
+healthy_zone,DJIA,10,pct_full,2,Gesund (P50–P80),61,1.066,13.15,57,12.88,9.72,50,12.45,11.44,61
+healthy_zone,DJIA,10,pct_full,3,Heiß (P80–P90),20,2.382,16.5,20,17.82,10.3,18,12.91,10.78,20
+healthy_zone,DJIA,10,pct_full,4,Überhitzt (über P90),21,3.828,10.88,21,12.42,11.21,18,15.76,16.85,21
+healthy_zone,SPX,5,z_asym_oos,0,Stress (< −1σ),4,-2.259,,0,,,0,13.58,13.58,1
+healthy_zone,SPX,5,z_asym_oos,1,Warnung (−1σ bis 0),2,-0.414,,0,,,0,15.13,15.13,2
+healthy_zone,SPX,5,z_asym_oos,2,"Gesund (0 bis +1,5σ)",3,1.707,,0,,,0,12.23,12.23,2
+healthy_zone,SPX,5,z_asym_oos,3,"Heiß (+1,5σ bis +2,3σ)",1,3.724,,0,,,0,13.46,13.46,1
+healthy_zone,SPX,5,pct_oos,0,Stress (unter P20),8,-0.911,,0,,,0,14.32,13.51,4
+healthy_zone,SPX,5,pct_oos,1,Warnung (P20–P50),1,2.547,,0,,,0,11.03,11.03,1
+healthy_zone,SPX,5,pct_oos,2,Gesund (P50–P80),1,3.724,,0,,,0,13.46,13.46,1
+healthy_zone,SPX,5,z_asym_full,0,Stress (< −1σ),5,-2.36,16.33,1,16.33,,0,21.73,21.73,2
+healthy_zone,SPX,5,z_asym_full,1,Warnung (−1σ bis 0),4,-0.539,29.45,1,29.45,,0,14.07,13.01,4
+healthy_zone,SPX,5,z_asym_full,2,"Gesund (0 bis +1,5σ)",16,1.963,23.03,12,22.08,18.74,5,13.16,12.06,15
+healthy_zone,SPX,5,z_asym_full,3,"Heiß (+1,5σ bis +2,3σ)",10,3.382,14.42,9,14.8,,0,15.21,13.07,10
+healthy_zone,SPX,5,z_asym_full,4,"Überhitzt (≥ +2,3σ)",10,5.923,16.53,10,15.24,19.54,4,12.13,11.38,10
+healthy_zone,SPX,5,pct_full,0,Stress (unter P20),9,-1.55,22.89,2,22.89,,0,16.62,14.01,6
+healthy_zone,SPX,5,pct_full,1,Warnung (P20–P50),13,1.804,22.35,10,22.08,18.83,3,13.73,12.25,12
+healthy_zone,SPX,5,pct_full,2,Gesund (P50–P80),14,3.331,16.22,12,14.84,18.59,2,14.24,12.67,14
+healthy_zone,SPX,5,pct_full,3,Heiß (P80–P90),4,5.163,18.95,4,19.47,20.71,2,12.6,11.82,4
+healthy_zone,SPX,5,pct_full,4,Überhitzt (über P90),5,6.744,15.5,5,16.84,18.37,2,11.27,11.21,5
+healthy_zone,SPX,10,z_asym_oos,0,Stress (< −1σ),4,-1.056,,0,,,0,13.58,13.58,1
+healthy_zone,SPX,10,z_asym_oos,1,Warnung (−1σ bis 0),1,-0.096,,0,,,0,10.28,10.28,1
+healthy_zone,SPX,10,z_asym_oos,2,"Gesund (0 bis +1,5σ)",3,0.524,,0,,,0,16.71,16.71,2
+healthy_zone,SPX,10,z_asym_oos,3,"Heiß (+1,5σ bis +2,3σ)",2,1.613,,0,,,0,12.24,12.24,2
+healthy_zone,SPX,10,pct_oos,0,Stress (unter P20),8,-0.344,,0,,,0,14.32,13.51,4
+healthy_zone,SPX,10,pct_oos,1,Warnung (P20–P50),1,1.327,,0,,,0,11.03,11.03,1
+healthy_zone,SPX,10,pct_oos,2,Gesund (P50–P80),1,1.898,,0,,,0,13.46,13.46,1
+healthy_zone,SPX,10,z_asym_full,0,Stress (< −1σ),6,-1.062,22.89,2,22.89,,0,18.35,13.58,3
+healthy_zone,SPX,10,z_asym_full,1,Warnung (−1σ bis 0),1,-0.096,,0,,,0,10.28,10.28,1
+healthy_zone,SPX,10,z_asym_full,2,"Gesund (0 bis +1,5σ)",15,0.821,21.81,9,20.78,21.04,3,14.14,12.91,14
+healthy_zone,SPX,10,z_asym_full,3,"Heiß (+1,5σ bis +2,3σ)",13,1.626,17.49,12,15.47,15.28,2,14.3,12.66,13
+healthy_zone,SPX,10,z_asym_full,4,"Überhitzt (≥ +2,3σ)",10,2.828,16.53,10,15.24,19.54,4,12.13,11.38,10
+healthy_zone,SPX,10,pct_full,0,Stress (unter P20),9,-0.706,22.89,2,22.89,,0,16.62,14.01,6
+healthy_zone,SPX,10,pct_full,1,Warnung (P20–P50),13,0.938,21.81,9,20.78,21.04,3,13.63,12.25,12
+healthy_zone,SPX,10,pct_full,2,Gesund (P50–P80),14,1.677,17.07,13,14.87,15.28,2,14.32,12.67,14
+healthy_zone,SPX,10,pct_full,3,Heiß (P80–P90),4,2.482,18.24,4,18.06,20.71,2,11.46,11.19,4
+healthy_zone,SPX,10,pct_full,4,Überhitzt (über P90),5,3.202,16.06,5,16.84,18.37,2,12.18,11.21,5

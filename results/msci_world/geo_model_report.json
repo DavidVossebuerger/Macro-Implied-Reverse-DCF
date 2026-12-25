@@ -1,0 +1,86 @@
+{
+ "n_companies": 1213,
+ "weight_total_pct": 99.99999999999993,
+ "geo_exposure_methods": {
+  "tradingview_region_rule_ai": 1211,
+  "home_country_block_fallback": 2
+ },
+ "geo_rule_share_weighted": 0.8726414731155696,
+ "geo_ai_share_weighted": 0.1273200891336128,
+ "geo_fallback_companies": 2,
+ "geo_fallback_weight_pct": 0.0038437750817809195,
+ "business_mix_sources": {
+  "tradingview_business": 1189,
+  "legacy_weights_fallback": 24
+ },
+ "business_mix_methods": {
+  "tv_business_segments": 1189,
+  "legacy_segment_macro": 24
+ },
+ "business_mix_fallback_companies": 24,
+ "business_mix_fallback_weight_pct": 1.077372669839892,
+ "business_mix_weighted_share_covered": 0.9884950434553251,
+ "business_mix_weighted_ai_share": 0.9899554485283362,
+ "business_mix_weighted_generic_share": 0.030696952576320335,
+ "n_solved_5y": 1207,
+ "weight_solved_5y_pct": 99.86301777736405,
+ "n_solved_10y": 1207,
+ "weighted_mean_baseline_forecast_5y": 0.07757766660558751,
+ "weighted_mean_geo_forecast_5y": 0.07600503809787632,
+ "weighted_mean_baseline_forecast_10y": 0.0759368133362685,
+ "weighted_mean_geo_forecast_10y": 0.07049677114846156,
+ "weighted_mean_baseline_delta_5y": 0.20263530761636603,
+ "weighted_mean_geo_delta_5y": 0.20420793612407723,
+ "weighted_mean_baseline_delta_10y": 0.07376762366367591,
+ "weighted_mean_geo_delta_10y": 0.07920766585148287,
+ "sum_geo_contribution_5y_pp": 20.392820755437548,
+ "sum_geo_contribution_10y_pp": 7.909916543030145,
+ "weighted_mean_geo_capex_growth_5y": 0.08166773158866521,
+ "weighted_mean_geo_capex_growth_10y": 0.06262075218868052,
+ "weighted_mean_geo_capex_country_share_5y": 0.5601274675969837,
+ "capex_sample_valid_5y": 1176,
+ "capex_sample_valid_10y": 1128,
+ "capex_model_by_block": {
+  "USA": {
+   "5y": 0.10787830372591081,
+   "10y": 0.0781722638467493
+  },
+  "EUROZONE": {
+   "5y": 0.03900774308421883,
+   "10y": 0.021485633914705725
+  },
+  "JAPAN": {
+   "5y": 0.03503729295407102,
+   "10y": 0.018126735029504158
+  },
+  "UK": {
+   "5y": 0.041580550192020393,
+   "10y": 0.04193217328439583
+  },
+  "CANADA": {
+   "5y": 0.11475819895886193,
+   "10y": 0.05274795377442287
+  },
+  "SWITZERLAND": {
+   "5y": 0.04564564808241616,
+   "10y": 0.03489941424773858
+  },
+  "CHINA_APAC": {
+   "5y": 0.026173036407773704,
+   "10y": 0.04680785184582412
+  },
+  "REST_WORLD": {
+   "5y": 0.05652735728518986,
+   "10y": 0.035454494143521816
+  }
+ },
+ "notes": [
+  "Business-Mix aus TradingView-Business-Segmenten (letztes Geschäftsjahr je Titel), regel-/AI-klassifiziert; bei Abdeckung <50 % oder fehlendem TV-Mapping Fallback auf das bisherige MSCI-Business-Manifest.",
+  "Geo-Blöcke aus TradingView-Regionsegmenten (letztes Geschäftsjahr); unklare Labels per AI-Fallback.",
+  "Block-Makro: bestehende Länderbrücke + IFS/WDI-Zusatzländer (China mit WDI-Realkonsum/-investition als Proxy).",
+  "B2B/IP nutzt mangels Länder-IP-Serie GFCF als Investitionsproxy; Other-Beta = 1,0.",
+  "Alpha_i ist auf die bestehende Baseline-Prognose bei Heimatblock-Exposition kalibriert.",
+  "CapEx-Wachstum: Winsorisierter Mittelwert (5%/95%) der USD-CAGRs aller verfügbaren MSCI-/S&P-Annual-Cashflows; n, Std, SE, 95%-KI ausgewiesen.",
+  "CapEx-Wachstum ist ein neuer Prognose-Input; die bestehenden Reverse-DCF-Gleichungen (konstante FCF-Marge) wurden nicht verändert."
+ ]
+}

@@ -1,0 +1,104 @@
+{
+  "stand": "2026-12-21",
+  "method": {
+    "main_method": "scaled",
+    "growth_company": "g_i = w_consumer_pce*g_PCE + w_b2b_tech*g_B2B + w_industrials_gfcf*g_IND + w_other*g_OTHER(i)",
+    "delta": "Delta_i = Reverse-DCF-Implied_FCF_g_i - g_i (Prozentpunkte)",
+    "mcap_scaling": "Beitrag_i = (SPX-Gewicht weight_norm_pct_i / 100) * Delta_i; Index-Delta = Summe der Beitraege",
+    "coverage": "Gewichte summieren je Titel auf 1 -> volle Abdeckung aller 503 Titel",
+    "proxy_forecast": "3J-Log-Trend der Quartalsreihe (12Q), Decay 0.95 pro Quartal, Saisonfaktoren je Zielquartal, 40 Quartale; Basis 2026Q3.",
+    "other_sector_mapping": {
+      "Financials": "BANKS",
+      "Utilities": "UTILITIES",
+      "Health Care": "HEALTH_CARE",
+      "Real Estate": "REAL_ESTATE"
+    }
+  },
+  "bucket_proxies": {
+    "CONSUMER_PCE": {
+      "label": "BEA PCE total (T20305-Q, Linie 1)",
+      "source": "BEA NIPA T20305-Q, Linie 1",
+      "fwd_5y_cagr_pct": 3.5943930510476036,
+      "fwd_10y_cagr_pct": 2.4276101985546035,
+      "latest_yoy_pct": 6.220394115324912,
+      "trend_3y_log_cagr_pct": 5.658960754780451,
+      "base_quarter": "2026Q3"
+    },
+    "B2B_TECH": {
+      "label": "BEA IP Products (T10505-Q, Linie 37)",
+      "source": "BEA NIPA T10505-Q, Linie 37",
+      "fwd_5y_cagr_pct": 5.258250713094071,
+      "fwd_10y_cagr_pct": 3.542186564690965,
+      "latest_yoy_pct": 10.406228382004223,
+      "trend_3y_log_cagr_pct": 8.316135372500554,
+      "base_quarter": "2026Q3"
+    },
+    "INDUSTRIALS": {
+      "label": "US Industrial Production (Sektor-Proxy)",
+      "source": "TradingEconomics via Macrodata",
+      "fwd_5y_cagr_pct": 0.4946665846314886,
+      "fwd_10y_cagr_pct": 0.3357328136747384,
+      "latest_yoy_pct": 1.2332217134490175,
+      "trend_3y_log_cagr_pct": 0.7721573046471253,
+      "base_quarter": "2026Q3"
+    },
+    "BANKS": {
+      "label": "US Loans and Leases in Bank Credit (Sektor-Proxy)",
+      "source": "TradingEconomics via Macrodata",
+      "fwd_5y_cagr_pct": 3.1888507438299456,
+      "fwd_10y_cagr_pct": 2.155079672293695,
+      "latest_yoy_pct": 7.475543703328036,
+      "trend_3y_log_cagr_pct": 5.014903468518228,
+      "base_quarter": "2026Q3"
+    },
+    "UTILITIES": {
+      "label": "BEA PCE Housing & Utilities (Sektor-Proxy)",
+      "source": "BEA NIPA T20305-Q, Linie 15",
+      "fwd_5y_cagr_pct": 3.4754709901581293,
+      "fwd_10y_cagr_pct": 2.34772830457311,
+      "latest_yoy_pct": 4.7596681860844425,
+      "trend_3y_log_cagr_pct": 5.469949800065277,
+      "base_quarter": "2026Q3"
+    },
+    "HEALTH_CARE": {
+      "label": "BEA PCE Health Care (Sektor-Proxy)",
+      "source": "BEA NIPA T20305-Q, Linie 16",
+      "fwd_5y_cagr_pct": 4.633832644318474,
+      "fwd_10y_cagr_pct": 3.124571777935344,
+      "latest_yoy_pct": 5.83879736221713,
+      "trend_3y_log_cagr_pct": 7.316169438095743,
+      "base_quarter": "2026Q3"
+    },
+    "REAL_ESTATE": {
+      "label": "BEA PCE Housing (T20305-Q, Linie 29)",
+      "source": "BEA NIPA T20305-Q, Linie 29",
+      "fwd_5y_cagr_pct": 3.3714482892682156,
+      "fwd_10y_cagr_pct": 2.2778304069407795,
+      "latest_yoy_pct": 4.231657949416068,
+      "trend_3y_log_cagr_pct": 5.304718910627826,
+      "base_quarter": "2026Q3"
+    },
+    "OTHER_BROAD": {
+      "label": "Other-Broad-Mix (Fin/RE/Util/HC gewichtet)",
+      "source": "Synthetisch aus BANKS, UTILITIES, HEALTH_CARE, REAL_ESTATE",
+      "fwd_5y_cagr_pct": 3.809460541567359,
+      "fwd_10y_cagr_pct": 2.571514801449926,
+      "latest_yoy_pct": null,
+      "trend_3y_log_cagr_pct": null,
+      "base_quarter": "2026Q3"
+    }
+  },
+  "index_result": {
+    "n_companies": 503,
+    "weighted_growth_5y_pct": 3.6851131340366394,
+    "weighted_growth_10y_pct": 2.486220743552762,
+    "weighted_fcf_g_5y_pct": 32.59911569019642,
+    "weighted_fcf_g_10y_pct": 17.562879124823326,
+    "weighted_delta_5y_pp": 28.914002556159787,
+    "weighted_delta_10y_pp": 15.076658381270565,
+    "median_delta_5y_pp": 10.193117281134416,
+    "share_positive_delta_5y_pct": 67.19681908548708,
+    "weight_share_positive_delta_5y_pct": 82.57300600427247
+  },
+  "data_note": "weight_norm_pct ist das SPX-Indexgewicht (Summe 100, Mehrfachaktienklassen bereinigt); market_cap_usd_m ist nur Referenz, da Alphabet (GOOG/GOOGL) dort doppelt zählt."
+}

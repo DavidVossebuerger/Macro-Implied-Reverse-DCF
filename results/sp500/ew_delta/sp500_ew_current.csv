@@ -1,0 +1,3 @@
+﻿index,horizon_y,date,ew_mean_pp,ew_median_pp,ew_std_pp,ew_iqr_pp,benchmark_pct,delta_level_pp,delta_avg_pp,z_asym,z_zone,pct_rank,pct_zone,cw_mean_pp,ew_minus_cw_pp,share_above_bench_pct,n_solved,weight_coverage_pct
+SPX_EW,5,2026-12-18,18.117820,13.304445,30.792416,30.480786,6.295641,11.822179,-1.241923,-3.032668,Stress (< −1σ),2.222222,Stress (unter P20),32.590891,-14.473070,61.431412,503,100.000000
+SPX_EW,10,2026-12-18,10.093063,8.432066,14.888224,16.816796,4.322602,5.770461,-0.609280,-3.158427,Stress (< −1σ),2.222222,Stress (unter P20),17.558063,-7.465001,62.027833,503,100.000000

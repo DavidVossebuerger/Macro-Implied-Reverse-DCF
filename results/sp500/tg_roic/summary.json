@@ -1,0 +1,41 @@
+{
+  "as_of": "2026-12-20",
+  "tg_method": {
+    "macro_anchor": "per reporting currency: 2.0% + 0.35*(trailing 3Y local CPI YoY - 2.0%) + 0.25*(trailing 5Y local annual real GDP growth - 2.0%), clipped [1.5%, 3.25%]; pre-coverage neutral 2% (USD pre-2016-10: BEA nominal PCE YoY - 1.8pp)",
+    "company_adjustment": "clip(0.12*(firm 3Y rev CAGR - sector median) + 0.30*(sector median - universe median), +/-0.6pp); growth clipped [-15%, +30%], fallback 1Y YoY; missing growth -> adj 0",
+    "final_tg": "clip(anchor + adj, 1.0%, 3.75%), capped at min(WACC, Ke) - 1.0pp; floor 0.5%"
+  },
+  "roic_method": {
+    "nopat": "TTM EBIT*(1-tax), tax clipped [5%, 35%], fallback 21%",
+    "invested_capital": "avg last 4 quarters of debt + equity - cash; fallback assets - (current liabilities - short-term debt - current LTD)",
+    "terminal_value": "NOPAT_{H+1}*(1 - TG/ROIC_T)/(WACC - TG); explicit FCFF unchanged",
+    "roic_scenarios": "company ROIC clipped [2%, 50%]; sector median of clipped ROIC for eligible FCFF titles"
+  },
+  "validation": {
+    "baseline_max_abs_g_diff": 3.885780586188048e-16,
+    "roic_identity_max_abs_g_diff": 1.1102230246251565e-15,
+    "roic_status_counts": {
+      "OK": 478,
+      "MISSING_ROWS": 22,
+      "NO_TTM": 3
+    },
+    "n_roic_eligible": 364,
+    "weight_roic_eligible_pct": 81.957906,
+    "overall_median_roic": 0.155824,
+    "sector_median_roic": {
+      "Communication Services": 0.125771,
+      "Consumer Discretionary": 0.290245,
+      "Consumer Staples": 0.168738,
+      "Energy": 0.124668,
+      "Health Care": 0.13335,
+      "Industrials": 0.165661,
+      "Information Technology": 0.228353,
+      "Materials": 0.109451,
+      "Real Estate": 0.067886,
+      "Utilities": 0.063009
+    },
+    "tg_snapshot_min": 0.019381,
+    "tg_snapshot_weighted": 0.02799,
+    "tg_snapshot_max": 0.031381
+  }
+}

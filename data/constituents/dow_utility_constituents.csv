@@ -1,0 +1,16 @@
+symbol,exchange,ticker,name,price,currency,country,market_cap_basic,sector,type,tradingview_url
+NYSE:NEE,NYSE,NEE,"NextEra Energy, Inc.",83.37,USD,United States,174160284537,Utilities,stock,https://www.tradingview.com/symbols/NYSE-NEE/
+NYSE:SO,NYSE,SO,Southern Company (The),93.13,USD,United States,108055059299,Utilities,stock,https://www.tradingview.com/symbols/NYSE-SO/
+NYSE:DUK,NYSE,DUK,Duke Energy Corporation (Holding Company),127.42,USD,United States,98929388610,Utilities,stock,https://www.tradingview.com/symbols/NYSE-DUK/
+NASDAQ:AEP,NASDAQ,AEP,"American Electric Power Company, Inc.",124.73,USD,United States,67962326941.00001,Utilities,stock,https://www.tradingview.com/symbols/NASDAQ-AEP/
+NYSE:D,NYSE,D,"Dominion Energy, Inc.",66.52,USD,United States,58209680798,Utilities,stock,https://www.tradingview.com/symbols/NYSE-D/
+NYSE:SRE,NYSE,SRE,DBA Sempra,78.99,USD,United States,51481579949,Utilities,stock,https://www.tradingview.com/symbols/NYSE-SRE/
+NASDAQ:XEL,NASDAQ,XEL,Xcel Energy Inc.,79.06,USD,United States,50663150588,Utilities,stock,https://www.tradingview.com/symbols/NASDAQ-XEL/
+NYSE:VST,NYSE,VST,Vistra Corp.,149.855,USD,United States,50305080453,Utilities,stock,https://www.tradingview.com/symbols/NYSE-VST/
+NASDAQ:EXC,NASDAQ,EXC,Exelon Corporation,43.72,USD,United States,45142194192,Utilities,stock,https://www.tradingview.com/symbols/NASDAQ-EXC/
+NYSE:ED,NYSE,ED,"Consolidated Edison, Inc.",116.64,USD,United States,42980999671,Utilities,stock,https://www.tradingview.com/symbols/NYSE-ED/
+NYSE:PEG,NYSE,PEG,Public Service Enterprise Group Incorporated,74.735,USD,United States,37029724149,Utilities,stock,https://www.tradingview.com/symbols/NYSE-PEG/
+NYSE:AWK,NYSE,AWK,"American Water Works Company, Inc.",153.08,USD,United States,30510799197,Utilities,stock,https://www.tradingview.com/symbols/NYSE-AWK/
+NYSE:ATO,NYSE,ATO,Atmos Energy Corporation,165.385,USD,United States,28043912903,Utilities,stock,https://www.tradingview.com/symbols/NYSE-ATO/
+NYSE:FE,NYSE,FE,FirstEnergy Corp.,45.29,USD,United States,26107564181,Utilities,stock,https://www.tradingview.com/symbols/NYSE-FE/
+NYSE:EIX,NYSE,EIX,Edison International,64.03,USD,United States,24649469107,Utilities,stock,https://www.tradingview.com/symbols/NYSE-EIX/

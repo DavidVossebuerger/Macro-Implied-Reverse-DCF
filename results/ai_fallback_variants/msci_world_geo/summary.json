@@ -1,0 +1,17 @@
+{
+  "method": "Index-Geändertes Geo-Delta aus vorhandenen Block-/FX-Daten; Business-Gewichte der 24 Legacy-Titel durch KI-Vektoren ersetzt",
+  "validation_max_abs_old_forecast_diff": 2.3592239273284576e-16,
+  "n_solved": 1207,
+  "weight_solved_pct": 99.86301777736405,
+  "baseline_geo_forecast_5y_pct": 7.600503809787627,
+  "variant_geo_forecast_5y_pct": 7.601166082256413,
+  "baseline_geo_delta_5y_pp": 20.420793612407724,
+  "variant_geo_delta_5y_pp": 20.42013133993894,
+  "change_5y_pp": -0.0006622724687821435,
+  "baseline_geo_forecast_10y_pct": 7.049677114846153,
+  "variant_geo_forecast_10y_pct": 7.050005664673028,
+  "baseline_geo_delta_10y_pp": 7.920766585148284,
+  "variant_geo_delta_10y_pp": 7.920438035321414,
+  "change_10y_pp": -0.0003285498268695841,
+  "n_changed_titles": 24
+}

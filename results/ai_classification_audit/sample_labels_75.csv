@@ -1,0 +1,76 @@
+source,row_index,ticker,sector,sub_industry,segment_name,weight_pct,ai_choice,confidence,expected_choice,p_expected,verdict,note,weight_bucket
+sp500,648,EW,Health Care,Health Care Equipment,Transcatheter Aortic Valve Replacement Revenue,72.774806,FINANCIALS_RE_UTIL_HC,0.998106,FINANCIALS_RE_UTIL_HC,0.998485,correct,"Medizintechnik, Health Care",>=25%
+sp500,1611,TDY,Information Technology,Electronic Equipment & Instruments,Engineered Systems Revenue,6.920458,INDUSTRIALS_GFCF,0.899979,INDUSTRIALS_GFCF,0.919983,borderline,"GICS IT, aber Test-/Industrietechnik (Defense/Instrumente)",5-10%
+sp500,517,DOC,Real Estate,Health Care REITs,Senior Housing Revenue,27.384942,FINANCIALS_RE_UTIL_HC,0.947244,FINANCIALS_RE_UTIL_HC,0.957795,correct,Senior Housing REIT,>=25%
+sp500,1509,SJM,Consumer Staples,Packaged Foods & Meats,Cat Food Revenue,8.620292,CONSUMER_PCE,0.999240,CONSUMER_PCE,0.999392,correct,Katzenfutter,5-10%
+sp500,1332,ORLY,Consumer Discretionary,Automotive Retail,DIY Customer Revenue,48.218489,CONSUMER_PCE,0.998960,CONSUMER_PCE,0.999168,correct,DIY-Autoteilehandel,>=25%
+sp500,795,GRMN,Consumer Discretionary,Consumer Electronics,Outdoor Revenue,26.946691,CONSUMER_PCE,0.993761,CONSUMER_PCE,0.995009,correct,Outdoor-Konsumelektronik,>=25%
+sp500,278,CAT,Industrials,Construction Machinery & Heavy Transportation Equipment,Construction Industries Revenue,35.746101,INDUSTRIALS_GFCF,0.996828,INDUSTRIALS_GFCF,0.997462,correct,Baumaschinen,>=25%
+sp500,1516,SKYD,Communication Services,Movies & Entertainment,Direct-to-Consumer Revenue,32.894335,CONSUMER_PCE,0.998647,CONSUMER_PCE,0.998918,correct,Direct-to-Consumer Streaming,>=25%
+sp500,1526,SN,Consumer Discretionary,Household Appliances,Beauty and Home Environment Appliances Revenue,14.914204,CONSUMER_PCE,0.999523,CONSUMER_PCE,0.999618,correct,Haushaltsgeräte,10-25%
+sp500,1142,META,Communication Services,Interactive Media & Services,Europe Advertising Revenue,23.325503,CONSUMER_PCE,0.734523,CONSUMER_PCE,0.787618,correct,"Geo-Label Europa, Werbung bleibt Consumer",10-25%
+sp500,1411,PNW,Utilities,Multi-Utilities,Non-Residential Retail Electric Service Revenue,48.570280,FINANCIALS_RE_UTIL_HC,0.977922,FINANCIALS_RE_UTIL_HC,0.982337,correct,Versorger,>=25%
+sp500,789,GPC,Consumer Discretionary,Distributors,Industrial Revenue,36.589891,INDUSTRIALS_GFCF,0.853582,INDUSTRIALS_GFCF,0.882866,correct,Industriedistribution,>=25%
+sp500,1364,PEP,Consumer Staples,Soft Drinks & Non-alcoholic Beverages,PepsiCo Beverages North America (PBNA) Revenue,30.066876,CONSUMER_PCE,0.996778,CONSUMER_PCE,0.997423,correct,Getränke Nordamerika,>=25%
+sp500,743,GEHC,Health Care,Health Care Equipment,Specialized Ultrasound Revenue,12.412825,FINANCIALS_RE_UTIL_HC,0.695391,FINANCIALS_RE_UTIL_HC,0.756313,correct,Medizintechnik Ultrasound,10-25%
+sp500,1040,LLY,Health Care,Pharmaceuticals,Jardiance Revenue,5.444292,FINANCIALS_RE_UTIL_HC,0.999702,FINANCIALS_RE_UTIL_HC,0.999762,correct,Pharma,5-10%
+sp500,1331,ORCL,Information Technology,Application Software,Services Revenue,7.429827,B2B_TECH_IP,0.774641,B2B_TECH_IP,0.819713,correct,IT-Services Oracle,5-10%
+sp500,208,BG,Consumer Staples,Agricultural Products & Services,Tropical Oils and Specialty Ingredients Revenue,5.320651,CONSUMER_PCE,0.561524,INDUSTRIALS_GFCF,0.345626,borderline,"Speiseöl-/Zutaten-B2B, AI Consumer (0,56)",5-10%
+sp500,1343,PAYX,Industrials,Human Resource & Employment Services,Management Solutions Revenue,74.489162,B2B_TECH_IP,0.809302,B2B_TECH_IP,0.847442,correct,HR-Software/Services B2B,>=25%
+sp500,1205,MS,Financials,Investment Banking & Brokerage,Institutional Securities Revenue,49.068561,FINANCIALS_RE_UTIL_HC,0.998935,FINANCIALS_RE_UTIL_HC,0.999148,correct,Investment Banking,>=25%
+sp500,80,ALL,Financials,Property & Casualty Insurance,Total Protection Services Revenue,5.334360,FINANCIALS_RE_UTIL_HC,0.936023,FINANCIALS_RE_UTIL_HC,0.948818,correct,Versicherung,5-10%
+sp500,1338,P,Information Technology,"Technology Hardware, Storage & Peripherals",Product Revenue,59.477060,GEOGRAPHIC_OR_GENERIC,0.629287,B2B_TECH_IP,0.243940,clear_error,"Everpure/Hardware-Produkt, AI GEO statt B2B Tech",>=25%
+sp500,563,ED,Utilities,Multi-Utilities,O&R Electric Revenue,5.665597,FINANCIALS_RE_UTIL_HC,0.998926,FINANCIALS_RE_UTIL_HC,0.999141,correct,Versorger,5-10%
+sp500,857,HSY,Consumer Staples,Packaged Foods & Meats,North America Salty Snacks Revenue,13.180566,CONSUMER_PCE,0.997319,CONSUMER_PCE,0.997855,correct,Snacks,10-25%
+sp500,1125,MDT,Health Care,Health Care Equipment,Electrophysiology Therapies Revenue,18.792808,FINANCIALS_RE_UTIL_HC,0.996416,FINANCIALS_RE_UTIL_HC,0.997133,correct,Medizintechnik,10-25%
+sp500,241,BRK-B,Financials,Multi-Sector Holdings,Berkshire Hathaway Reinsurance Group Revenue,6.492288,FINANCIALS_RE_UTIL_HC,0.999655,FINANCIALS_RE_UTIL_HC,0.999724,correct,Rückversicherung,5-10%
+russell2000,2312,POR,Utilities,,Commercial Revenue,27.659574,FINANCIALS_RE_UTIL_HC,0.968460,FINANCIALS_RE_UTIL_HC,0.974768,correct,Versorger-Geschäftskunden,>=25%
+russell2000,2888,TRIP,Communication Services,,TheFork Revenue,11.803487,CONSUMER_PCE,0.973132,CONSUMER_PCE,0.978506,correct,Restaurantbuchungsplattform,10-25%
+russell2000,2021,NTCT,Information Technology,,Cybersecurity Revenue,35.866036,B2B_TECH_IP,0.998769,B2B_TECH_IP,0.999015,correct,Cybersecurity,>=25%
+russell2000,2107,OPAL,Energy,,Revenue from Lease Arrangements,8.033827,INDUSTRIALS_GFCF,0.409363,INDUSTRIALS_GFCF,0.527491,borderline,"Lease Arrangements Energie, Konfidenz 0,41",5-10%
+russell2000,200,ARCB,Industrials,,Asset-Light Revenue,35.898427,INDUSTRIALS_GFCF,0.493091,INDUSTRIALS_GFCF,0.594473,correct,Frachtspedition B2B,>=25%
+russell2000,585,CHPT,Industrials,,Networked Charging Systems Revenue,52.882583,INDUSTRIALS_GFCF,0.554936,INDUSTRIALS_GFCF,0.643949,borderline,"EV-Ladehardware, teils B2B/Consumer",>=25%
+russell2000,1905,MXL,Information Technology,,Connectivity Revenue,12.917242,B2B_TECH_IP,0.955567,B2B_TECH_IP,0.964453,correct,Halbleiter Connectivity,10-25%
+russell2000,875,DRVN,Consumer Discretionary,,Company-Operated Store Sales Revenue,62.286352,CONSUMER_PCE,0.968018,CONSUMER_PCE,0.974414,correct,Company-operated Stores,>=25%
+russell2000,1556,JXN,Financials,,Institutional Products Operating Revenue,7.355584,FINANCIALS_RE_UTIL_HC,0.998080,FINANCIALS_RE_UTIL_HC,0.998464,correct,Versicherungsprodukte,5-10%
+russell2000,125,ALRM,Information Technology,,SaaS and License Revenue,68.420844,B2B_TECH_IP,0.957480,B2B_TECH_IP,0.965984,correct,SaaS und Lizenz,>=25%
+russell2000,891,EAT,Consumer Discretionary,,Maggiano's Revenue,7.587044,CONSUMER_PCE,0.999889,CONSUMER_PCE,0.999911,correct,Restaurant,5-10%
+russell2000,1497,IOVA,Health Care,,Proleukin Revenue,16.238459,FINANCIALS_RE_UTIL_HC,0.999138,FINANCIALS_RE_UTIL_HC,0.999311,correct,Pharma,10-25%
+russell2000,1966,NHI,Real Estate,,Bickford Revenue,8.676478,FINANCIALS_RE_UTIL_HC,0.975173,FINANCIALS_RE_UTIL_HC,0.980139,correct,Senioren-Immobilien REIT,5-10%
+russell2000,2141,OSPN,Information Technology,,Maintenance and Support Revenue,8.957194,B2B_TECH_IP,0.723734,B2B_TECH_IP,0.778987,correct,Wartung und Support Software,5-10%
+russell2000,1827,MIR,Information Technology,,Other Medical Revenue,6.696925,FINANCIALS_RE_UTIL_HC,0.821521,B2B_TECH_IP,0.014282,borderline,"Medizintechnik B2B, AI Other/HC",5-10%
+russell2000,1819,MHO,Consumer Discretionary,,Northern Homebuilding Revenue,43.180428,CONSUMER_PCE,0.330261,CONSUMER_PCE,0.464208,correct,Hausbau an Konsumenten,>=25%
+russell2000,2369,PTCT,Health Care,,Emflaza Revenue,7.834901,FINANCIALS_RE_UTIL_HC,0.997347,FINANCIALS_RE_UTIL_HC,0.997878,correct,Pharma,5-10%
+russell2000,233,ASH,Materials,,Life Sciences Revenue,35.297212,FINANCIALS_RE_UTIL_HC,0.696710,INDUSTRIALS_GFCF,0.234884,borderline,"Life-Science-Zutaten B2B, AI Other/HC",>=25%
+russell2000,2743,SSRM,Materials,,Gold Revenue,70.871688,INDUSTRIALS_GFCF,0.939167,INDUSTRIALS_GFCF,0.951333,correct,Goldmine,>=25%
+russell2000,2409,QLYS,Information Technology,,Direct Revenue,46.980215,GEOGRAPHIC_OR_GENERIC,0.440131,B2B_TECH_IP,0.446427,clear_error,"Qualys Direct Revenue, AI GEO statt B2B Tech",>=25%
+russell2000,1903,MXL,Information Technology,,Infrastructure Revenue,48.338299,B2B_TECH_IP,0.926582,B2B_TECH_IP,0.941266,correct,Halbleiter Infrastruktur,>=25%
+russell2000,2535,RUM,Communication Services,,Other Initiatives Revenue,19.513006,GEOGRAPHIC_OR_GENERIC,0.900653,GEOGRAPHIC_OR_GENERIC,0.920522,correct,Other Initiatives = generisches Label,10-25%
+russell2000,1200,GEMI,Financials,,Revenue from Interest Income,6.216707,FINANCIALS_RE_UTIL_HC,0.994637,FINANCIALS_RE_UTIL_HC,0.995710,correct,Zinserträge Finanzwerte,5-10%
+russell2000,1139,FUBO,Communication Services,,Related Party Revenue,72.084747,GEOGRAPHIC_OR_GENERIC,0.933721,CONSUMER_PCE,0.048068,borderline,"Related Party Revenue, Kontext Streaming Consumer",>=25%
+russell2000,3129,WOLF,Information Technology,,Materials Products Revenue,29.167335,B2B_TECH_IP,0.287353,B2B_TECH_IP,0.429883,correct,Halbleiter-/Werkstoffprodukte,>=25%
+msci_world_tv,418,EURONEXT:DSY,Information Technology,,Services,9.536900,CONSUMER_PCE,0.949402,B2B_TECH_IP,0.038560,clear_error,"Dassault Systèmes Services, AI Consumer statt B2B Software",5-10%
+msci_world_tv,4023,TSE:7267,Consumer Discretionary,,Automobile,63.603300,CONSUMER_PCE,0.993872,CONSUMER_PCE,0.995098,correct,Automobil,>=25%
+msci_world_tv,4774,XETR:CON,Consumer Discretionary,,Tires,69.851600,CONSUMER_PCE,0.815059,CONSUMER_PCE,0.852048,borderline,Reifen Ersatzgeschäft Consumer + OEM,>=25%
+msci_world_tv,2018,NYSE:CVNA,Consumer Discretionary,,Wholesale Vehicle,19.939000,CONSUMER_PCE,0.749582,CONSUMER_PCE,0.799666,borderline,"Wholesale Vehicle: Auktion an Händler B2B, Kontext Gebrauchtwagenhandel",10-25%
+msci_world_tv,1349,NASDAQ:FTAI,Industrials,,Aviation Leasing,22.778900,INDUSTRIALS_GFCF,0.938420,INDUSTRIALS_GFCF,0.950736,correct,Aviation Leasing Industrie,10-25%
+msci_world_tv,2909,NYSE:VZ,Communication Services,,Consumer,77.106900,CONSUMER_PCE,0.870659,CONSUMER_PCE,0.896528,correct,Telekom Consumer,>=25%
+msci_world_tv,3824,TSE:5108,Consumer Discretionary,,Tires,93.608400,CONSUMER_PCE,0.815059,CONSUMER_PCE,0.852048,borderline,Reifen Ersatzgeschäft Consumer + OEM,>=25%
+msci_world_tv,207,BME:BBVA,Financials,,Turkey,13.861400,GEOGRAPHIC_OR_GENERIC,0.848181,GEOGRAPHIC_OR_GENERIC,0.878545,correct,Türkei = Geo-Label korrekt erkannt,10-25%
+msci_world_tv,2197,NYSE:FITB,Financials,,Consumer and Small Business Banking,55.382200,FINANCIALS_RE_UTIL_HC,0.996162,FINANCIALS_RE_UTIL_HC,0.996930,correct,Banking Privatkunden,>=25%
+msci_world_tv,4599,TSX:NTR,Materials,,Retail,65.467700,CONSUMER_PCE,0.682628,INDUSTRIALS_GFCF,0.240600,clear_error,"Nutrien Retail = Agrar-Inputs an Landwirte, AI Consumer",>=25%
+msci_world_tv,3031,OMXCOP:COLO_B,Health Care,,Advanced Wound Dressings,9.277500,FINANCIALS_RE_UTIL_HC,0.943542,FINANCIALS_RE_UTIL_HC,0.954833,correct,Medizinprodukte,5-10%
+msci_world_tv,2303,NYSE:IFF,Materials,,Taste,22.782400,CONSUMER_PCE,0.497709,INDUSTRIALS_GFCF,0.396951,borderline,"IFF Taste = B2B-Zutaten, AI Consumer (0,50)",10-25%
+msci_world_tv,507,EURONEXT:JMT,Consumer Staples,,Colombia Retail,8.968900,CONSUMER_PCE,0.994820,CONSUMER_PCE,0.995856,correct,Einzelhandel Kolumbien,5-10%
+msci_world_tv,2991,NYSE:ZBH,Health Care,,"Sports Medicine, Extremities, Trauma, Craniomaxillofacial and Thoracic",26.121300,FINANCIALS_RE_UTIL_HC,0.994353,FINANCIALS_RE_UTIL_HC,0.995482,correct,Medizintechnik,>=25%
+msci_world_tv,1210,NASDAQ:CHKP,Information Technology,,Network Security Gateways,18.573400,B2B_TECH_IP,0.997648,B2B_TECH_IP,0.998118,correct,Network Security,10-25%
+msci_world_tv,2230,NYSE:GLW,Information Technology,,Life Sciences,5.923900,FINANCIALS_RE_UTIL_HC,0.735973,B2B_TECH_IP,0.036851,borderline,"Corning Life Sciences = B2B-Laborware, AI Other/HC",5-10%
+msci_world_tv,4768,XETR:BNR,Industrials,,Life Science,21.044100,INDUSTRIALS_GFCF,0.751057,INDUSTRIALS_GFCF,0.800846,correct,Chemiedistribution B2B,10-25%
+msci_world_tv,2513,NYSE:MTD,Health Care,,Chinese,15.766800,GEOGRAPHIC_OR_GENERIC,0.982987,GEOGRAPHIC_OR_GENERIC,0.986390,correct,Chinese = Geo-Label korrekt erkannt,10-25%
+msci_world_tv,1661,NASDAQ:TSEM,Information Technology,,Semiconductor Solutions,100.000000,B2B_TECH_IP,0.986110,B2B_TECH_IP,0.988888,correct,Halbleiter,>=25%
+msci_world_tv,3176,OMXSTO:EVO,Consumer Discretionary,,Random Number Generated,14.224800,B2B_TECH_IP,0.369539,B2B_TECH_IP,0.495631,borderline,"RNG-Lizenzen an Casinos B2B, Konfidenz 0,37",10-25%
+msci_world_tv,2473,NYSE:MLM,Materials,,Specialties,7.170700,INDUSTRIALS_GFCF,0.985210,INDUSTRIALS_GFCF,0.988168,correct,Baustoffe,5-10%
+msci_world_tv,2529,NYSE:NEM,Materials,,Lihir,8.747600,INDUSTRIALS_GFCF,0.816003,INDUSTRIALS_GFCF,0.852802,correct,Goldmine,5-10%
+msci_world_tv,2339,NYSE:JBL,Information Technology,,Connected Living and Digital Commerce,14.985800,CONSUMER_PCE,0.810520,B2B_TECH_IP,0.110148,clear_error,"Jabil Contract Manufacturing B2B, AI Consumer",10-25%
+msci_world_tv,4920,XETR:SY1,Materials,,"Taste, Nutrition & Health",61.431100,INDUSTRIALS_GFCF,0.471928,INDUSTRIALS_GFCF,0.577543,borderline,"Symrise Aromen B2B, AI Industrial (0,47)",>=25%
+msci_world_tv,3661,TSE:1928,Consumer Discretionary,,Rental Housing and Commercial Buildings,13.294300,FINANCIALS_RE_UTIL_HC,0.989093,FINANCIALS_RE_UTIL_HC,0.991274,correct,Mietwohnungen/Immobilien,10-25%

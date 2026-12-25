@@ -1,0 +1,243 @@
+﻿source,label,industry_group
+S&P GICS sub-industry,Advertising,Media & Entertainment
+S&P GICS sub-industry,Aerospace & Defense,Capital Goods
+S&P GICS sub-industry,Agricultural & Farm Machinery,Capital Goods
+S&P GICS sub-industry,Agricultural Products & Services,"Food, Beverage & Tobacco"
+S&P GICS sub-industry,Air Freight & Logistics,Transportation
+S&P GICS sub-industry,Apparel Retail,Consumer Discretionary Distribution & Retail
+S&P GICS sub-industry,"Apparel, Accessories & Luxury Goods",Consumer Durables & Apparel
+S&P GICS sub-industry,Application Software,Software & Services
+S&P GICS sub-industry,Asset Management & Custody Banks,Financial Services
+S&P GICS sub-industry,Automobile Manufacturers,Automobiles & Components
+S&P GICS sub-industry,Automotive Parts & Equipment,Automobiles & Components
+S&P GICS sub-industry,Automotive Retail,Consumer Discretionary Distribution & Retail
+S&P GICS sub-industry,Biotechnology,"Pharmaceuticals, Biotechnology & Life Sciences"
+S&P GICS sub-industry,Broadcasting,Media & Entertainment
+S&P GICS sub-industry,Broadline Retail,Consumer Discretionary Distribution & Retail
+S&P GICS sub-industry,Building Products,Capital Goods
+S&P GICS sub-industry,Cable & Satellite,Media & Entertainment
+S&P GICS sub-industry,Cargo Ground Transportation,Transportation
+S&P GICS sub-industry,Casinos & Gaming,Consumer Services
+S&P GICS sub-industry,Commercial & Residential Mortgage Finance,Financial Services
+S&P GICS sub-industry,Commodity Chemicals,Materials
+S&P GICS sub-industry,Communications Equipment,Technology Hardware & Equipment
+S&P GICS sub-industry,Computer & Electronics Retail,Consumer Discretionary Distribution & Retail
+S&P GICS sub-industry,Construction & Engineering,Capital Goods
+S&P GICS sub-industry,Construction Machinery & Heavy Transportation Equipment,Capital Goods
+S&P GICS sub-industry,Construction Materials,Materials
+S&P GICS sub-industry,Consumer Electronics,Consumer Durables & Apparel
+S&P GICS sub-industry,Consumer Finance,Financial Services
+S&P GICS sub-industry,Consumer Staples Merchandise Retail,Consumer Staples Distribution & Retail
+S&P GICS sub-industry,Copper,Materials
+S&P GICS sub-industry,Data Center REITs,Equity Real Estate Investment Trusts (REITs)
+S&P GICS sub-industry,Data Processing & Outsourced Services,Commercial & Professional Services
+S&P GICS sub-industry,Distillers & Vintners,"Food, Beverage & Tobacco"
+S&P GICS sub-industry,Distributors,Consumer Discretionary Distribution & Retail
+S&P GICS sub-industry,Diversified Banks,Banks
+S&P GICS sub-industry,Diversified Support Services,Commercial & Professional Services
+S&P GICS sub-industry,Electric Utilities,Utilities
+S&P GICS sub-industry,Electrical Components & Equipment,Capital Goods
+S&P GICS sub-industry,Electronic Components,Technology Hardware & Equipment
+S&P GICS sub-industry,Electronic Equipment & Instruments,Technology Hardware & Equipment
+S&P GICS sub-industry,Electronic Manufacturing Services,Technology Hardware & Equipment
+S&P GICS sub-industry,Environmental & Facilities Services,Commercial & Professional Services
+S&P GICS sub-industry,Fertilizers & Agricultural Chemicals,Materials
+S&P GICS sub-industry,Financial Exchanges & Data,Financial Services
+S&P GICS sub-industry,Food Distributors,Consumer Staples Distribution & Retail
+S&P GICS sub-industry,Food Retail,Consumer Staples Distribution & Retail
+S&P GICS sub-industry,Footwear,Consumer Durables & Apparel
+S&P GICS sub-industry,Gas Utilities,Utilities
+S&P GICS sub-industry,Gold,Materials
+S&P GICS sub-industry,Health Care Distributors,Health Care Equipment & Services
+S&P GICS sub-industry,Health Care Equipment,Health Care Equipment & Services
+S&P GICS sub-industry,Health Care Facilities,Health Care Equipment & Services
+S&P GICS sub-industry,Health Care REITs,Equity Real Estate Investment Trusts (REITs)
+S&P GICS sub-industry,Health Care Services,Health Care Equipment & Services
+S&P GICS sub-industry,Health Care Supplies,Health Care Equipment & Services
+S&P GICS sub-industry,Health Care Technology,Health Care Equipment & Services
+S&P GICS sub-industry,Heavy Electrical Equipment,Capital Goods
+S&P GICS sub-industry,Home Improvement Retail,Consumer Discretionary Distribution & Retail
+S&P GICS sub-industry,Homebuilding,Consumer Durables & Apparel
+S&P GICS sub-industry,Homefurnishing Retail,Consumer Discretionary Distribution & Retail
+S&P GICS sub-industry,Hotel & Resort REITs,Equity Real Estate Investment Trusts (REITs)
+S&P GICS sub-industry,"Hotels, Resorts & Cruise Lines",Consumer Services
+S&P GICS sub-industry,Household Appliances,Consumer Durables & Apparel
+S&P GICS sub-industry,Household Products,Household & Personal Products
+S&P GICS sub-industry,Human Resource & Employment Services,Commercial & Professional Services
+S&P GICS sub-industry,IT Consulting & Other Services,Software & Services
+S&P GICS sub-industry,Independent Power Producers & Energy Traders,Utilities
+S&P GICS sub-industry,Industrial Conglomerates,Capital Goods
+S&P GICS sub-industry,Industrial Gases,Materials
+S&P GICS sub-industry,Industrial Machinery & Supplies & Components,Capital Goods
+S&P GICS sub-industry,Industrial REITs,Equity Real Estate Investment Trusts (REITs)
+S&P GICS sub-industry,Insurance Brokers,Insurance
+S&P GICS sub-industry,Integrated Oil & Gas,Energy
+S&P GICS sub-industry,Integrated Telecommunication Services,Telecommunication Services
+S&P GICS sub-industry,Interactive Home Entertainment,Media & Entertainment
+S&P GICS sub-industry,Interactive Media & Services,Media & Entertainment
+S&P GICS sub-industry,Internet Services & Infrastructure,Software & Services
+S&P GICS sub-industry,Investment Banking & Brokerage,Financial Services
+S&P GICS sub-industry,Leisure Products,Consumer Durables & Apparel
+S&P GICS sub-industry,Life & Health Insurance,Insurance
+S&P GICS sub-industry,Life Sciences Tools & Services,"Pharmaceuticals, Biotechnology & Life Sciences"
+S&P GICS sub-industry,Managed Health Care,Health Care Equipment & Services
+S&P GICS sub-industry,"Metal, Glass & Plastic Containers",Materials
+S&P GICS sub-industry,Movies & Entertainment,Media & Entertainment
+S&P GICS sub-industry,Multi-Family Residential REITs,Equity Real Estate Investment Trusts (REITs)
+S&P GICS sub-industry,Multi-Sector Holdings,Financial Services
+S&P GICS sub-industry,Multi-Utilities,Utilities
+S&P GICS sub-industry,Multi-line Insurance,Insurance
+S&P GICS sub-industry,Office REITs,Equity Real Estate Investment Trusts (REITs)
+S&P GICS sub-industry,Oil & Gas Equipment & Services,Energy
+S&P GICS sub-industry,Oil & Gas Exploration & Production,Energy
+S&P GICS sub-industry,Oil & Gas Refining & Marketing,Energy
+S&P GICS sub-industry,Oil & Gas Storage & Transportation,Energy
+S&P GICS sub-industry,Other Specialized REITs,Equity Real Estate Investment Trusts (REITs)
+S&P GICS sub-industry,Other Specialty Retail,Consumer Discretionary Distribution & Retail
+S&P GICS sub-industry,Packaged Foods & Meats,"Food, Beverage & Tobacco"
+S&P GICS sub-industry,Paper & Plastic Packaging Products & Materials,Materials
+S&P GICS sub-industry,Passenger Airlines,Transportation
+S&P GICS sub-industry,Passenger Ground Transportation,Transportation
+S&P GICS sub-industry,Personal Care Products,Household & Personal Products
+S&P GICS sub-industry,Pharmaceuticals,"Pharmaceuticals, Biotechnology & Life Sciences"
+S&P GICS sub-industry,Property & Casualty Insurance,Insurance
+S&P GICS sub-industry,Publishing,Media & Entertainment
+S&P GICS sub-industry,Rail Transportation,Transportation
+S&P GICS sub-industry,Real Estate Services,Real Estate Management & Development
+S&P GICS sub-industry,Regional Banks,Banks
+S&P GICS sub-industry,Reinsurance,Insurance
+S&P GICS sub-industry,Research & Consulting Services,Commercial & Professional Services
+S&P GICS sub-industry,Restaurants,Consumer Services
+S&P GICS sub-industry,Retail REITs,Equity Real Estate Investment Trusts (REITs)
+S&P GICS sub-industry,Self-Storage REITs,Equity Real Estate Investment Trusts (REITs)
+S&P GICS sub-industry,Semiconductor Materials & Equipment,Semiconductors & Semiconductor Equipment
+S&P GICS sub-industry,Semiconductors,Semiconductors & Semiconductor Equipment
+S&P GICS sub-industry,Single-Family Residential REITs,Equity Real Estate Investment Trusts (REITs)
+S&P GICS sub-industry,Soft Drinks & Non-alcoholic Beverages,"Food, Beverage & Tobacco"
+S&P GICS sub-industry,Specialized Consumer Services,Consumer Services
+S&P GICS sub-industry,Specialty Chemicals,Materials
+S&P GICS sub-industry,Steel,Materials
+S&P GICS sub-industry,Systems Software,Software & Services
+S&P GICS sub-industry,Technology Distributors,Technology Hardware & Equipment
+S&P GICS sub-industry,"Technology Hardware, Storage & Peripherals",Technology Hardware & Equipment
+S&P GICS sub-industry,Telecom Tower REITs,Equity Real Estate Investment Trusts (REITs)
+S&P GICS sub-industry,Timber REITs,Equity Real Estate Investment Trusts (REITs)
+S&P GICS sub-industry,Tobacco,"Food, Beverage & Tobacco"
+S&P GICS sub-industry,Trading Companies & Distributors,Capital Goods
+S&P GICS sub-industry,Transaction & Payment Processing Services,Financial Services
+S&P GICS sub-industry,Water Utilities,Utilities
+S&P GICS sub-industry,Wireless Telecommunication Services,Telecommunication Services
+FMP profile industry,Advertising Agencies,Media & Entertainment
+FMP profile industry,Aerospace & Defense,Capital Goods
+FMP profile industry,Agricultural - Machinery,Capital Goods
+FMP profile industry,Agricultural Farm Products,"Food, Beverage & Tobacco"
+FMP profile industry,Agricultural Inputs,Materials
+FMP profile industry,"Airlines, Airports & Air Services",Transportation
+FMP profile industry,Aluminum,Materials
+FMP profile industry,Apparel - Footwear & Accessories,Consumer Durables & Apparel
+FMP profile industry,Apparel - Manufacturers,Consumer Durables & Apparel
+FMP profile industry,Apparel - Retail,Consumer Discretionary Distribution & Retail
+FMP profile industry,Asset Management,Financial Services
+FMP profile industry,Auto - Dealerships,Consumer Discretionary Distribution & Retail
+FMP profile industry,Auto - Manufacturers,Automobiles & Components
+FMP profile industry,Auto - Parts,Automobiles & Components
+FMP profile industry,Banks,Banks
+FMP profile industry,Banks - Diversified,Banks
+FMP profile industry,Banks - Regional,Banks
+FMP profile industry,Beverages - Alcoholic,"Food, Beverage & Tobacco"
+FMP profile industry,Beverages - Non-Alcoholic,"Food, Beverage & Tobacco"
+FMP profile industry,Beverages - Wineries & Distilleries,"Food, Beverage & Tobacco"
+FMP profile industry,Biotechnology,"Pharmaceuticals, Biotechnology & Life Sciences"
+FMP profile industry,Chemicals,Materials
+FMP profile industry,Chemicals - Specialty,Materials
+FMP profile industry,Communication Equipment,Technology Hardware & Equipment
+FMP profile industry,Computer Hardware,Technology Hardware & Equipment
+FMP profile industry,Conglomerates,Capital Goods
+FMP profile industry,Construction Materials,Materials
+FMP profile industry,Consulting Services,Commercial & Professional Services
+FMP profile industry,Consumer Electronics,Technology Hardware & Equipment
+FMP profile industry,Copper,Materials
+FMP profile industry,Department Stores,Consumer Discretionary Distribution & Retail
+FMP profile industry,Discount Stores,Consumer Staples Distribution & Retail
+FMP profile industry,Diversified Utilities,Utilities
+FMP profile industry,Drug Manufacturers - General,"Pharmaceuticals, Biotechnology & Life Sciences"
+FMP profile industry,Drug Manufacturers - Specialty & Generic,"Pharmaceuticals, Biotechnology & Life Sciences"
+FMP profile industry,Electrical Equipment & Parts,Capital Goods
+FMP profile industry,Electronic Gaming & Multimedia,Media & Entertainment
+FMP profile industry,Engineering & Construction,Capital Goods
+FMP profile industry,Entertainment,Media & Entertainment
+FMP profile industry,Financial - Capital Markets,Financial Services
+FMP profile industry,Financial - Conglomerates,Financial Services
+FMP profile industry,Financial - Credit Services,Financial Services
+FMP profile industry,Financial - Data & Stock Exchanges,Financial Services
+FMP profile industry,Food Confectioners,"Food, Beverage & Tobacco"
+FMP profile industry,"Gambling, Resorts & Casinos",Consumer Services
+FMP profile industry,Gold,Materials
+FMP profile industry,Grocery Stores,Consumer Staples Distribution & Retail
+FMP profile industry,"Hardware, Equipment & Parts",Technology Hardware & Equipment
+FMP profile industry,Home Improvement,Consumer Discretionary Distribution & Retail
+FMP profile industry,Household & Personal Products,Household & Personal Products
+FMP profile industry,Independent Power Producers,Utilities
+FMP profile industry,Industrial - Distribution,Capital Goods
+FMP profile industry,Industrial - Infrastructure Operations,Transportation
+FMP profile industry,Industrial - Machinery,Capital Goods
+FMP profile industry,Industrial Materials,Materials
+FMP profile industry,Information Technology Services,Software & Services
+FMP profile industry,Insurance - Diversified,Insurance
+FMP profile industry,Insurance - Life,Insurance
+FMP profile industry,Insurance - Property & Casualty,Insurance
+FMP profile industry,Insurance - Reinsurance,Insurance
+FMP profile industry,Integrated Freight & Logistics,Transportation
+FMP profile industry,Internet Content & Information,Media & Entertainment
+FMP profile industry,Investment - Banking & Investment Services,Financial Services
+FMP profile industry,Leisure,Consumer Durables & Apparel
+FMP profile industry,Luxury Goods,Consumer Durables & Apparel
+FMP profile industry,Manufacturing - Metal Fabrication,Capital Goods
+FMP profile industry,Manufacturing - Textiles,Capital Goods
+FMP profile industry,Manufacturing - Tools & Accessories,Capital Goods
+FMP profile industry,Marine Shipping,Transportation
+FMP profile industry,Medical - Care Facilities,Health Care Equipment & Services
+FMP profile industry,Medical - Devices,Health Care Equipment & Services
+FMP profile industry,Medical - Diagnostics & Research,"Pharmaceuticals, Biotechnology & Life Sciences"
+FMP profile industry,Medical - Distribution,Health Care Equipment & Services
+FMP profile industry,Medical - Healthcare Information Services,Health Care Equipment & Services
+FMP profile industry,Medical - Instruments & Supplies,Health Care Equipment & Services
+FMP profile industry,Medical - Pharmaceuticals,"Pharmaceuticals, Biotechnology & Life Sciences"
+FMP profile industry,Medical - Specialties,Health Care Equipment & Services
+FMP profile industry,Oil & Gas Equipment & Services,Energy
+FMP profile industry,Oil & Gas Exploration & Production,Energy
+FMP profile industry,Oil & Gas Integrated,Energy
+FMP profile industry,Oil & Gas Midstream,Energy
+FMP profile industry,Oil & Gas Refining & Marketing,Energy
+FMP profile industry,Other Precious Metals,Materials
+FMP profile industry,Packaged Foods,"Food, Beverage & Tobacco"
+FMP profile industry,Packaging & Containers,Materials
+FMP profile industry,"Paper, Lumber & Forest Products",Materials
+FMP profile industry,Publishing,Media & Entertainment
+FMP profile industry,REIT - Diversified,Equity Real Estate Investment Trusts (REITs)
+FMP profile industry,REIT - Industrial,Equity Real Estate Investment Trusts (REITs)
+FMP profile industry,REIT - Retail,Equity Real Estate Investment Trusts (REITs)
+FMP profile industry,Railroads,Transportation
+FMP profile industry,Real Estate - Development,Real Estate Management & Development
+FMP profile industry,Real Estate - Diversified,Real Estate Management & Development
+FMP profile industry,Real Estate - Services,Real Estate Management & Development
+FMP profile industry,Regulated Electric,Utilities
+FMP profile industry,Regulated Gas,Utilities
+FMP profile industry,Regulated Water,Utilities
+FMP profile industry,Renewable Utilities,Utilities
+FMP profile industry,Rental & Leasing Services,Commercial & Professional Services
+FMP profile industry,Residential Construction,Consumer Durables & Apparel
+FMP profile industry,Restaurants,Consumer Services
+FMP profile industry,Security & Protection Services,Commercial & Professional Services
+FMP profile industry,Semiconductors,Semiconductors & Semiconductor Equipment
+FMP profile industry,Software - Application,Software & Services
+FMP profile industry,Software - Infrastructure,Software & Services
+FMP profile industry,Specialty Business Services,Commercial & Professional Services
+FMP profile industry,Specialty Retail,Consumer Discretionary Distribution & Retail
+FMP profile industry,Steel,Materials
+FMP profile industry,Telecommunications Services,Telecommunication Services
+FMP profile industry,Tobacco,"Food, Beverage & Tobacco"
+FMP profile industry,Travel Lodging,Consumer Services
+FMP profile industry,Trucking,Transportation
+FMP profile industry,Uranium,Energy
+FMP profile industry,Waste Management,Commercial & Professional Services

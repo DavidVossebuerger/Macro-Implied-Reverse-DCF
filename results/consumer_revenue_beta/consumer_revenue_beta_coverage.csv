@@ -1,0 +1,4 @@
+dataset,dataset_label,companies_total,companies_estimated,companies_excluded,excluded_tickers,weight_total_pct,weight_estimated_pct,coverage_weight_pct,n_obs,start_quarter,end_quarter
+dow,Dow Jones Consumer (2010Q1–2026Q3),7,7,0,,15.590396465147041,15.590396465147041,100.0,467,2010Q1,2026Q3
+sp500,S&P 500 Consumer (2016Q3–2026Q3),81,80,1,VYLR,16.125062142972595,16.05726943045565,99.57958169763403,3117,2016Q3,2026Q3
+russell,Russell 2000 Consumer (2016Q3–2026Q3),261,257,4,"VGNT, REF, SUJA, GLAS",11.420000000000002,11.300000000000002,98.94921190893172,8594,2016Q3,2026Q3

@@ -1,0 +1,193 @@
+﻿subset,horizon_y,outcome,overlap,n,spearman_rho,p_value,significant_5pct
+DJIA,5,12M-Rendite,überlappend (Monatswerte),192,0.18517381927678161,0.01012983030732413,ja
+DJIA,5,12M-Rendite,nicht-überlappend (jede/r 12. Monat),16,0.6147058823529412,0.011279474063305015,ja
+DJTA,5,12M-Rendite,überlappend (Monatswerte),130,0.033809010091630363,0.7025591494091598,nein
+DJTA,5,12M-Rendite,nicht-überlappend (jede/r 12. Monat),11,0.3181818181818182,0.34029761418190335,nein
+DJUA,5,12M-Rendite,überlappend (Monatswerte),130,-0.08556446216662798,0.3330747766475009,nein
+DJUA,5,12M-Rendite,nicht-überlappend (jede/r 12. Monat),11,0.0,1.0,nein
+DJCA,5,12M-Rendite,überlappend (Monatswerte),130,0.20510180393013694,0.019238455778571046,ja
+DJCA,5,12M-Rendite,nicht-überlappend (jede/r 12. Monat),11,0.018181818181818184,0.9576852410216187,nein
+SPX,5,12M-Rendite,überlappend (Monatswerte),33,-0.39471925133689845,0.023011128801910904,ja
+SPX,5,12M-Rendite,nicht-überlappend (jede/r 12. Monat),3,,,
+Dow-Familie (DJIA+DJTA+DJUA),5,12M-Rendite,überlappend (Monatswerte),452,0.04960526485063244,0.29263895644048815,nein
+Dow-Familie (DJIA+DJTA+DJUA),5,12M-Rendite,nicht-überlappend (jede/r 12. Monat),38,0.2843856001750738,0.08355150054626574,nein
+Dow-Familie (alle 4),5,12M-Rendite,überlappend (Monatswerte),582,0.07562536806296517,0.06828421682355833,nein
+Dow-Familie (alle 4),5,12M-Rendite,nicht-überlappend (jede/r 12. Monat),49,0.22418367346938772,0.12148789822774976,nein
+Dow-Familie + SPX,5,12M-Rendite,überlappend (Monatswerte),615,0.11023515294588626,0.00620917798776455,ja
+Dow-Familie + SPX,5,12M-Rendite,nicht-überlappend (jede/r 12. Monat),52,0.26176043712114744,0.06085793484133868,nein
+DJIA,5,12M-Sharpe,überlappend (Monatswerte),191,0.21999862220997518,0.0022279152913371207,ja
+DJIA,5,12M-Sharpe,nicht-überlappend (jede/r 12. Monat),16,0.5882352941176471,0.016539722195378175,ja
+DJTA,5,12M-Sharpe,überlappend (Monatswerte),129,0.040317531305903404,0.6500832424866612,nein
+DJTA,5,12M-Sharpe,nicht-überlappend (jede/r 12. Monat),11,0.33636363636363636,0.31182431390038634,nein
+DJUA,5,12M-Sharpe,überlappend (Monatswerte),129,-0.13002012522361361,0.14193786584007922,nein
+DJUA,5,12M-Sharpe,nicht-überlappend (jede/r 12. Monat),11,0.018181818181818184,0.9576852410216187,nein
+DJCA,5,12M-Sharpe,überlappend (Monatswerte),129,0.22047741502683368,0.012047679675177404,ja
+DJCA,5,12M-Sharpe,nicht-überlappend (jede/r 12. Monat),11,0.14545454545454548,0.6695786456420787,nein
+SPX,5,12M-Sharpe,überlappend (Monatswerte),32,-0.4109237536656892,0.019474694442869638,ja
+SPX,5,12M-Sharpe,nicht-überlappend (jede/r 12. Monat),3,,,
+Dow-Familie (DJIA+DJTA+DJUA),5,12M-Sharpe,überlappend (Monatswerte),449,0.07494935836249866,0.11275003556331978,nein
+Dow-Familie (DJIA+DJTA+DJUA),5,12M-Sharpe,nicht-überlappend (jede/r 12. Monat),38,0.32618448407922096,0.045651129518385555,ja
+Dow-Familie (alle 4),5,12M-Sharpe,überlappend (Monatswerte),578,0.10059900888438232,0.015543187897142999,ja
+Dow-Familie (alle 4),5,12M-Sharpe,nicht-überlappend (jede/r 12. Monat),49,0.28122448979591835,0.05029380639473825,nein
+Dow-Familie + SPX,5,12M-Sharpe,überlappend (Monatswerte),610,0.12268678364681636,0.002402174788746825,ja
+Dow-Familie + SPX,5,12M-Sharpe,nicht-überlappend (jede/r 12. Monat),52,0.3018867924528302,0.029626888437959333,ja
+DJIA,5,12M-Sharpe (10J-Zins),überlappend (Monatswerte),191,0.21719137503444472,0.0025440597939117605,ja
+DJIA,5,12M-Sharpe (10J-Zins),nicht-überlappend (jede/r 12. Monat),16,0.5823529411764706,0.017932734131035365,ja
+DJTA,5,12M-Sharpe (10J-Zins),überlappend (Monatswerte),129,0.03132267441860466,0.724552580835815,nein
+DJTA,5,12M-Sharpe (10J-Zins),nicht-überlappend (jede/r 12. Monat),11,0.29090909090909095,0.3854569696913654,nein
+DJUA,5,12M-Sharpe (10J-Zins),überlappend (Monatswerte),129,-0.11631820214669054,0.189276445333398,nein
+DJUA,5,12M-Sharpe (10J-Zins),nicht-überlappend (jede/r 12. Monat),11,0.0,1.0,nein
+DJCA,5,12M-Sharpe (10J-Zins),überlappend (Monatswerte),129,0.23950693202146692,0.006262613101932953,ja
+DJCA,5,12M-Sharpe (10J-Zins),nicht-überlappend (jede/r 12. Monat),11,0.10000000000000002,0.7698749998921367,nein
+SPX,5,12M-Sharpe (10J-Zins),überlappend (Monatswerte),32,-0.4087243401759531,0.02020122113027062,ja
+SPX,5,12M-Sharpe (10J-Zins),nicht-überlappend (jede/r 12. Monat),3,,,
+Dow-Familie (DJIA+DJTA+DJUA),5,12M-Sharpe (10J-Zins),überlappend (Monatswerte),449,0.0742874376922261,0.11597206195502935,nein
+Dow-Familie (DJIA+DJTA+DJUA),5,12M-Sharpe (10J-Zins),nicht-überlappend (jede/r 12. Monat),38,0.31611773717036873,0.05317578231807776,nein
+Dow-Familie (alle 4),5,12M-Sharpe (10J-Zins),überlappend (Monatswerte),578,0.10328493363753638,0.012976621912081168,ja
+Dow-Familie (alle 4),5,12M-Sharpe (10J-Zins),nicht-überlappend (jede/r 12. Monat),49,0.26693877551020406,0.0637196612707825,nein
+Dow-Familie + SPX,5,12M-Sharpe (10J-Zins),überlappend (Monatswerte),610,0.13106038808022136,0.0011773240375909711,ja
+Dow-Familie + SPX,5,12M-Sharpe (10J-Zins),nicht-überlappend (jede/r 12. Monat),52,0.28839750704345596,0.038136004796340814,ja
+DJIA,5,3J-CAGR,überlappend (Monatswerte),168,-0.3014916911738653,7.144735149454005e-05,ja
+DJIA,5,3J-CAGR,nicht-überlappend (jede/r 36. Monat),4,,,
+DJTA,5,3J-CAGR,überlappend (Monatswerte),106,-0.3786129934251959,6.284118642692646e-05,ja
+DJTA,5,3J-CAGR,nicht-überlappend (jede/r 36. Monat),3,,,
+DJUA,5,3J-CAGR,überlappend (Monatswerte),106,0.09896465727888758,0.31282949183172026,nein
+DJUA,5,3J-CAGR,nicht-überlappend (jede/r 36. Monat),3,,,
+DJCA,5,3J-CAGR,überlappend (Monatswerte),106,-0.31902158853313856,0.0008587629637598499,ja
+DJCA,5,3J-CAGR,nicht-überlappend (jede/r 36. Monat),3,,,
+SPX,5,3J-CAGR,überlappend (Monatswerte),9,-0.2333333333333333,0.5456987782182728,nein
+SPX,5,3J-CAGR,nicht-überlappend (jede/r 36. Monat),0,,,
+Dow-Familie (DJIA+DJTA+DJUA),5,3J-CAGR,überlappend (Monatswerte),380,-0.2013473631724378,7.730480591081862e-05,ja
+Dow-Familie (DJIA+DJTA+DJUA),5,3J-CAGR,nicht-überlappend (jede/r 36. Monat),10,-0.24848484848484845,0.4887763045192432,nein
+Dow-Familie (alle 4),5,3J-CAGR,überlappend (Monatswerte),486,-0.2269352666595058,4.278906139607008e-07,ja
+Dow-Familie (alle 4),5,3J-CAGR,nicht-überlappend (jede/r 36. Monat),13,-0.4010989010989011,0.17435746494503296,nein
+Dow-Familie + SPX,5,3J-CAGR,überlappend (Monatswerte),495,-0.18087272094063264,5.1785253999485805e-05,ja
+Dow-Familie + SPX,5,3J-CAGR,nicht-überlappend (jede/r 36. Monat),13,-0.4010989010989011,0.17435746494503296,nein
+DJIA,5,3J-Sharpe,überlappend (Monatswerte),167,-0.09043359065002526,0.2451278367538552,nein
+DJIA,5,3J-Sharpe,nicht-überlappend (jede/r 36. Monat),4,,,
+DJTA,5,3J-Sharpe,überlappend (Monatswerte),105,-0.33127721335268506,0.000556535518343518,ja
+DJTA,5,3J-Sharpe,nicht-überlappend (jede/r 36. Monat),3,,,
+DJUA,5,3J-Sharpe,überlappend (Monatswerte),105,-0.0019593613933236577,0.9841732749127011,nein
+DJUA,5,3J-Sharpe,nicht-überlappend (jede/r 36. Monat),3,,,
+DJCA,5,3J-Sharpe,überlappend (Monatswerte),105,-0.1516898196143479,0.12241763603557007,nein
+DJCA,5,3J-Sharpe,nicht-überlappend (jede/r 36. Monat),3,,,
+SPX,5,3J-Sharpe,überlappend (Monatswerte),8,-0.4523809523809524,0.2604047674368853,nein
+SPX,5,3J-Sharpe,nicht-überlappend (jede/r 36. Monat),0,,,
+Dow-Familie (DJIA+DJTA+DJUA),5,3J-Sharpe,überlappend (Monatswerte),377,-0.09979960530217317,0.05284820046159364,nein
+Dow-Familie (DJIA+DJTA+DJUA),5,3J-Sharpe,nicht-überlappend (jede/r 36. Monat),10,0.05454545454545454,0.8810361811618526,nein
+Dow-Familie (alle 4),5,3J-Sharpe,überlappend (Monatswerte),482,-0.11328517209808932,0.012821920173824122,ja
+Dow-Familie (alle 4),5,3J-Sharpe,nicht-überlappend (jede/r 36. Monat),13,-0.18131868131868134,0.5532950092839335,nein
+Dow-Familie + SPX,5,3J-Sharpe,überlappend (Monatswerte),490,-0.08022155146716266,0.07604586012077565,nein
+Dow-Familie + SPX,5,3J-Sharpe,nicht-überlappend (jede/r 36. Monat),13,-0.18131868131868134,0.5532950092839335,nein
+DJIA,5,3M-Vola,überlappend (Monatswerte),200,-0.4703292582314559,2.1084201429997794e-12,ja
+DJIA,5,3M-Vola,nicht-überlappend (jede/r 3. Monat),67,-0.48327879319977657,3.435501765569762e-05,ja
+DJTA,5,3M-Vola,überlappend (Monatswerte),138,-0.2197977574779275,0.009588952715794703,ja
+DJTA,5,3M-Vola,nicht-überlappend (jede/r 3. Monat),46,-0.16743755781683625,0.26603572587634844,nein
+DJUA,5,3M-Vola,überlappend (Monatswerte),138,-0.2635111840708328,0.0017914975117757834,ja
+DJUA,5,3M-Vola,nicht-überlappend (jede/r 3. Monat),46,-0.3186555658341042,0.03089961882563671,ja
+DJCA,5,3M-Vola,überlappend (Monatswerte),138,-0.4476071316859555,3.705274539341728e-08,ja
+DJCA,5,3M-Vola,nicht-überlappend (jede/r 3. Monat),46,-0.42682701202590195,0.0030947528586908863,ja
+SPX,5,3M-Vola,überlappend (Monatswerte),41,-0.17682926829268295,0.2687318342650387,nein
+SPX,5,3M-Vola,nicht-überlappend (jede/r 3. Monat),14,-0.2835164835164835,0.32596594744177293,nein
+Dow-Familie (DJIA+DJTA+DJUA),5,3M-Vola,überlappend (Monatswerte),476,-0.34460234938066586,1.019483271157677e-14,ja
+Dow-Familie (DJIA+DJTA+DJUA),5,3M-Vola,nicht-überlappend (jede/r 3. Monat),159,-0.3531347026510629,4.978354350088249e-06,ja
+Dow-Familie (alle 4),5,3M-Vola,überlappend (Monatswerte),614,-0.36424004102733726,1.0636159684863283e-20,ja
+Dow-Familie (alle 4),5,3M-Vola,nicht-überlappend (jede/r 3. Monat),205,-0.3654134919418868,7.148249086953469e-08,ja
+Dow-Familie + SPX,5,3M-Vola,überlappend (Monatswerte),655,-0.3738826333742713,3.6834172752204637e-23,ja
+Dow-Familie + SPX,5,3M-Vola,nicht-überlappend (jede/r 3. Monat),219,-0.3835513612942293,4.368798346292894e-09,ja
+DJIA,10,12M-Rendite,überlappend (Monatswerte),192,0.17058941214768195,0.01799661788045385,ja
+DJIA,10,12M-Rendite,nicht-überlappend (jede/r 12. Monat),16,0.6176470588235293,0.010787984601948842,ja
+DJTA,10,12M-Rendite,überlappend (Monatswerte),130,0.02468694096601073,0.7803995457448815,nein
+DJTA,10,12M-Rendite,nicht-überlappend (jede/r 12. Monat),11,0.33636363636363636,0.31182431390038634,nein
+DJUA,10,12M-Rendite,überlappend (Monatswerte),130,-0.095538652719551,0.27958014832286315,nein
+DJUA,10,12M-Rendite,nicht-überlappend (jede/r 12. Monat),11,0.0,1.0,nein
+DJCA,10,12M-Rendite,überlappend (Monatswerte),130,0.20327739010501303,0.020362122226443,ja
+DJCA,10,12M-Rendite,nicht-überlappend (jede/r 12. Monat),11,0.11818181818181818,0.7292847795197801,nein
+SPX,10,12M-Rendite,überlappend (Monatswerte),33,-0.36330213903743314,0.03769578681826609,ja
+SPX,10,12M-Rendite,nicht-überlappend (jede/r 12. Monat),3,,,
+Dow-Familie (DJIA+DJTA+DJUA),10,12M-Rendite,überlappend (Monatswerte),452,0.04537599216572262,0.3357827437165647,nein
+Dow-Familie (DJIA+DJTA+DJUA),10,12M-Rendite,nicht-überlappend (jede/r 12. Monat),38,0.2994857205383521,0.06775026086776377,nein
+Dow-Familie (alle 4),10,12M-Rendite,überlappend (Monatswerte),582,0.07160943569405662,0.08433719563784015,nein
+Dow-Familie (alle 4),10,12M-Rendite,nicht-überlappend (jede/r 12. Monat),49,0.24122448979591837,0.09497096533946835,nein
+Dow-Familie + SPX,10,12M-Rendite,überlappend (Monatswerte),615,0.10510287361006358,0.00909688056011594,ja
+Dow-Familie + SPX,10,12M-Rendite,nicht-überlappend (jede/r 12. Monat),52,0.2790916076154699,0.04510831811118176,ja
+DJIA,10,12M-Sharpe,überlappend (Monatswerte),191,0.20521149076880682,0.004401783076410878,ja
+DJIA,10,12M-Sharpe,nicht-überlappend (jede/r 12. Monat),16,0.6,0.01400712232959999,ja
+DJTA,10,12M-Sharpe,überlappend (Monatswerte),129,0.028387745974955282,0.7494619402607597,nein
+DJTA,10,12M-Sharpe,nicht-überlappend (jede/r 12. Monat),11,0.3727272727272728,0.2589258736842221,nein
+DJUA,10,12M-Sharpe,überlappend (Monatswerte),129,-0.13588439177101969,0.12467111712465823,nein
+DJUA,10,12M-Sharpe,nicht-überlappend (jede/r 12. Monat),11,0.018181818181818184,0.9576852410216187,nein
+DJCA,10,12M-Sharpe,überlappend (Monatswerte),129,0.21847607334525943,0.012868633287928748,ja
+DJCA,10,12M-Sharpe,nicht-überlappend (jede/r 12. Monat),11,0.21818181818181823,0.5192482475549817,nein
+SPX,10,12M-Sharpe,überlappend (Monatswerte),32,-0.376099706744868,0.033880909874700216,ja
+SPX,10,12M-Sharpe,nicht-überlappend (jede/r 12. Monat),3,,,
+Dow-Familie (DJIA+DJTA+DJUA),10,12M-Sharpe,überlappend (Monatswerte),449,0.07168403330151657,0.12934876661201133,nein
+Dow-Familie (DJIA+DJTA+DJUA),10,12M-Sharpe,nicht-überlappend (jede/r 12. Monat),38,0.34850640113798004,0.032008298997762905,ja
+Dow-Familie (alle 4),10,12M-Sharpe,überlappend (Monatswerte),578,0.09703648121671937,0.019628538328267834,ja
+Dow-Familie (alle 4),10,12M-Sharpe,nicht-überlappend (jede/r 12. Monat),49,0.30255102040816323,0.034602165293872986,ja
+Dow-Familie + SPX,10,12M-Sharpe,überlappend (Monatswerte),610,0.11858010288906456,0.0033563900810671342,ja
+Dow-Familie + SPX,10,12M-Sharpe,nicht-überlappend (jede/r 12. Monat),52,0.32246222146333137,0.019730149306305386,ja
+DJIA,10,12M-Sharpe (10J-Zins),überlappend (Monatswerte),191,0.19978127583356298,0.005590201005999965,ja
+DJIA,10,12M-Sharpe (10J-Zins),nicht-überlappend (jede/r 12. Monat),16,0.5941176470588235,0.015232400876327995,ja
+DJTA,10,12M-Sharpe (10J-Zins),überlappend (Monatswerte),129,0.02019789803220036,0.8202726464008616,nein
+DJTA,10,12M-Sharpe (10J-Zins),nicht-überlappend (jede/r 12. Monat),11,0.3272727272727273,0.3258949410128415,nein
+DJUA,10,12M-Sharpe (10J-Zins),überlappend (Monatswerte),129,-0.12420617173524152,0.1607908262290615,nein
+DJUA,10,12M-Sharpe (10J-Zins),nicht-überlappend (jede/r 12. Monat),11,0.0,1.0,nein
+DJCA,10,12M-Sharpe (10J-Zins),überlappend (Monatswerte),129,0.23783542039355998,0.006646460427190335,ja
+DJCA,10,12M-Sharpe (10J-Zins),nicht-überlappend (jede/r 12. Monat),11,0.18181818181818182,0.5926152128455,nein
+SPX,10,12M-Sharpe (10J-Zins),überlappend (Monatswerte),32,-0.3717008797653959,0.03619637322405882,ja
+SPX,10,12M-Sharpe (10J-Zins),nicht-überlappend (jede/r 12. Monat),3,,,
+Dow-Familie (DJIA+DJTA+DJUA),10,12M-Sharpe (10J-Zins),überlappend (Monatswerte),449,0.06962840704210413,0.14073080402887084,nein
+Dow-Familie (DJIA+DJTA+DJUA),10,12M-Sharpe (10J-Zins),nicht-überlappend (jede/r 12. Monat),38,0.33647007331217854,0.038874812704723594,ja
+Dow-Familie (alle 4),10,12M-Sharpe (10J-Zins),überlappend (Monatswerte),578,0.09856833020598955,0.017769420195544405,ja
+Dow-Familie (alle 4),10,12M-Sharpe (10J-Zins),nicht-überlappend (jede/r 12. Monat),49,0.2868367346938775,0.045691619230612206,ja
+Dow-Familie + SPX,10,12M-Sharpe (10J-Zins),überlappend (Monatswerte),610,0.12562613889243912,0.0018791456946741195,ja
+Dow-Familie + SPX,10,12M-Sharpe (10J-Zins),nicht-überlappend (jede/r 12. Monat),52,0.30777768291641766,0.02644253495894225,ja
+DJIA,10,3J-CAGR,überlappend (Monatswerte),168,-0.3297563790424224,1.271569163699407e-05,ja
+DJIA,10,3J-CAGR,nicht-überlappend (jede/r 36. Monat),4,,,
+DJTA,10,3J-CAGR,überlappend (Monatswerte),106,-0.3746933017608383,7.585627779783529e-05,ja
+DJTA,10,3J-CAGR,nicht-überlappend (jede/r 36. Monat),3,,,
+DJUA,10,3J-CAGR,überlappend (Monatswerte),106,0.09624404866866514,0.3263833128111065,nein
+DJUA,10,3J-CAGR,nicht-überlappend (jede/r 36. Monat),3,,,
+DJCA,10,3J-CAGR,überlappend (Monatswerte),106,-0.3411088999168703,0.00034592388905085284,ja
+DJCA,10,3J-CAGR,nicht-überlappend (jede/r 36. Monat),3,,,
+SPX,10,3J-CAGR,überlappend (Monatswerte),9,-0.38333333333333336,0.3084952723803716,nein
+SPX,10,3J-CAGR,nicht-überlappend (jede/r 36. Monat),0,,,
+Dow-Familie (DJIA+DJTA+DJUA),10,3J-CAGR,überlappend (Monatswerte),380,-0.20823157763521472,4.3000640997649716e-05,ja
+Dow-Familie (DJIA+DJTA+DJUA),10,3J-CAGR,nicht-überlappend (jede/r 36. Monat),10,-0.24848484848484845,0.4887763045192432,nein
+Dow-Familie (alle 4),10,3J-CAGR,überlappend (Monatswerte),486,-0.237316937590017,1.1960901361996762e-07,ja
+Dow-Familie (alle 4),10,3J-CAGR,nicht-überlappend (jede/r 36. Monat),13,-0.4010989010989011,0.17435746494503296,nein
+Dow-Familie + SPX,10,3J-CAGR,überlappend (Monatswerte),495,-0.19048612677644935,1.985985295287037e-05,ja
+Dow-Familie + SPX,10,3J-CAGR,nicht-überlappend (jede/r 36. Monat),13,-0.4010989010989011,0.17435746494503296,nein
+DJIA,10,3J-Sharpe,überlappend (Monatswerte),167,-0.1250373607346409,0.10739188142916482,nein
+DJIA,10,3J-Sharpe,nicht-überlappend (jede/r 36. Monat),4,,,
+DJTA,10,3J-Sharpe,überlappend (Monatswerte),105,-0.32251710553597346,0.0007925336508959653,ja
+DJTA,10,3J-Sharpe,nicht-überlappend (jede/r 36. Monat),3,,,
+DJUA,10,3J-Sharpe,überlappend (Monatswerte),105,-0.0004457806344598797,0.9963989900381991,nein
+DJUA,10,3J-Sharpe,nicht-überlappend (jede/r 36. Monat),3,,,
+DJCA,10,3J-Sharpe,überlappend (Monatswerte),105,-0.16539498237611444,0.09176871103047629,nein
+DJCA,10,3J-Sharpe,nicht-überlappend (jede/r 36. Monat),3,,,
+SPX,10,3J-Sharpe,überlappend (Monatswerte),8,-0.5476190476190477,0.16002564253889653,nein
+SPX,10,3J-Sharpe,nicht-überlappend (jede/r 36. Monat),0,,,
+Dow-Familie (DJIA+DJTA+DJUA),10,3J-Sharpe,überlappend (Monatswerte),377,-0.10183871317400298,0.04816341132233029,ja
+Dow-Familie (DJIA+DJTA+DJUA),10,3J-Sharpe,nicht-überlappend (jede/r 36. Monat),10,0.05454545454545454,0.8810361811618526,nein
+Dow-Familie (alle 4),10,3J-Sharpe,überlappend (Monatswerte),482,-0.11859892159368979,0.009154675909638126,ja
+Dow-Familie (alle 4),10,3J-Sharpe,nicht-überlappend (jede/r 36. Monat),13,-0.18131868131868134,0.5532950092839335,nein
+Dow-Familie + SPX,10,3J-Sharpe,überlappend (Monatswerte),490,-0.08505567983818921,0.05991894604602558,nein
+Dow-Familie + SPX,10,3J-Sharpe,nicht-überlappend (jede/r 36. Monat),13,-0.18131868131868134,0.5532950092839335,nein
+DJIA,10,3M-Vola,überlappend (Monatswerte),200,-0.46815120378009456,2.7452916631801303e-12,ja
+DJIA,10,3M-Vola,nicht-überlappend (jede/r 3. Monat),67,-0.4691914757761993,6.200375175406087e-05,ja
+DJTA,10,3M-Vola,überlappend (Monatswerte),138,-0.22790755018961661,0.007178864321973063,ja
+DJTA,10,3M-Vola,nicht-überlappend (jede/r 3. Monat),46,-0.18384212149244525,0.22132225530600955,nein
+DJUA,10,3M-Vola,überlappend (Monatswerte),138,-0.27958921342773446,0.0008968211152925623,ja
+DJUA,10,3M-Vola,nicht-überlappend (jede/r 3. Monat),46,-0.33999383287079865,0.020786925947404184,ja
+DJCA,10,3M-Vola,überlappend (Monatswerte),138,-0.44182616458404206,5.7994498413697935e-08,ja
+DJCA,10,3M-Vola,nicht-überlappend (jede/r 3. Monat),46,-0.41584952204748693,0.004050004725745322,ja
+SPX,10,3M-Vola,überlappend (Monatswerte),41,-0.15331010452961674,0.3385779750824271,nein
+SPX,10,3M-Vola,nicht-überlappend (jede/r 3. Monat),14,-0.27912087912087913,0.3338450771945543,nein
+Dow-Familie (DJIA+DJTA+DJUA),10,3M-Vola,überlappend (Monatswerte),476,-0.3470987123747215,6.360207027421364e-15,ja
+Dow-Familie (DJIA+DJTA+DJUA),10,3M-Vola,nicht-überlappend (jede/r 3. Monat),159,-0.35901600191067595,3.3649700674536047e-06,ja
+Dow-Familie (alle 4),10,3M-Vola,überlappend (Monatswerte),614,-0.3640622766361783,1.11385209368812e-20,ja
+Dow-Familie (alle 4),10,3M-Vola,nicht-überlappend (jede/r 3. Monat),205,-0.3679012689612904,5.734970242782006e-08,ja
+Dow-Familie + SPX,10,3M-Vola,überlappend (Monatswerte),655,-0.3735669728186883,4.0317825847290904e-23,ja
+Dow-Familie + SPX,10,3M-Vola,nicht-überlappend (jede/r 3. Monat),219,-0.38455676534098054,3.9500453833949806e-09,ja

@@ -1,0 +1,66 @@
+﻿metric,value,unit,note
+n_constituents,503.0,count,S&P 500 Universum
+n_ok_fcff,427.0,count,Status OK im Einzel-Reverse-DCF
+weight_ok_fcff_pct,90.8025183803755,%,Indexgewicht mit FCFF-Lösung
+mcap_ok_fcff_tn,64.29957196797723,USD tn,Marktkapitalisierung OK-Universe
+ev_ok_fcff_tn,69.48473583794325,USD tn,Enterprise Value OK-Universe
+n_fcfe_subset,399.0,count,OK + positive FCFE-Marge (CFO − CapEx)
+weight_fcfe_subset_pct,88.51766334297592,%,Indexgewicht FCFE-Subset
+mcap_fcfe_subset_tn,62.760184387202976,USD tn,Marktkapitalisierung FCFE-Subset
+rf,0.0485900020599365,%,10Y US Treasury (TNX) am letzten Datenpunkt
+erp,0.05,%,Annahme
+ke_uniform,0.09859000205993651,%,"rf + 1,0 × ERP"
+uniform_wacc,0.09705154038753261,%,EV-gewichteter WACC der OK-Titel
+terminal_growth,0.025,%,"Perpetuity Growth, Mid-Year-Discounting"
+index_fcfe_uniform_ke_5y,0.20191862238409408,%,Implied 5J/10J-Umsatz-CAGR (konstante Marge)
+index_fcfe_company_ke_5y,0.1571546334358519,%,Implied 5J/10J-Umsatz-CAGR (konstante Marge)
+index_fcff_ev_5y,0.1305204601623038,%,Implied 5J/10J-Umsatz-CAGR (konstante Marge)
+index_fcff_uniform_wacc_5y,0.21382951749740045,%,Implied 5J/10J-Umsatz-CAGR (konstante Marge)
+weighted_avg_fcfe_mcap_5y,0.3107838607314428,%,Implied 5J/10J-Umsatz-CAGR (konstante Marge)
+weighted_avg_fcfe_ke_company_5y,0.3107838607314428,%,Implied 5J/10J-Umsatz-CAGR (konstante Marge)
+weighted_avg_fcff_mcap_5y,0.3298051157645254,%,Implied 5J/10J-Umsatz-CAGR (konstante Marge)
+weighted_avg_fcff_ev_5y,0.3124675511994573,%,Implied 5J/10J-Umsatz-CAGR (konstante Marge)
+index_fcfe_uniform_ke_10y,0.1219284700848647,%,Implied 5J/10J-Umsatz-CAGR (konstante Marge)
+index_fcfe_company_ke_10y,0.09677289023412258,%,Implied 5J/10J-Umsatz-CAGR (konstante Marge)
+index_fcff_ev_10y,0.08180868173503993,%,Implied 5J/10J-Umsatz-CAGR (konstante Marge)
+index_fcff_uniform_wacc_10y,0.1277919408341518,%,Implied 5J/10J-Umsatz-CAGR (konstante Marge)
+weighted_avg_fcfe_mcap_10y,0.16993425256545563,%,Implied 5J/10J-Umsatz-CAGR (konstante Marge)
+weighted_avg_fcfe_ke_company_10y,0.16993425256545563,%,Implied 5J/10J-Umsatz-CAGR (konstante Marge)
+weighted_avg_fcff_mcap_10y,0.17676461524115605,%,Implied 5J/10J-Umsatz-CAGR (konstante Marge)
+weighted_avg_fcff_ev_10y,0.16769214771023355,%,Implied 5J/10J-Umsatz-CAGR (konstante Marge)
+consumer_macro_revenue_5y,0.06295641157009771,%,Makro-Brücke
+consumer_macro_fcf_base_5y,0.08295641157009771,%,Makro-Brücke
+consumer_macro_fcf_low_5y,0.07795641157009771,%,Makro-Brücke
+consumer_macro_fcf_high_5y,0.0879564115700977,%,Makro-Brücke
+b2b_capex_blend_revenue_5y,0.0725981258880456,%,Makro-Brücke
+b2b_macro_fcf_base_5y,0.0925981258880456,%,Makro-Brücke
+b2b_macro_fcf_low_5y,0.0875981258880456,%,Makro-Brücke
+b2b_macro_fcf_high_5y,0.09759812588804559,%,Makro-Brücke
+consumer_macro_revenue_10y,0.04322601925376159,%,Makro-Brücke
+consumer_macro_fcf_base_10y,0.06322601925376159,%,Makro-Brücke
+consumer_macro_fcf_low_10y,0.05822601925376159,%,Makro-Brücke
+consumer_macro_fcf_high_10y,0.0682260192537616,%,Makro-Brücke
+b2b_capex_blend_revenue_10y,0.051386899906207706,%,Makro-Brücke
+b2b_macro_fcf_base_10y,0.07138689990620771,%,Makro-Brücke
+b2b_macro_fcf_low_10y,0.0663868999062077,%,Makro-Brücke
+b2b_macro_fcf_high_10y,0.0763868999062077,%,Makro-Brücke
+gap_index_fcfe_uniform_ke_vs_macro_base_5y,11.896221081399636,pp,"Implied minus Makro-Basis (60% US, 40% Ausland, +2,0% Bridge)"
+gap_index_fcfe_uniform_ke_vs_macro_high_5y,11.396221081399638,pp,"Implied minus Makro-Obergrenze (Bridge 2,5%)"
+gap_index_fcfe_company_ke_vs_macro_base_5y,7.419822186575418,pp,"Implied minus Makro-Basis (60% US, 40% Ausland, +2,0% Bridge)"
+gap_index_fcfe_company_ke_vs_macro_high_5y,6.91982218657542,pp,"Implied minus Makro-Obergrenze (Bridge 2,5%)"
+gap_weighted_avg_fcfe_mcap_vs_macro_base_5y,22.78274491613451,pp,"Implied minus Makro-Basis (60% US, 40% Ausland, +2,0% Bridge)"
+gap_weighted_avg_fcfe_mcap_vs_macro_high_5y,22.28274491613451,pp,"Implied minus Makro-Obergrenze (Bridge 2,5%)"
+gap_index_fcff_ev_vs_macro_base_5y,4.756404859220607,pp,"Implied minus Makro-Basis (60% US, 40% Ausland, +2,0% Bridge)"
+gap_index_fcff_ev_vs_macro_high_5y,4.256404859220608,pp,"Implied minus Makro-Obergrenze (Bridge 2,5%)"
+gap_weighted_avg_fcff_mcap_vs_macro_base_5y,24.684870419442774,pp,"Implied minus Makro-Basis (60% US, 40% Ausland, +2,0% Bridge)"
+gap_weighted_avg_fcff_mcap_vs_macro_high_5y,24.184870419442774,pp,"Implied minus Makro-Obergrenze (Bridge 2,5%)"
+gap_index_fcfe_uniform_ke_vs_macro_base_10y,5.87024508311031,pp,"Implied minus Makro-Basis (60% US, 40% Ausland, +2,0% Bridge)"
+gap_index_fcfe_uniform_ke_vs_macro_high_10y,5.37024508311031,pp,"Implied minus Makro-Obergrenze (Bridge 2,5%)"
+gap_index_fcfe_company_ke_vs_macro_base_10y,3.3546870980360994,pp,"Implied minus Makro-Basis (60% US, 40% Ausland, +2,0% Bridge)"
+gap_index_fcfe_company_ke_vs_macro_high_10y,2.854687098036099,pp,"Implied minus Makro-Obergrenze (Bridge 2,5%)"
+gap_weighted_avg_fcfe_mcap_vs_macro_base_10y,10.670823331169405,pp,"Implied minus Makro-Basis (60% US, 40% Ausland, +2,0% Bridge)"
+gap_weighted_avg_fcfe_mcap_vs_macro_high_10y,10.170823331169403,pp,"Implied minus Makro-Obergrenze (Bridge 2,5%)"
+gap_index_fcff_ev_vs_macro_base_10y,1.8582662481278336,pp,"Implied minus Makro-Basis (60% US, 40% Ausland, +2,0% Bridge)"
+gap_index_fcff_ev_vs_macro_high_10y,1.3582662481278331,pp,"Implied minus Makro-Obergrenze (Bridge 2,5%)"
+gap_weighted_avg_fcff_mcap_vs_macro_base_10y,11.353859598739447,pp,"Implied minus Makro-Basis (60% US, 40% Ausland, +2,0% Bridge)"
+gap_weighted_avg_fcff_mcap_vs_macro_high_10y,10.853859598739446,pp,"Implied minus Makro-Obergrenze (Bridge 2,5%)"

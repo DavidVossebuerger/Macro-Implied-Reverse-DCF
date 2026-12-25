@@ -1,0 +1,20 @@
+metric,n_companies,weight_pct,share_of_companies_pct,share_of_weight_pct,notes
+MSCI World Titel (Gesamt),1213,99.99999999999993,100.0,100.0,"1.213 Positionen, Gewichte auf 100% normalisiert"
+Geo-Exposure aus TradingView-Regionen,1211,99.99615622491815,99.83511953833471,99.99615622491822,"letztes Geschäftsjahr, auf 8 Blöcke normalisiert"
+davon rein regelbasiert,616,51.80066091280712,50.78318219291014,51.80066091280715,kein AI-Fallback-Anteil
+davon mit AI-Fallback-Anteil,595,48.195495312111035,49.05193734542457,48.19549531211107,mindestens ein Label per microsoft-decision-1.1
+davon Heimatland-Fallback,2,0.0038437750817809195,0.16488046166529266,0.003843775081780922,keine/keine nutzbaren Regionsegmente
+Implied 5J gelöst,1207,99.86301777736405,99.50535861500413,99.86301777736412,Reverse-DCF gelöst
+Implied 10J gelöst,1207,99.86301777736405,99.50535861500413,99.86301777736412,Reverse-DCF gelöst
+Geo-Delta 5J verfügbar,1207,99.86301777736405,99.50535861500413,99.86301777736412,Implied und Geo-Prognose vorhanden
+Geo-Delta 10J verfügbar,1207,99.86301777736405,99.50535861500413,99.86301777736412,Implied und Geo-Prognose vorhanden
+Business-Gewichte verfügbar,1213,99.99999999999993,100.0,100.0,TradingView-Business-Segmente bzw. Legacy-Fallback
+Business-Mix aus TradingView-Business-Segmenten,1189,98.92262733016005,98.0214344600165,98.92262733016013,"letztes Geschäftsjahr, Regeln + AI"
+Business-Mix Legacy-Fallback,24,1.077372669839892,1.9785655399835118,1.0773726698398929,Abdeckung <50 % oder fehlendes TV-Mapping
+WACC verfügbar,1212,99.99932568688935,99.91755976916735,99.99932568688942,währungsspezifischer risikofreier Zins
+Reporting-Währung FX-zugeordnet,1213,99.99999999999993,100.0,100.0,FX-Drift je Berichtswährung
+Marktwährung vorhanden,1213,99.99999999999993,100.0,100.0,
+CapEx-Sample 5J verfügbar,1176,97.27420445694482,96.94971145919209,97.27420445694489,"annualer Cashflow, nicht für alle Titel vorhanden"
+CapEx-Sample 10J verfügbar,1128,94.52187596408456,92.99258037922506,94.52187596408463,
+CapEx-Geo-Wachstum 5J verfügbar,1213,99.99999999999993,100.0,100.0,Blockmodell mit Fallback
+CapEx-Geo-Wachstum 10J verfügbar,1213,99.99999999999993,100.0,100.0,

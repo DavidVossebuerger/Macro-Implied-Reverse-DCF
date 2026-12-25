@@ -1,0 +1,215 @@
+{
+  "stand": "2026-12-21",
+  "method": {
+    "main_method": "scaled",
+    "delta_scaled": "FCF_g - exposure_weight * Proxy_g (Prozentpunkte; Hauptmethode)",
+    "delta_raw": "FCF_g - Proxy_g (Prozentpunkte; nur Diagnose)",
+    "proxy_forecast": "3J-Log-Trend der saisonbereinigten Quartalsreihe (12Q), Decay 0.95 pro Quartal, Saisonfaktoren je Zielquartal, 40 Quartale; 5J/10J-CAGR ab letztem vollständigen Quartal.",
+    "exposure_weights": "Industrials -> w_industrials_gfcf; Financials/Utilities/Health Care -> w_other",
+    "data_sources": "TradingEconomics via Macrodata-Pipeline (TE) + BEA NIPA T20305-Q + Macrodata bond__us-10y; CMS NHE als externer Anker"
+  },
+  "data_limitations": [
+    "Proxys sind US-Indikatoren; Anwendung auf MSCI-World-Sektoren ist eine Näherung.",
+    "TE-US enthält keine Stromnachfrage-/Load-Growth-Serie; Utilities nutzt BEA PCE Housing & Utilities (lang) + TE GDP from Utilities (kurz).",
+    "Medizinische CPI ist in TE-US nicht verfügbar; Health Care nutzt BEA PCE Health Care + CMS-NHE-Anker 5,4 % p.a.",
+    "Rate Base und NIM sind nicht direkt verfügbar; Yield Curve dient als NIM-Umfeld-Indikator."
+  ],
+  "proxies": {
+    "INDUSTRIALS": {
+      "sector": "Industrials",
+      "primary_proxy": "US Industrial Production",
+      "primary_source": "TradingEconomics (Federal Reserve), via Macrodata",
+      "base_quarter": "2026Q3",
+      "latest_yoy_pct": 1.2332217134490175,
+      "fwd_5y_cagr_pct": 0.4946665846314886,
+      "fwd_10y_cagr_pct": 0.3357328136747384,
+      "exposure_weight": "w_industrials_gfcf",
+      "supplements": [
+        "US Manufacturing Production",
+        "US Durable Goods Orders",
+        "ISM Manufacturing New Orders",
+        "US Manufacturing PMI",
+        "US Capacity Utilization"
+      ]
+    },
+    "BANKS": {
+      "sector": "Financials",
+      "primary_proxy": "US Loans and Leases in Bank Credit",
+      "primary_source": "TradingEconomics (Federal Reserve), via Macrodata",
+      "base_quarter": "2026Q3",
+      "latest_yoy_pct": 7.475543703328036,
+      "fwd_5y_cagr_pct": 3.1888507438299456,
+      "fwd_10y_cagr_pct": 2.155079672293695,
+      "exposure_weight": "w_other",
+      "supplements": [
+        "US Commercial and Industrial Loans",
+        "US Banks Balance Sheet",
+        "US 10Y-2Y Treasury Spread"
+      ]
+    },
+    "UTILITIES": {
+      "sector": "Utilities",
+      "primary_proxy": "BEA PCE Housing & Utilities (nominal, SAAR)",
+      "primary_source": "BEA NIPA T20305-Q, Linie 15",
+      "base_quarter": "2026Q3",
+      "latest_yoy_pct": 4.7596681860844425,
+      "fwd_5y_cagr_pct": 3.4754709901581293,
+      "fwd_10y_cagr_pct": 2.34772830457311,
+      "exposure_weight": "w_other",
+      "supplements": [
+        "US GDP from Utilities (BEA via TE)",
+        "US CPI Housing & Utilities"
+      ]
+    },
+    "HEALTH_CARE": {
+      "sector": "Health Care",
+      "primary_proxy": "BEA PCE Health Care (nominal, SAAR)",
+      "primary_source": "BEA NIPA T20305-Q, Linie 16",
+      "base_quarter": "2026Q3",
+      "latest_yoy_pct": 5.83879736221713,
+      "fwd_5y_cagr_pct": 4.633832644318474,
+      "fwd_10y_cagr_pct": 3.124571777935344,
+      "exposure_weight": "w_other",
+      "supplements": [
+        "US Health Care Payrolls (monthly change, Tsd.)",
+        "CMS National Health Expenditures 2025-2034 (Ø p.a.)"
+      ]
+    }
+  },
+  "universes": {
+    "S&P 500": {
+      "Industrials": {
+        "n_companies": 83,
+        "weight_share_of_universe_pct": 8.112405070586542,
+        "weighted_exposure_weight_pct": 85.8433284229531,
+        "fcf_g_5y_pct": 22.11916189195463,
+        "fcf_g_10y_pct": 12.516481830720481,
+        "proxy_g_5y_pct": 0.4946665846314885,
+        "proxy_g_10y_pct": 0.33573281367473834,
+        "delta_5y_scaled_pp": 21.694523631110815,
+        "delta_10y_scaled_pp": 12.22827760885405,
+        "delta_5y_raw_pp": 21.624495307323144,
+        "delta_10y_raw_pp": 12.18074901704574
+      },
+      "Financials": {
+        "n_companies": 77,
+        "weight_share_of_universe_pct": 12.444044776165436,
+        "weighted_exposure_weight_pct": 83.02609391947317,
+        "fcf_g_5y_pct": 11.053246582352115,
+        "fcf_g_10y_pct": 6.833365039105556,
+        "proxy_g_5y_pct": 3.188850743829946,
+        "proxy_g_10y_pct": 2.1550796722936956,
+        "delta_5y_scaled_pp": 8.40566836882805,
+        "delta_10y_scaled_pp": 5.044086566347518,
+        "delta_5y_raw_pp": 7.86439583852217,
+        "delta_10y_raw_pp": 4.67828536681186
+      },
+      "Utilities": {
+        "n_companies": 30,
+        "weight_share_of_universe_pct": 2.027170237058629,
+        "weighted_exposure_weight_pct": 98.75082550588084,
+        "fcf_g_5y_pct": 36.76417839733181,
+        "fcf_g_10y_pct": 19.51372149047616,
+        "proxy_g_5y_pct": 3.4754709901581284,
+        "proxy_g_10y_pct": 2.347728304573109,
+        "delta_5y_scaled_pp": 33.332122104333244,
+        "delta_10y_scaled_pp": 17.195320409075,
+        "delta_5y_raw_pp": 33.28870740717368,
+        "delta_10y_raw_pp": 17.16599318590305
+      },
+      "Health Care": {
+        "n_companies": 59,
+        "weight_share_of_universe_pct": 9.948670427349974,
+        "weighted_exposure_weight_pct": 94.1849367189298,
+        "fcf_g_5y_pct": 13.749477382280872,
+        "fcf_g_10y_pct": 7.862447204019444,
+        "proxy_g_5y_pct": 4.633832644318475,
+        "proxy_g_10y_pct": 3.1245717779353437,
+        "delta_5y_scaled_pp": 9.385105038568405,
+        "delta_10y_scaled_pp": 4.9195712522335,
+        "delta_5y_raw_pp": 9.115644737962397,
+        "delta_10y_raw_pp": 4.737875426084099
+      },
+      "4 Sektoren gesamt": {
+        "n_companies": 249,
+        "weight_share_of_universe_pct": 32.53229051116058,
+        "weighted_exposure_weight_pct": 88.12093667683462,
+        "fcf_g_5y_pct": 16.239341142074334,
+        "fcf_g_10y_pct": 9.355381923953864,
+        "proxy_g_5y_pct": 2.976764954860755,
+        "proxy_g_10y_pct": 2.009882712833296,
+        "delta_5y_scaled_pp": 13.572191596392214,
+        "delta_10y_scaled_pp": 7.554666802913131,
+        "delta_5y_raw_pp": 13.26257618721358,
+        "delta_10y_raw_pp": 7.345499211120566
+      }
+    },
+    "MSCI World": {
+      "Industrials": {
+        "n_companies": 242,
+        "weight_share_of_universe_pct": 10.964266379388077,
+        "weighted_exposure_weight_pct": 83.3367235937297,
+        "fcf_g_5y_pct": 19.57503566813909,
+        "fcf_g_10y_pct": 11.256859576391719,
+        "proxy_g_5y_pct": 0.4946665846314887,
+        "proxy_g_10y_pct": 0.3357328136747384,
+        "delta_5y_scaled_pp": 19.162796743794203,
+        "delta_10y_scaled_pp": 10.97707084944615,
+        "delta_5y_raw_pp": 19.080369083507602,
+        "delta_10y_raw_pp": 10.921126762716982
+      },
+      "Financials": {
+        "n_companies": 226,
+        "weight_share_of_universe_pct": 15.889330182344816,
+        "weighted_exposure_weight_pct": 90.6247000332417,
+        "fcf_g_5y_pct": 11.385591284495037,
+        "fcf_g_10y_pct": 6.276392768348399,
+        "proxy_g_5y_pct": 3.1888507438299456,
+        "proxy_g_10y_pct": 2.1550796722936956,
+        "delta_5y_scaled_pp": 8.495704863391351,
+        "delta_10y_scaled_pp": 4.32335827985487,
+        "delta_5y_raw_pp": 8.196740540665092,
+        "delta_10y_raw_pp": 4.121313096054703
+      },
+      "Utilities": {
+        "n_companies": 74,
+        "weight_share_of_universe_pct": 2.6131230593817003,
+        "weighted_exposure_weight_pct": 96.11191973619863,
+        "fcf_g_5y_pct": 27.337060830296494,
+        "fcf_g_10y_pct": 14.95065108732247,
+        "proxy_g_5y_pct": 3.4754709901581293,
+        "proxy_g_10y_pct": 2.34772830457311,
+        "delta_5y_scaled_pp": 23.996718941780838,
+        "delta_10y_scaled_pp": 12.694204343607144,
+        "delta_5y_raw_pp": 23.86158984013836,
+        "delta_10y_raw_pp": 12.602922782749358
+      },
+      "Health Care": {
+        "n_companies": 110,
+        "weight_share_of_universe_pct": 10.443525870113206,
+        "weighted_exposure_weight_pct": 91.72695120864928,
+        "fcf_g_5y_pct": 16.094102133861682,
+        "fcf_g_10y_pct": 8.859929654587633,
+        "proxy_g_5y_pct": 4.633832644318474,
+        "proxy_g_10y_pct": 3.124571777935344,
+        "delta_5y_scaled_pp": 11.843628725117215,
+        "delta_10y_scaled_pp": 5.993855224361657,
+        "delta_5y_raw_pp": 11.460269489543208,
+        "delta_10y_raw_pp": 5.735357876652291
+      },
+      "4 Sektoren gesamt": {
+        "n_companies": 652,
+        "weight_share_of_universe_pct": 39.9102454912278,
+        "weighted_exposure_weight_pct": 89.27023214208396,
+        "fcf_g_5y_pct": 15.9119442363302,
+        "fcf_g_10y_pct": 8.888636873541355,
+        "proxy_g_5y_pct": 2.845578664357829,
+        "proxy_g_10y_pct": 1.9215688780054774,
+        "delta_5y_scaled_pp": 13.317199226426103,
+        "delta_10y_scaled_pp": 7.1364957230005475,
+        "delta_5y_raw_pp": 13.066365571972371,
+        "delta_10y_raw_pp": 6.967067995535874
+      }
+    }
+  }
+}

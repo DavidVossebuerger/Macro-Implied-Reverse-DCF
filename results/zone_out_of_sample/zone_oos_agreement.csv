@@ -1,0 +1,11 @@
+dataset,group,horizon_y,n_valid,n_oos,oos_start,agreement_z_pct,agreement_pct_pct,cohen_kappa_z,current_date,current_z_full,current_z_oos,current_pct_full,current_pct_oos,current_sd_neg_pp,current_sd_pos_pp,current_q90_pp
+healthy_zone,DJIA,5,204,169,2012-12-31,89.94,87.57,0.866,2026-12-18,Warnung (−1σ bis 0),Warnung (−1σ bis 0),Warnung (P20–P50),Warnung (P20–P50),3.772,2.772,6.277
+healthy_zone,DJIA,10,204,169,2012-12-31,90.53,92.31,0.872,2026-12-18,Warnung (−1σ bis 0),Warnung (−1σ bis 0),Stress (unter P20),Stress (unter P20),1.943,1.262,2.866
+healthy_zone,SPX,5,45,10,2026-03-31,100.0,70.0,1.0,2026-12-18,Stress (< −1σ),Stress (< −1σ),Stress (unter P20),Stress (unter P20),1.056,1.838,5.416
+healthy_zone,SPX,10,45,10,2026-03-31,90.0,80.0,0.855,2026-12-18,Stress (< −1σ),Stress (< −1σ),Stress (unter P20),Stress (unter P20),0.463,0.901,2.593
+msci_world,Ex-USA,5,199,164,2013-05-31,95.73,81.71,0.942,2026-12-19,"Gesund (0 bis +1,5σ)","Gesund (0 bis +1,5σ)",Gesund (P50–P80),Gesund (P50–P80),1.366,1.293,2.56
+msci_world,Ex-USA,10,199,164,2013-05-31,97.56,86.59,0.968,2026-12-19,Warnung (−1σ bis 0),Warnung (−1σ bis 0),Warnung (P20–P50),Warnung (P20–P50),0.516,0.757,1.433
+msci_world,Gesamt,5,199,164,2013-05-31,97.56,86.59,0.967,2026-12-19,"Heiß (+1,5σ bis +2,3σ)","Heiß (+1,5σ bis +2,3σ)",Gesund (P50–P80),Gesund (P50–P80),1.41,1.046,2.43
+msci_world,Gesamt,10,199,164,2013-05-31,97.56,89.63,0.967,2026-12-19,"Gesund (0 bis +1,5σ)","Gesund (0 bis +1,5σ)",Gesund (P50–P80),Gesund (P50–P80),0.645,0.512,1.228
+msci_world,USA,5,199,164,2013-05-31,96.95,76.22,0.959,2026-12-19,"Heiß (+1,5σ bis +2,3σ)","Heiß (+1,5σ bis +2,3σ)",Heiß (P80–P90),Heiß (P80–P90),1.56,1.133,2.822
+msci_world,USA,10,199,164,2013-05-31,96.95,81.1,0.959,2026-12-19,"Heiß (+1,5σ bis +2,3σ)","Heiß (+1,5σ bis +2,3σ)",Gesund (P50–P80),Gesund (P50–P80),0.76,0.506,1.282

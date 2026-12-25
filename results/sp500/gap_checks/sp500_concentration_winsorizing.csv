@@ -1,0 +1,113 @@
+﻿scope,n_companies,weight_pct,metric,value,unit,note
+S&P 500,503,100.0,wavg_implied_5y_baseline,32.599116,pct,
+S&P 500,503,100.0,wavg_implied_10y_baseline,17.562879,pct,
+S&P 500,503,100.0,wavg_implied_5y_ex_top10,24.634305,pct,Top-10 nach Indexgewicht entfernt
+S&P 500,503,100.0,wavg_implied_10y_ex_top10,13.417483,pct,Top-10 nach Indexgewicht entfernt
+S&P 500,503,100.0,wavg_implied_5y_cap40,23.394354,pct,Einzel-Implied auf 40% gedeckelt
+S&P 500,503,100.0,wavg_implied_10y_cap40,16.184557,pct,Einzel-Implied auf 40% gedeckelt
+S&P 500,503,100.0,wavg_implied_5y_winsor_p1_p99,32.181982,pct,"Clip auf [-0.2731, 1.4909]"
+S&P 500,503,100.0,wavg_implied_10y_winsor_p1_p99,17.369011,pct,"Clip auf [-0.1704, 0.6558]"
+S&P 500,503,100.0,top1_weight_share,7.366792,pct,
+S&P 500,503,100.0,top1_contribution_share_5y,6.765511,pct,
+S&P 500,503,100.0,top1_contribution_share_10y,7.219056,pct,
+S&P 500,503,100.0,top1_contrib_to_wavg_5y,2.205497,pp,
+S&P 500,503,100.0,top1_contrib_to_wavg_10y,1.267874,pp,
+S&P 500,503,100.0,top3_weight_share,17.486491,pct,
+S&P 500,503,100.0,top3_contribution_share_5y,16.107962,pct,
+S&P 500,503,100.0,top3_contribution_share_10y,17.593588,pct,
+S&P 500,503,100.0,top3_contrib_to_wavg_5y,5.251053,pp,
+S&P 500,503,100.0,top3_contrib_to_wavg_10y,3.089941,pp,
+S&P 500,503,100.0,top5_weight_share,24.598505,pct,
+S&P 500,503,100.0,top5_contribution_share_5y,29.608471,pct,
+S&P 500,503,100.0,top5_contribution_share_10y,30.579553,pct,
+S&P 500,503,100.0,top5_contrib_to_wavg_5y,9.6521,pp,
+S&P 500,503,100.0,top5_contrib_to_wavg_10y,5.37065,pp,
+S&P 500,503,100.0,top10_weight_share,36.678817,pct,
+S&P 500,503,100.0,top10_contribution_share_5y,52.149827,pct,
+S&P 500,503,100.0,top10_contribution_share_10y,51.624625,pct,
+S&P 500,503,100.0,top10_contrib_to_wavg_5y,17.000382,pp,
+S&P 500,503,100.0,top10_contrib_to_wavg_10y,9.06677,pp,
+B2B / Tech,181,52.698411,wavg_implied_5y_baseline,37.604706,pct,
+B2B / Tech,181,52.698411,wavg_implied_10y_baseline,20.679754,pct,
+B2B / Tech,181,52.698411,wavg_implied_5y_ex_top10,38.743859,pct,Top-10 nach Indexgewicht entfernt
+B2B / Tech,181,52.698411,wavg_implied_10y_ex_top10,20.177265,pct,Top-10 nach Indexgewicht entfernt
+B2B / Tech,181,52.698411,wavg_implied_5y_cap40,29.779734,pct,Einzel-Implied auf 40% gedeckelt
+B2B / Tech,181,52.698411,wavg_implied_10y_cap40,19.418699,pct,Einzel-Implied auf 40% gedeckelt
+B2B / Tech,181,52.698411,wavg_implied_5y_winsor_p1_p99,37.519816,pct,"Clip auf [-0.2272, 1.7347]"
+B2B / Tech,181,52.698411,wavg_implied_10y_winsor_p1_p99,20.653252,pct,"Clip auf [-0.1157, 0.7405]"
+B2B / Tech,181,52.698411,top1_weight_share,13.979153,pct,
+B2B / Tech,181,52.698411,top1_contribution_share_5y,11.12927,pct,
+B2B / Tech,181,52.698411,top1_contribution_share_10y,11.634112,pct,
+B2B / Tech,181,52.698411,top1_contrib_to_wavg_5y,4.185129,pp,
+B2B / Tech,181,52.698411,top1_contrib_to_wavg_10y,2.405906,pp,
+B2B / Tech,181,52.698411,top3_weight_share,33.182197,pct,
+B2B / Tech,181,52.698411,top3_contribution_share_5y,26.497609,pct,
+B2B / Tech,181,52.698411,top3_contribution_share_10y,28.353536,pct,
+B2B / Tech,181,52.698411,top3_contrib_to_wavg_5y,9.964348,pp,
+B2B / Tech,181,52.698411,top3_contrib_to_wavg_10y,5.863442,pp,
+B2B / Tech,181,52.698411,top5_weight_share,43.698008,pct,
+B2B / Tech,181,52.698411,top5_contribution_share_5y,38.7726,pct,
+B2B / Tech,181,52.698411,top5_contribution_share_10y,40.838498,pct,
+B2B / Tech,181,52.698411,top5_contrib_to_wavg_5y,14.580322,pp,
+B2B / Tech,181,52.698411,top5_contrib_to_wavg_10y,8.445301,pp,
+B2B / Tech,181,52.698411,top10_weight_share,60.033146,pct,
+B2B / Tech,181,52.698411,top10_contribution_share_5y,58.822437,pct,
+B2B / Tech,181,52.698411,top10_contribution_share_10y,61.004285,pct,
+B2B / Tech,181,52.698411,top10_contrib_to_wavg_5y,22.120004,pp,
+B2B / Tech,181,52.698411,top10_contrib_to_wavg_10y,12.615536,pp,
+Konsum & Finanzen,217,38.517777,wavg_implied_5y_baseline,28.618739,pct,
+Konsum & Finanzen,217,38.517777,wavg_implied_10y_baseline,14.779033,pct,
+Konsum & Finanzen,217,38.517777,wavg_implied_5y_ex_top10,8.682152,pct,Top-10 nach Indexgewicht entfernt
+Konsum & Finanzen,217,38.517777,wavg_implied_10y_ex_top10,5.406755,pct,Top-10 nach Indexgewicht entfernt
+Konsum & Finanzen,217,38.517777,wavg_implied_5y_cap40,16.192129,pct,Einzel-Implied auf 40% gedeckelt
+Konsum & Finanzen,217,38.517777,wavg_implied_10y_cap40,12.941913,pct,Einzel-Implied auf 40% gedeckelt
+Konsum & Finanzen,217,38.517777,wavg_implied_5y_winsor_p1_p99,24.405346,pct,"Clip auf [-0.3234, 0.8694]"
+Konsum & Finanzen,217,38.517777,wavg_implied_10y_winsor_p1_p99,13.27088,pct,"Clip auf [-0.1903, 0.4494]"
+Konsum & Finanzen,217,38.517777,top1_weight_share,11.201839,pct,
+Konsum & Finanzen,217,38.517777,top1_contribution_share_5y,30.108291,pct,
+Konsum & Finanzen,217,38.517777,top1_contribution_share_10y,29.14317,pct,
+Konsum & Finanzen,217,38.517777,top1_contrib_to_wavg_5y,8.616613,pp,
+Konsum & Finanzen,217,38.517777,top1_contrib_to_wavg_10y,4.307079,pp,
+Konsum & Finanzen,217,38.517777,top3_weight_share,21.962058,pct,
+Konsum & Finanzen,217,38.517777,top3_contribution_share_5y,66.387092,pct,
+Konsum & Finanzen,217,38.517777,top3_contribution_share_10y,61.46221,pct,
+Konsum & Finanzen,217,38.517777,top3_contrib_to_wavg_5y,18.999149,pp,
+Konsum & Finanzen,217,38.517777,top3_contrib_to_wavg_10y,9.08352,pp,
+Konsum & Finanzen,217,38.517777,top5_weight_share,30.282548,pct,
+Konsum & Finanzen,217,38.517777,top5_contribution_share_5y,78.516521,pct,
+Konsum & Finanzen,217,38.517777,top5_contribution_share_10y,73.67777,pct,
+Konsum & Finanzen,217,38.517777,top5_contrib_to_wavg_5y,22.470439,pp,
+Konsum & Finanzen,217,38.517777,top5_contrib_to_wavg_10y,10.888862,pp,
+Konsum & Finanzen,217,38.517777,top10_weight_share,43.148538,pct,
+Konsum & Finanzen,217,38.517777,top10_contribution_share_5y,82.752803,pct,
+Konsum & Finanzen,217,38.517777,top10_contribution_share_10y,79.201484,pct,
+Konsum & Finanzen,217,38.517777,top10_contrib_to_wavg_5y,23.682809,pp,
+Konsum & Finanzen,217,38.517777,top10_contrib_to_wavg_10y,11.705213,pp,
+Andere,105,8.783811,wavg_implied_5y_baseline,20.022411,pct,
+Andere,105,8.783811,wavg_implied_10y_baseline,11.070617,pct,
+Andere,105,8.783811,wavg_implied_5y_ex_top10,23.225062,pct,Top-10 nach Indexgewicht entfernt
+Andere,105,8.783811,wavg_implied_10y_ex_top10,12.714936,pct,Top-10 nach Indexgewicht entfernt
+Andere,105,8.783811,wavg_implied_5y_cap40,16.667692,pct,Einzel-Implied auf 40% gedeckelt
+Andere,105,8.783811,wavg_implied_10y_cap40,11.000616,pct,Einzel-Implied auf 40% gedeckelt
+Andere,105,8.783811,wavg_implied_5y_winsor_p1_p99,19.915208,pct,"Clip auf [-0.1632, 0.9531]"
+Andere,105,8.783811,wavg_implied_10y_winsor_p1_p99,11.046604,pct,"Clip auf [-0.0907, 0.4442]"
+Andere,105,8.783811,top1_weight_share,10.724744,pct,
+Andere,105,8.783811,top1_contribution_share_5y,-1.407596,pct,
+Andere,105,8.783811,top1_contribution_share_10y,-0.520022,pct,
+Andere,105,8.783811,top1_contrib_to_wavg_5y,-0.281835,pp,
+Andere,105,8.783811,top1_contrib_to_wavg_10y,-0.05757,pp,
+Andere,105,8.783811,top3_weight_share,21.312709,pct,
+Andere,105,8.783811,top3_contribution_share_5y,2.222047,pct,
+Andere,105,8.783811,top3_contribution_share_10y,3.802847,pct,
+Andere,105,8.783811,top3_contrib_to_wavg_5y,0.444907,pp,
+Andere,105,8.783811,top3_contrib_to_wavg_10y,0.420999,pp,
+Andere,105,8.783811,top5_weight_share,27.474508,pct,
+Andere,105,8.783811,top5_contribution_share_5y,13.089206,pct,
+Andere,105,8.783811,top5_contribution_share_10y,14.057656,pct,
+Andere,105,8.783811,top5_contrib_to_wavg_5y,2.620775,pp,
+Andere,105,8.783811,top5_contrib_to_wavg_10y,1.556269,pp,
+Andere,105,8.783811,top10_weight_share,37.717036,pct,
+Andere,105,8.783811,top10_contribution_share_5y,27.754671,pct,
+Andere,105,8.783811,top10_contribution_share_10y,28.466142,pct,
+Andere,105,8.783811,top10_contrib_to_wavg_5y,5.557154,pp,
+Andere,105,8.783811,top10_contrib_to_wavg_10y,3.151377,pp,

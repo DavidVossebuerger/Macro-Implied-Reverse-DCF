@@ -1,0 +1,3 @@
+series,horizon_y,n_months,current_date,delta_avg_base_pp,delta_avg_rf_pp,delta_avg_diff_pp,mean_abs_delta_avg_diff_pp,max_abs_delta_avg_diff_pp,zone_changes_pct,current_zone_base,current_zone_rf
+dow,5,204,2026-12-18,-2.82,-1.613,1.207,1.845,7.796,41.2,Warnung,Warnung
+dow,10,204,2026-12-18,-1.413,-0.755,0.657,1.044,4.246,43.1,Warnung,Warnung

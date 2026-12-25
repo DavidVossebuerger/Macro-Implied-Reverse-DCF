@@ -1,0 +1,9 @@
+﻿index,model,date,regime,prob_low,z5,zone5,delta5_pp
+DJIA,Sektor-TG,2026-12-23,high_vol,0.396082,-1.488858,Stress,-2.228732
+DJIA,4-Stufen Base,2026-12-23,high_vol,0.396082,-1.488753,Stress,-1.849292
+DJTA,Sektor-TG,2026-12-23,low_vol,0.877040,-1.207610,Stress,-1.806071
+DJTA,4-Stufen Base,2026-12-23,low_vol,0.877040,-0.865516,Warnung,-1.222508
+DJUA,Sektor-TG,2026-12-23,low_vol,0.983304,-0.181949,Warnung,-0.392456
+DJUA,4-Stufen Base,2026-12-23,low_vol,0.983304,-0.960772,Warnung,-0.410879
+DJCA,Sektor-TG,2026-12-23,low_vol,0.612595,-1.433993,Stress,-1.914592
+DJCA,4-Stufen Base,2026-12-23,low_vol,0.612595,-1.640348,Stress,-1.530445

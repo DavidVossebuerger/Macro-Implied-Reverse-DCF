@@ -1,0 +1,268 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[english]{babel}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage[margin=2.0cm]{geometry}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{ragged2e}
+\usepackage{float}
+\usepackage{caption}
+\usepackage{xcolor}
+\usepackage{amsmath,amssymb}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage[hidelinks]{hyperref}
+
+\definecolor{navy}{HTML}{1F3864}
+\definecolor{orange}{HTML}{C55A11}
+\definecolor{lightgrey}{HTML}{F2F2F2}
+\definecolor{midgrey}{HTML}{666666}
+\definecolor{warnred}{HTML}{9C1C1C}
+
+\graphicspath{{figures/}}
+\newcolumntype{L}{>{\RaggedRight\arraybackslash}X}
+\newcolumntype{R}{>{\RaggedLeft\arraybackslash}X}
+\setlength{\headheight}{22pt}
+\setlength{\emergencystretch}{2.5em}
+\hypersetup{pdftitle={Macro-Implied Reverse DCF: Implied Growth Hurdles, Macro Bridges and Regime Evidence},pdfauthor={David Vosseb\"urger}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.42em}
+\renewcommand{\arraystretch}{1.12}
+\captionsetup{font=small,labelfont={bf,color=navy},justification=centering}
+\titleformat{\section}{\Large\bfseries\color{navy}}{\thesection}{0.7em}{}
+\titleformat{\subsection}{\large\bfseries\color{navy}}{\thesubsection}{0.6em}{}
+\titleformat{\subsubsection}{\normalsize\bfseries\color{navy}}{\thesubsubsection}{0.5em}{}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\color{midgrey}Macro-Implied Reverse DCF - Final Paper}
+\fancyhead[R]{\small\color{midgrey}25 December 2026}
+\fancyfoot[C]{\small\thepage}
+
+\newcommand{\disclaimerbox}{%
+\noindent\fcolorbox{warnred}{lightgrey}{%
+\parbox{0.955\linewidth}{%
+\small\color{warnred}\textbf{IMPORTANT DISCLAIMER.}
+This paper is a research and documentation document. It is \textbf{not investment advice}, not a recommendation, not an offer and not a solicitation to trade any security, index, fund or financial product. All implied growth rates, deltas, ranges, z-scores and regimes are model outputs, not forecasts or price targets. They rest on assumptions, proxies and data that may be wrong, incomplete or stale. Historical relationships do not predict the future. No warranty is given; use at your own risk. See the full liability exclusion in Section~\ref{sec:disclaimer}.}}%
+}
+
+\begin{document}
+
+\begin{center}
+{\LARGE\bfseries\color{navy} Macro-Implied Reverse DCF}\\[0.5em]
+{\large\color{midgrey} Implied Growth Hurdles, Macro Bridges and Regime Evidence for S\&P 500, Dow Jones, MSCI World and Russell 2000}\\[1.0em]
+{\normalsize David Vosseb\"urger}\\[0.3em]
+{\small Data status: 25 December 2026 \quad$\cdot$\quad Final paper, replaces all earlier drafts}
+\end{center}
+
+\vspace{0.6em}
+\disclaimerbox
+\vspace{0.4em}
+
+\begin{abstract}
+This paper documents a reproducible reverse-DCF framework that asks a single question: what nominal growth rate does the equity market price in, and how does that hurdle compare with a real-economy growth bridge? We cover the S\&P 500 (503 stocks), the full Dow Jones family (DJIA, DJTA, DJUA, DJCA) with point-in-time index membership, MSCI World (1,213 holdings) and Russell 2000 (1,978 holdings), and we add sensitivity variants for stock-based compensation, terminal growth, terminal ROIC, risk-free rate and classification uncertainty. The market-implied hurdles are large: 32.60\,\% p.a. (5Y) and 17.56\,\% (10Y) for the S\&P 500 hybrid index under sector terminal growth, against a macro bridge of 8.30\,\% and 6.32\,\%. We then test whether the resulting delta has predictive content. The most robust result is that a high delta coincides with lower subsequent 3-month volatility; evidence for subsequent 12-month returns is weak, index-dependent and does not survive multiple-testing correction. Macro-regime and 4-state macro-HMM analyses are limited by short samples and unstable labels. An out-of-sample return-range backtest that maps Sharpe confidence bounds into a return range only covers the realized return in about 19--44\,\% of non-overlapping 3M/6M windows: the range is too narrow and is a confidence span for expected Sharpe, not a prediction interval. We document what the framework can and cannot do, and we close with a full liability exclusion.
+\end{abstract}
+
+\tableofcontents
+\newpage
+
+%====================================================================
+\section{Introduction and research question}
+
+Equity valuation can be inverted. Instead of forecasting cash flows and discounting them to a value, a reverse DCF takes the observed market value as given and solves for the growth rate that makes the valuation identity hold. The result is an \emph{implied growth hurdle}: the nominal growth the market must believe in order to justify today's price under a set of discount and margin assumptions.
+
+This project uses that implied hurdle in three ways. First, it measures the hurdle across major US and global equity indices and across companies. Second, it compares the hurdle with a growth rate derived from the real economy (consumption, industrial production, investment, country and industry growth, productivity scenarios) to form a \emph{delta}. Third, it tests whether the delta or its normalized version (a z-score around its own historical average) has any statistical relation to subsequent returns, volatility or Sharpe ratios. The third step is where most of the caution in this paper belongs.
+
+The central findings can be stated briefly. The implied growth hurdles are high and have been high for years; whether that constitutes a mispricing is a separate and much harder question. Empirically, the delta acts more like a regime and volatility indicator than a return forecast. High delta tends to occur in calm, rising markets and predicts lower next-quarter volatility; the link to forward returns is fragile. We therefore present the framework as a \emph{measurement and sensitivity tool}, not as a trading strategy or a forecast engine.
+
+%====================================================================
+\section{Data and coverage}
+
+\subsection{Universes}
+\begin{itemize}[leftmargin=1.3em,itemsep=0.15em]
+\item \textbf{S\&P 500:} 503 stocks, 100\,\% of index weight. Non-financials use FCFF/EV or target-margin FCFF/EV; financials use FCFE/Ke or shareholder yield/DDM.
+\item \textbf{Dow Jones family (point-in-time):} DJIA (30 stocks, 209 months from 2009-08 to 2026-12), DJTA (20), DJUA (15), DJCA (65), each 147 months from 2014-10. Membership is reconstructed from the provided index-changes file and TradingView component lists; fundamentals come from SEC EDGAR XBRL filings; net debt is rebuilt from EDGAR debt tags.
+\item \textbf{MSCI World:} 1,213 iShares positions (17.12.2026), 1,207 solved (99.863\,\% of weight), with revenue geography and business-mix weights.
+\item \textbf{Russell 2000:} 1,978 IWM positions; 1,957 Perplexity workbooks; 1,838 solved reverse DCFs (94.74\,\% of raw weight), plus a consumer revenue-beta model and geo/business variants.
+\item \textbf{Nasdaq 100 legacy:} 101 old-universe stocks, kept only as a historical reference and not comparable to the current models.
+\end{itemize}
+
+\subsection{Model families}
+For non-financial companies the baseline is an enterprise-value reverse DCF:
+\begin{equation}
+EV_0 = \sum_{t=1}^{T}\frac{FCFF_t}{(1+WACC)^t} + \frac{TV_T}{(1+WACC)^T},
+\end{equation}
+where $FCFF_t$ is free cash flow to the firm, $WACC$ the weighted average cost of capital and $TV_T$ the terminal value. For companies with a temporarily depressed margin we use a target-margin variant that ramps the FCF margin to a sector target. Financial companies are valued with FCFE discounted at the cost of equity, or with a shareholder-yield/DDM model. The terminal value in the baseline uses a sector terminal growth rate anchored by GICS Level-2 industry groups (25 groups, corridor 1.5--3.0\,\%, weighted 2.54\,\% for the S\&P 500); a fixed 2.5\,\% is reported as a sensitivity.
+
+A second, more structural variant (``4-stage TG'') combines a geo-weighted macro growth anchor with AI productivity scenario deltas, a moat factor, an asset-class factor, a macro cap, a J-curve FCF drag and a strict Key-Value-Driver terminal value:
+\begin{equation}
+TV_T = \frac{NOPAT_{T+1}\,(1 - g_{TG}/ROIC_{TV})}{WACC - g_{TG}},
+\end{equation}
+with $ROIC_{TV}=\min(ROIC,\,1.5\,WACC)$ for moat firms and $ROIC_{TV}=WACC$ otherwise. This variant lowers the S\&P 500 implied hurdle by about 9.4\,pp (5Y) relative to the hybrid baseline and is a sensitivity, not a new baseline.
+
+\subsection{Macro bridge and delta}
+For each stock the macro bridge combines business-segment weights with macro drivers (consumer PCE, B2B tech/industrial production, industrial investment, other) and, in the geo variant, country/region weights with local growth and FX assumptions. The per-company delta is
+\begin{equation}
+\Delta_i = g_i^{\text{implied}} - g_i^{\text{macro}},
+\end{equation}
+and the index delta is the market-cap-weighted average of $\Delta_i$. A time-series variant subtracts the trailing 12-month average of the implied growth instead, and normalizes it by the historical dispersion of the delta to obtain an asymmetric z-score $z_{\text{asym}}$ (separate standard deviations for negative and positive deltas) and empirical percentile zones.
+
+\subsection{Macro regimes and HMM}
+We use two purely macro-based regime approaches, deliberately excluding price and volatility data:
+\begin{enumerate}[leftmargin=1.3em,itemsep=0.15em]
+\item \textbf{Date-based expert windows} following the MC-Regime taxonomy (crisis, taper transition, low-rate/dovish, COVID, inflation shock, disinflation).
+\item \textbf{A 4-state Gaussian HMM} on monthly US macro data from 1970: CPI YoY, core CPI YoY, GDP YoY, industrial production YoY, unemployment rate, 12-month change in unemployment, Fed Funds rate and the 10Y--Fed Funds term spread. Features are lagged one month. The HMM is fitted on 1970--2008 and then refitted yearly on expanding data. The state is computed with a causal forward filter, smoothed with a trailing 3-month average, and the posterior probabilities are used as soft regime weights. States are named by their macro means (Inflation boom, Recession, Easing/recovery, Normalization/expansion).
+\end{enumerate}
+
+\subsection{Out-of-sample return-range backtest}
+For each non-overlapping 3M and 6M forecast window the model forms
+\begin{align}
+R_{\text{low}} &= rf + \widehat{Sharpe}_{\text{CI,low}}\times \hat{\sigma}\times \frac{h}{12},\\
+R_{\text{high}} &= rf + \widehat{Sharpe}_{\text{CI,high}}\times \hat{\sigma}\times \frac{h}{12},
+\end{align}
+where the two Sharpe inputs are the lower and upper bounds of a 95\,\% confidence interval from past realized Sharpe ratios, $\hat{\sigma}$ is expected volatility, $rf$ the risk-free rate and $h$ the horizon in months. Volatility and $rf$ are identical for both bounds. Sharpe bounds and volatility are mixed across regimes with the smoothed HMM posterior probabilities. Regime volatility is estimated from past realized volatility of the same causal regime and shrunk by 0.6 toward the pooled volatility. To avoid look-ahead, an observation only enters the training set once its full forward window ($d_0 + h$) lies before the forecast month; earlier versions that used only ``date before forecast'' were corrected. We then measure how often the realized return falls inside $[R_{\text{low}}, R_{\text{high}}]$.
+
+%====================================================================
+\section{Results}
+
+\subsection{S\&P 500}
+Under sector terminal growth the market-cap-weighted hybrid index implies \textbf{32.60\,\% p.a. (5Y)} and \textbf{17.56\,\% (10Y)}; medians are 13.27\,\% and 8.43\,\%, and the extended FCFE/Ke aggregate is 19.37\,\% / 11.79\,\%. The macro bridge is 8.30\,\% / 6.32\,\%, giving a gap of +24.30 / +11.24\,pp. With fixed 2.5\,\% terminal growth the numbers are 32.41\,\% / 17.46\,\%.
+
+The 4-stage variant with AI scenarios delivers 23.29 / 23.19 / 23.02\,\% (5Y) and 14.46 / 14.41 / 14.33\,\% (10Y) for Bear/Base/Bull, a base delta of -9.41 / -3.15\,pp versus the hybrid, and a macro gap of +14.9 / +8.1\,pp.
+
+Sensitivity to stock-based compensation is large. Removing TTM SBC raises the hurdle to 48.48\,\% / 23.31\,\% (342 adjusted stocks, 72.66\,\% weight). A constant-percent-of-revenue SBC path gives 48.70\,\% / 23.41\,\%, fading to the sector median 35.42\,\% / 18.90\,\%, and constant-USD 33.53\,\% / 17.97\,\%. The direction is robust; the magnitude depends strongly on the path assumption. Concentration matters: the top 10 stocks hold 36.68\,\% of weight but contribute 53.11\,\% of the weighted 5Y delta.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.86\linewidth]{sp500_hybrid_index_history.png}
+\caption{S\&P 500 hybrid reverse-DCF history: implied growth versus the 12-month average and the macro bridge. Model output, not a forecast.}
+\end{figure}
+
+\subsection{Dow Jones family (point-in-time)}
+The point-in-time reconstruction yields the following current picture:
+
+\begin{table}[H]
+\centering\small
+\begin{tabular}{lrrrrr}
+\toprule
+Index & Months & Avg. solved & Weight coverage & Delta 5Y & Zone 5Y \\
+\midrule
+DJIA & 209 & 27.9 / 30 & 97.3\,\%  & $-$2.23 pp & Stress \\
+DJTA & 147 & 19.0 / 20 & 99.97\,\% & $-$1.81 pp & Stress \\
+DJUA & 147 & 14.2 / 15 & 98.9\,\%  & $-$0.39 pp & Warning \\
+DJCA & 147 & 62.2 / 65 & 99.6\,\%  & $-$1.91 pp & Stress \\
+\bottomrule
+\end{tabular}
+\caption{Current Dow family snapshot (zones use the asymmetric z-score). Model outputs, no investment advice.}
+\end{table}
+
+The statistical tests are descriptive and mostly nominal. The robust relation is with \emph{next 3-month volatility}: pooled Spearman $\rho=-0.35$ ($p<10^{-10}$), and non-overlapping pool DJIA+DJTA+DJUA $\rho=-0.35$ ($p=5.3\times10^{-6}$). High delta tends to appear in calm bull phases; negative delta follows stress. The relation to next 12-month return is weak and index-dependent: DJIA $\rho=+0.183$ ($p=0.011$), DJCA $+0.213$ ($p=0.015$), DJTA/DJUA insignificant, pool without DJCA $+0.050$ ($p=0.29$). For 12-month Sharpe (price return minus 3M T-bill over annualized daily volatility), overlapping results are DJIA $+0.218$ ($p=0.003$) and DJCA $+0.228$ ($p=0.009$); the non-overlapping pool is $+0.327$ ($p=0.045$), driven by DJIA. None of these nominal effects survives multiple-testing correction, and the indices exclude dividends.
+
+Because $R = rf + Sharpe \times Vola$ holds exactly, the earlier apparent ``overestimation'' from multiplying average Sharpe by average volatility is the covariance term (+1.3 to +4.6\,pp per zone). Correctly decomposed, 12-month returns across z-zones are flat (8.4--10.4\,\% pooled 5Y); high-z versus rest differs by +0.69\,pp with a block-bootstrap 95\,\% interval of $-$2.70 to +5.40\,pp.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.86\linewidth]{dow_hybrid_history.png}
+\caption{Dow Jones implied growth history. Model output, not a forecast.}
+\end{figure}
+
+\subsection{Macro regimes, HMM and out-of-sample range}
+The expert macro windows show an economically plausible pattern: the inflation-shock window is clearly negative (DJIA 3M Sharpe $-0.45$, DJUA $-1.20$, DJCA $-0.59$, DJTA $-0.33$), while the current disinflation window is positive (DJIA 1.19, DJCA 0.92, DJTA 0.45, DJUA 0.26). Samples are short (3--22 independent observations per regime) and Sharpe dispersion is high.
+
+The 4-state macro HMM produces a smoothed sequence with 13 transitions over 2009--2026. Labels are unstable: 2009--2012 are classified as ``Recession'' and the recession state is over-represented (79 months). This causal HMM is computed in \texttt{build\_dow\_oos\_range\_backtest.py}. A separate descriptive HMM variant (2004--2026, no feature lag, centered 3-month smoothing, \texttt{build\_dow\_hmm\_macro.py}) is kept only for descriptive regime tables and is not used in the out-of-sample test. This limits the interpretation of regime-conditional statistics; the model should be read as a soft macro summary, not as a precise business-cycle clock.
+
+The out-of-sample range test is the clearest negative result. Using the Sharpe-CI bounds as the two return inputs, the realized return lies inside the range in only 18.8--44.1\,\% of non-overlapping windows:
+
+\begin{table}[H]
+\centering\small
+\begin{tabular}{lrrrr}
+\toprule
+Index & 3M inside & 6M inside & Avg. width 3M / 6M & Realized std 3M / 6M \\
+\midrule
+DJIA & 37.7\,\% & 44.1\,\% & 4.6 / 8.2 pp & 5.2 / 6.7 pp \\
+DJTA & 18.8\,\% & 37.5\,\% & 6.4 / 9.9 pp & 9.9 / 14.1 pp \\
+DJUA & 35.4\,\% & 41.7\,\% & 5.2 / 9.2 pp & 5.8 / 7.5 pp \\
+DJCA & 27.1\,\% & 20.8\,\% & 4.6 / 6.4 pp & 6.2 / 8.5 pp \\
+\bottomrule
+\end{tabular}
+\caption{Out-of-sample coverage of the return range and comparison with realized dispersion.}
+\end{table}
+
+The range is too narrow relative to the dispersion of single-period returns: 32--50\,\% of observations fall below the lower bound and 21--33\,\% above the upper bound. The conceptual reason is important: a Sharpe confidence interval measures uncertainty of the \emph{expected} Sharpe or expected return. It is not a prediction interval for one realized return, which also contains realization volatility times the square root of the horizon (and dividends, which are missing here). Extending the range by a prediction component would be a different model, not a recalibration of the same range.
+
+\subsection{MSCI World and Russell 2000}
+For MSCI World the weighted implied growth is \textbf{28.02\,\% (5Y)} and \textbf{14.97\,\% (10Y)}, the geo forecast 7.60\,\% / 7.05\,\%, and the geo delta \textbf{+20.42 / +7.92\,pp}. The USA accounts for 73.18\,\% of weight and 90.1\,\% of the 5Y delta. The 12-month asymmetric z-score is 1.70 (Hot) on 5Y and 0.99 (Healthy) on 10Y.
+
+For Russell 2000, 1,838 of 1,978 titles are solved (94.74\,\% raw weight), with weighted implied 28.78\,\% / 14.48\,\%, forecast 6.49\,\% and delta +22.29 / +8.00\,pp. The weighted mean is dominated by 140 titles with implied growth above 100\,\% (6.92\,\% weight, mainly target-margin biotech). Capping at 100\,\% gives 21.25\,\% / 14.09\,\% (delta +14.77 / +7.61\,pp); capping at 50\,\% gives 16.25\,\% / 12.32\,\% (+9.77 / +5.83\,pp). These capped values are the more robust way to read the index.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.82\linewidth]{msci_world_regions.png}
+\caption{MSCI World regional exposure. Model output, not a forecast.}
+\end{figure}
+
+\subsection{Country and sector macro proxies}
+A separate pipeline builds canonical 5Y/10Y CAGR tables for 15 MSCI Europe countries plus the USA, by country and bucket, from TradingEconomics series via a local macro-data source. Each series is converted into a unified 40-quarter forward path (12-quarter log trend, decay 0.95 per quarter, seasonality, 5Y/10Y CAGR, plausibility cap from $-$10\,\% to +15\,\%). The output is a data-construction and QA module, not a market forecast.
+
+%====================================================================
+\section{What the framework can and cannot do}
+
+\subsection{Capabilities}
+\begin{itemize}[leftmargin=1.3em,itemsep=0.15em]
+\item Back out market-implied growth hurdles from current prices and fundamentals with explicit DCF equations.
+\item Compare those hurdles with a transparent real-economy growth bridge at stock, sector and index level.
+\item Quantify concentration, dispersion and sensitivity to key assumptions (ERP, risk-free rate, beta, terminal growth, ROIC, target margin, SBC, classification).
+\item Reconstruct point-in-time Dow family histories from historical membership and SEC filings, reducing survivorship bias for that sample.
+\item Compute asymmetric z-scores and percentile zones for scale-free comparison across markets and horizons.
+\item Run walk-forward out-of-sample tests and report failures honestly, including a fully causal HMM filter and a no-look-ahead training rule.
+\item Produce complete, reproducible artifacts (CSV, JSON, XLSX, PNG, LaTeX/PDF).
+\end{itemize}
+
+\subsection{Limitations and what it cannot do}
+\begin{itemize}[leftmargin=1.3em,itemsep=0.15em]
+\item \textbf{It cannot predict returns.} Implied growth is a valuation decomposition, not a forecast. Predictive tests for forward returns are weak or absent.
+\item \textbf{It cannot produce a calibrated return range from Sharpe confidence bounds.} Coverage is 19--44\,\%; realization dispersion and dividends are missing.
+\item \textbf{It cannot remove all bias.} S\&P 500, MSCI World and Russell 2000 histories use current members; fixed WACC/beta, static parameters, data vintages and restatements remain.
+\item \textbf{It cannot establish macro causality.} Macro betas are low-$R^2$ historical associations; AI and macro mappings are model estimates.
+\item \textbf{It cannot provide total-return Sharpe ratios} for Dow price indices (dividends excluded).
+\item \textbf{It cannot cover every stock.} EDGAR gaps, missing prices or debt tags, and fallback classifications remain and are documented.
+\item \textbf{It cannot replace professional advice, verification or risk management.}
+\end{itemize}
+
+%====================================================================
+\section{Methodological limitations and data gaps}
+
+\begin{itemize}[leftmargin=1.3em,itemsep=0.15em]
+\item \textbf{Survivorship:} only the Dow family is point-in-time; other histories use current members.
+\item \textbf{Fixed parameters:} WACC/Ke and model assignment are mostly static over time; the S\&P hybrid history starts only in 2022-11 (45--55 months).
+\item \textbf{Model assumptions:} target-margin normalization (sector average of positive FCFF margins, linear ramp), gross CapEx, FCFE proxy $CFO - CapEx$ (SBC not added back in the baseline), DDM for financials, sector terminal growth default, 60/40 US/foreign split for the macro bridge.
+\item \textbf{Missing data:} 6 of 1,213 MSCI positions unsolved; Russell 2000 1,838/1,978 solved; Dow family lacks CNW/KSU prices, AES debt tags and pre-spin-off FDXF history; early EDGAR gaps for AXP/DIS/XOM in DJIA.
+\item \textbf{Regime labels:} HMM labels are unstable and expert regimes have few independent observations. Both are descriptive.
+\item \textbf{Statistics:} tests are nominal, overlapping and correlated across indices; multiple-testing correction removes most nominal significance. The most robust finding is the negative delta--volatility relation, not a return signal.
+\item \textbf{Legacy Nasdaq 100:} old universe, old model, about four years of realization, unweighted; not comparable.
+\item \textbf{Forward returns are descriptive:} overlapping windows, no trading signal, no transaction costs.
+\end{itemize}
+
+%====================================================================
+\section{Conclusion}
+The reverse-DCF framework is useful as a \emph{measurement device}. It makes explicit how much growth is embedded in equity prices and how sensitive that number is to assumptions. Across markets the implied hurdle exceeds a conservative macro bridge by a wide margin, but that gap should not be read as a timing signal. The statistical evidence points to a volatility/regime relation, not a reliable return forecast, and the attempted return-range backtest is not calibrated. The honest conclusion is therefore modest: use the framework to structure questions and sensitivities, not to predict markets.
+
+%====================================================================
+\section{Disclaimer and liability exclusion}\label{sec:disclaimer}
+\disclaimerbox
+
+\vspace{0.4em}
+\noindent\small
+This paper, the repository, all code, data, text, tables, figures and results (the ``Content'') are provided for research, educational and documentation purposes only. The Content is not investment, financial, trading, legal, tax or accounting advice; it is not a recommendation, offer, solicitation or invitation to transact in any security, index, fund, derivative, currency or financial product, and it does not consider the objectives, financial situation or needs of any person. Nothing in the Content is a forecast, price target, promise or guarantee of any future market level, return, volatility or outcome. All implied growth rates, deltas, ranges, z-scores, regimes, probabilities and forecasts are model outputs that depend on assumptions, proxies, estimates and data that may be incomplete, delayed, stale, revised or wrong; the models simplify reality and contain known biases, including survivorship bias outside the point-in-time Dow family, data-vintage effects, missing dividends, look-ahead risk in fundamentals, classification errors and fixed or approximated parameters. Historical relationships do not persist; out-of-sample evidence is weak and several nominal statistical results do not survive multiple-testing correction.
+
+The Content is provided ``as is'' and ``as available'', without any warranty of any kind, express or implied, including warranties of accuracy, completeness, timeliness, merchantability, fitness for a particular purpose, title and non-infringement. To the maximum extent permitted by applicable law, the author, maintainers and contributors are not liable for any direct, indirect, incidental, special, consequential, exemplary or punitive loss or damage of any kind, including loss of profits, loss of data, loss of goodwill, trading or investment losses, business interruption or any other pecuniary or non-pecuniary loss, arising out of or in connection with the use of, reliance on, or inability to use the Content, any error, omission, interruption, defect, delay or inaccuracy in the Content, any decision or action taken in reliance on the Content, or any third-party data, service or source, whether based on contract, tort (including negligence), strict liability, statute or any other legal theory, and whether or not the authors were advised of the possibility of such damage. You use the Content entirely at your own risk and at your own responsibility. You are solely responsible for verifying all data and results and for obtaining independent professional advice before making any financial, legal, tax or accounting decision.
+
+This project is not affiliated with, endorsed by, sponsored by or connected to any index provider, data provider, exchange, broker or financial institution. All trademarks, service marks and data rights belong to their respective owners. Third-party data are subject to their own terms; redistribution may be restricted. Any use of the Content constitutes acceptance of this disclaimer and liability exclusion. If you do not agree, do not use the Content.
+
+\end{document}
